@@ -13,6 +13,8 @@ jobs:
       BASEROW_TOKEN: ${{secrets.BASEROW_TOKEN}}
       BASEROW_USER: ${{secrets.BASEROW_USER}}
       BASEROW_PW: ${{secrets.BASEROW_PW}}
+      PROJECT_URL: ${{vars.PROJECT_URL}}
+      CONTACT_EMAIL: ${{secrets.CONTACT_EMAIL}}
     steps:
       - name: Perfom Checkout
         uses: actions/checkout@v6
