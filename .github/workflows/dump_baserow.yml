@@ -2,7 +2,7 @@ name: Dump Entities from Baserow
 
 on:
   schedule:
-  - cron: "12 5 * * *"
+  - cron: "9 5 * * *"
   workflow_dispatch:
 
 jobs:
