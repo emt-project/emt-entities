@@ -44,7 +44,7 @@
                 "img_source": "commonsMedia",
                 "birth_date_written": null,
                 "death_date_written": null,
-                "geschlecht": null,
+                "geschlecht": "f.",
                 "funktionsbezeichnungen": null,
                 "unidentifiziert": false,
                 "titel": [
@@ -56,7 +56,7 @@
                 ],
                 "geistlich": null,
                 "Hofstaat": null,
-                "Konfession": null,
+                "Konfession": "katholisch",
                 "andere Quellen": ""
             },
             {
@@ -196,7 +196,7 @@
                 "img_source": "commonsMedia",
                 "birth_date_written": null,
                 "death_date_written": null,
-                "geschlecht": null,
+                "geschlecht": "f.",
                 "funktionsbezeichnungen": null,
                 "unidentifiziert": false,
                 "titel": [
@@ -208,7 +208,7 @@
                 ],
                 "geistlich": null,
                 "Hofstaat": null,
-                "Konfession": null,
+                "Konfession": "katholisch",
                 "andere Quellen": ""
             },
             {
@@ -339,7 +339,7 @@
                 "img_source": "commonsMedia",
                 "birth_date_written": null,
                 "death_date_written": null,
-                "geschlecht": null,
+                "geschlecht": "f.",
                 "funktionsbezeichnungen": null,
                 "unidentifiziert": false,
                 "titel": [
@@ -351,7 +351,7 @@
                 ],
                 "geistlich": null,
                 "Hofstaat": null,
-                "Konfession": null,
+                "Konfession": "katholisch",
                 "andere Quellen": ""
             },
             {
@@ -451,7 +451,7 @@
                 "img_source": "commonsMedia",
                 "birth_date_written": null,
                 "death_date_written": null,
-                "geschlecht": null,
+                "geschlecht": "f.",
                 "funktionsbezeichnungen": null,
                 "unidentifiziert": false,
                 "titel": [
@@ -463,7 +463,7 @@
                 ],
                 "geistlich": null,
                 "Hofstaat": null,
-                "Konfession": null,
+                "Konfession": "katholisch",
                 "andere Quellen": ""
             },
             {
@@ -558,7 +558,7 @@
                 "img_source": "commonsMedia",
                 "birth_date_written": null,
                 "death_date_written": null,
-                "geschlecht": null,
+                "geschlecht": "f.",
                 "funktionsbezeichnungen": null,
                 "unidentifiziert": false,
                 "titel": [
@@ -570,7 +570,7 @@
                 ],
                 "geistlich": null,
                 "Hofstaat": null,
-                "Konfession": null,
+                "Konfession": "katholisch",
                 "andere Quellen": ""
             },
             {
@@ -651,7 +651,7 @@
             {
                 "id": 109,
                 "order": "109.00000000000000000000",
-                "name": "Amalia Wilhelmine von Braunschweig-Lüneburg (Calenberg), vereh. Österreich",
+                "name": "Amalia Wilhelmine, geb. Braunschweig-Lüneburg (Calenberg)",
                 "gnd": "http://d-nb.info/101076983",
                 "other_url": "",
                 "emt_id": "emt_person_id__109",
@@ -745,7 +745,7 @@
                 "img_source": "commonsMedia",
                 "birth_date_written": null,
                 "death_date_written": null,
-                "geschlecht": null,
+                "geschlecht": "f.",
                 "funktionsbezeichnungen": null,
                 "unidentifiziert": false,
                 "titel": [
@@ -757,7 +757,7 @@
                 ],
                 "geistlich": null,
                 "Hofstaat": null,
-                "Konfession": null,
+                "Konfession": "katholisch",
                 "andere Quellen": ""
             },
             {
@@ -803,7 +803,7 @@
             {
                 "id": 109,
                 "order": "109.00000000000000000000",
-                "name": "Amalia Wilhelmine von Braunschweig-Lüneburg (Calenberg), vereh. Österreich",
+                "name": "Amalia Wilhelmine, geb. Braunschweig-Lüneburg (Calenberg)",
                 "gnd": "http://d-nb.info/101076983",
                 "other_url": "",
                 "emt_id": "emt_person_id__109",
@@ -897,7 +897,7 @@
                 "img_source": "commonsMedia",
                 "birth_date_written": null,
                 "death_date_written": null,
-                "geschlecht": null,
+                "geschlecht": "f.",
                 "funktionsbezeichnungen": null,
                 "unidentifiziert": false,
                 "titel": [
@@ -909,7 +909,7 @@
                 ],
                 "geistlich": null,
                 "Hofstaat": null,
-                "Konfession": null,
+                "Konfession": "katholisch",
                 "andere Quellen": ""
             },
             {
@@ -1004,7 +1004,7 @@
                 "img_source": "commonsMedia",
                 "birth_date_written": null,
                 "death_date_written": null,
-                "geschlecht": null,
+                "geschlecht": "f.",
                 "funktionsbezeichnungen": null,
                 "unidentifiziert": false,
                 "titel": [
@@ -1016,7 +1016,7 @@
                 ],
                 "geistlich": null,
                 "Hofstaat": null,
-                "Konfession": null,
+                "Konfession": "katholisch",
                 "andere Quellen": ""
             },
             {
@@ -1067,7 +1067,7 @@
             {
                 "id": 110,
                 "order": "110.00000000000000000000",
-                "name": "Elisabeth Christine von Braunschweig-Wolfenbüttel, vereh. Österreich",
+                "name": "Elisabeth Christine, geb. Braunschweig-Wolfenbüttel",
                 "gnd": "http://d-nb.info/122035143",
                 "other_url": "",
                 "emt_id": "emt_person_id__110",
@@ -1077,31 +1077,36 @@
                 "ndb": "https://www.deutsche-biographie.de/sfz56823.html#indexcontent",
                 "year_of_birth": "1691",
                 "year_of_death": "1750",
-                "wikidata_url": "",
+                "wikidata_url": "https://www.wikidata.org/wiki/Q57528",
                 "wikidata_enriched": false,
-                "img_name": "",
-                "img_fetched": false,
-                "img_source": "",
+                "img_name": "David Richter the Elder - Elisabeth Christine von Braunschweig-Wolfenbüttel 1720.jpg",
+                "img_fetched": true,
+                "img_source": "commonsMedia",
                 "birth_date_written": "",
                 "death_date_written": "",
-                "geschlecht": null,
-                "funktionsbezeichnungen": null,
+                "geschlecht": "f.",
+                "funktionsbezeichnungen": "Königin von Spanien, dann Kaiserin",
                 "unidentifiziert": false,
                 "titel": [
-                    {
-                        "id": 19691,
-                        "value": "Herzogin",
-                        "color": "light-brown"
-                    },
                     {
                         "id": 19702,
                         "value": "Kaiserin",
                         "color": "deep-dark-orange"
+                    },
+                    {
+                        "id": 19698,
+                        "value": "Königin",
+                        "color": "pink"
+                    },
+                    {
+                        "id": 19691,
+                        "value": "Herzogin",
+                        "color": "light-brown"
                     }
                 ],
                 "geistlich": null,
                 "Hofstaat": null,
-                "Konfession": null,
+                "Konfession": "konvertiert (evangelisch A.B. zu katholisch)",
                 "andere Quellen": ""
             }
         ],
@@ -1161,7 +1166,7 @@
                 "img_source": "commonsMedia",
                 "birth_date_written": null,
                 "death_date_written": null,
-                "geschlecht": null,
+                "geschlecht": "f.",
                 "funktionsbezeichnungen": null,
                 "unidentifiziert": false,
                 "titel": [
@@ -1173,7 +1178,7 @@
                 ],
                 "geistlich": null,
                 "Hofstaat": null,
-                "Konfession": null,
+                "Konfession": "katholisch",
                 "andere Quellen": ""
             },
             {
@@ -1268,7 +1273,7 @@
                 "img_source": "commonsMedia",
                 "birth_date_written": null,
                 "death_date_written": null,
-                "geschlecht": null,
+                "geschlecht": "f.",
                 "funktionsbezeichnungen": null,
                 "unidentifiziert": false,
                 "titel": [
@@ -1280,7 +1285,7 @@
                 ],
                 "geistlich": null,
                 "Hofstaat": null,
-                "Konfession": null,
+                "Konfession": "katholisch",
                 "andere Quellen": ""
             },
             {
@@ -1375,7 +1380,7 @@
                 "img_source": "commonsMedia",
                 "birth_date_written": null,
                 "death_date_written": null,
-                "geschlecht": null,
+                "geschlecht": "f.",
                 "funktionsbezeichnungen": null,
                 "unidentifiziert": false,
                 "titel": [
@@ -1387,7 +1392,7 @@
                 ],
                 "geistlich": null,
                 "Hofstaat": null,
-                "Konfession": null,
+                "Konfession": "katholisch",
                 "andere Quellen": ""
             },
             {
@@ -1522,7 +1527,7 @@
                 "img_source": "commonsMedia",
                 "birth_date_written": null,
                 "death_date_written": null,
-                "geschlecht": null,
+                "geschlecht": "f.",
                 "funktionsbezeichnungen": null,
                 "unidentifiziert": false,
                 "titel": [
@@ -1534,7 +1539,7 @@
                 ],
                 "geistlich": null,
                 "Hofstaat": null,
-                "Konfession": null,
+                "Konfession": "katholisch",
                 "andere Quellen": ""
             },
             {
@@ -1861,7 +1866,7 @@
             {
                 "id": 110,
                 "order": "110.00000000000000000000",
-                "name": "Elisabeth Christine von Braunschweig-Wolfenbüttel, vereh. Österreich",
+                "name": "Elisabeth Christine, geb. Braunschweig-Wolfenbüttel",
                 "gnd": "http://d-nb.info/122035143",
                 "other_url": "",
                 "emt_id": "emt_person_id__110",
@@ -1871,31 +1876,36 @@
                 "ndb": "https://www.deutsche-biographie.de/sfz56823.html#indexcontent",
                 "year_of_birth": "1691",
                 "year_of_death": "1750",
-                "wikidata_url": "",
+                "wikidata_url": "https://www.wikidata.org/wiki/Q57528",
                 "wikidata_enriched": false,
-                "img_name": "",
-                "img_fetched": false,
-                "img_source": "",
+                "img_name": "David Richter the Elder - Elisabeth Christine von Braunschweig-Wolfenbüttel 1720.jpg",
+                "img_fetched": true,
+                "img_source": "commonsMedia",
                 "birth_date_written": "",
                 "death_date_written": "",
-                "geschlecht": null,
-                "funktionsbezeichnungen": null,
+                "geschlecht": "f.",
+                "funktionsbezeichnungen": "Königin von Spanien, dann Kaiserin",
                 "unidentifiziert": false,
                 "titel": [
-                    {
-                        "id": 19691,
-                        "value": "Herzogin",
-                        "color": "light-brown"
-                    },
                     {
                         "id": 19702,
                         "value": "Kaiserin",
                         "color": "deep-dark-orange"
+                    },
+                    {
+                        "id": 19698,
+                        "value": "Königin",
+                        "color": "pink"
+                    },
+                    {
+                        "id": 19691,
+                        "value": "Herzogin",
+                        "color": "light-brown"
                     }
                 ],
                 "geistlich": null,
                 "Hofstaat": null,
-                "Konfession": null,
+                "Konfession": "konvertiert (evangelisch A.B. zu katholisch)",
                 "andere Quellen": ""
             }
         ],
@@ -1955,7 +1965,7 @@
                 "img_source": "commonsMedia",
                 "birth_date_written": null,
                 "death_date_written": null,
-                "geschlecht": null,
+                "geschlecht": "f.",
                 "funktionsbezeichnungen": null,
                 "unidentifiziert": false,
                 "titel": [
@@ -1967,7 +1977,7 @@
                 ],
                 "geistlich": null,
                 "Hofstaat": null,
-                "Konfession": null,
+                "Konfession": "katholisch",
                 "andere Quellen": ""
             }
         ],
@@ -2027,7 +2037,7 @@
                 "img_source": "commonsMedia",
                 "birth_date_written": null,
                 "death_date_written": null,
-                "geschlecht": null,
+                "geschlecht": "f.",
                 "funktionsbezeichnungen": null,
                 "unidentifiziert": false,
                 "titel": [
@@ -2039,7 +2049,7 @@
                 ],
                 "geistlich": null,
                 "Hofstaat": null,
-                "Konfession": null,
+                "Konfession": "katholisch",
                 "andere Quellen": ""
             }
         ],
@@ -2083,7 +2093,7 @@
                 "img_source": "commonsMedia",
                 "birth_date_written": null,
                 "death_date_written": null,
-                "geschlecht": null,
+                "geschlecht": "f.",
                 "funktionsbezeichnungen": null,
                 "unidentifiziert": false,
                 "titel": [
@@ -2095,7 +2105,7 @@
                 ],
                 "geistlich": null,
                 "Hofstaat": null,
-                "Konfession": null,
+                "Konfession": "katholisch",
                 "andere Quellen": ""
             },
             {
@@ -2262,7 +2272,7 @@
                 "img_source": "commonsMedia",
                 "birth_date_written": null,
                 "death_date_written": null,
-                "geschlecht": null,
+                "geschlecht": "f.",
                 "funktionsbezeichnungen": null,
                 "unidentifiziert": false,
                 "titel": [
@@ -2274,7 +2284,7 @@
                 ],
                 "geistlich": null,
                 "Hofstaat": null,
-                "Konfession": null,
+                "Konfession": "katholisch",
                 "andere Quellen": ""
             },
             {
@@ -2369,7 +2379,7 @@
                 "img_source": "commonsMedia",
                 "birth_date_written": null,
                 "death_date_written": null,
-                "geschlecht": null,
+                "geschlecht": "f.",
                 "funktionsbezeichnungen": null,
                 "unidentifiziert": false,
                 "titel": [
@@ -2381,7 +2391,7 @@
                 ],
                 "geistlich": null,
                 "Hofstaat": null,
-                "Konfession": null,
+                "Konfession": "katholisch",
                 "andere Quellen": ""
             },
             {
@@ -2476,7 +2486,7 @@
                 "img_source": "commonsMedia",
                 "birth_date_written": null,
                 "death_date_written": null,
-                "geschlecht": null,
+                "geschlecht": "f.",
                 "funktionsbezeichnungen": null,
                 "unidentifiziert": false,
                 "titel": [
@@ -2488,7 +2498,7 @@
                 ],
                 "geistlich": null,
                 "Hofstaat": null,
-                "Konfession": null,
+                "Konfession": "katholisch",
                 "andere Quellen": ""
             },
             {
@@ -2655,7 +2665,7 @@
                 "img_source": "commonsMedia",
                 "birth_date_written": null,
                 "death_date_written": null,
-                "geschlecht": null,
+                "geschlecht": "f.",
                 "funktionsbezeichnungen": null,
                 "unidentifiziert": false,
                 "titel": [
@@ -2667,7 +2677,7 @@
                 ],
                 "geistlich": null,
                 "Hofstaat": null,
-                "Konfession": null,
+                "Konfession": "katholisch",
                 "andere Quellen": ""
             },
             {
@@ -2834,7 +2844,7 @@
                 "img_source": "commonsMedia",
                 "birth_date_written": null,
                 "death_date_written": null,
-                "geschlecht": null,
+                "geschlecht": "f.",
                 "funktionsbezeichnungen": null,
                 "unidentifiziert": false,
                 "titel": [
@@ -2846,7 +2856,7 @@
                 ],
                 "geistlich": null,
                 "Hofstaat": null,
-                "Konfession": null,
+                "Konfession": "katholisch",
                 "andere Quellen": ""
             },
             {
@@ -2941,7 +2951,7 @@
                 "img_source": "commonsMedia",
                 "birth_date_written": null,
                 "death_date_written": null,
-                "geschlecht": null,
+                "geschlecht": "f.",
                 "funktionsbezeichnungen": null,
                 "unidentifiziert": false,
                 "titel": [
@@ -2953,7 +2963,7 @@
                 ],
                 "geistlich": null,
                 "Hofstaat": null,
-                "Konfession": null,
+                "Konfession": "katholisch",
                 "andere Quellen": ""
             },
             {

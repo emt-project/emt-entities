@@ -1284,7 +1284,10 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                   </figure>
                </person>
                <person xml:id="emt_person_id__76">
-                  <persName type="name">Egloff, NN von</persName>
+                  <persName type="name">Egloff, Maria Theresia von, vereh. Schwerin</persName>
+                  <death>
+                     <date notBefore="1691-01-01" notAfter="1691-12-31">1691</date>
+                  </death>
                </person>
                <person xml:id="emt_person_id__77">
                   <persName type="name">Bernsaw, Wirich Dietrich von</persName>
@@ -1759,7 +1762,7 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                   </figure>
                </person>
                <person xml:id="emt_person_id__109">
-                  <persName type="name">Amalia Wilhelmine von Braunschweig-Lüneburg (Calenberg), vereh. Österreich</persName>
+                  <persName type="name">Amalia Wilhelmine, geb. Braunschweig-Lüneburg (Calenberg)</persName>
                   <persName type="title">
                      <roleName>Herzogin</roleName>
                   </persName>
@@ -1781,12 +1784,18 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                   </figure>
                </person>
                <person xml:id="emt_person_id__110">
-                  <persName type="name">Elisabeth Christine von Braunschweig-Wolfenbüttel, vereh. Österreich</persName>
+                  <persName type="name">Elisabeth Christine, geb. Braunschweig-Wolfenbüttel</persName>
+                  <persName type="title">
+                     <roleName>Kaiserin</roleName>
+                  </persName>
+                  <persName type="title">
+                     <roleName>Königin</roleName>
+                  </persName>
                   <persName type="title">
                      <roleName>Herzogin</roleName>
                   </persName>
-                  <persName type="title">
-                     <roleName>Kaiserin</roleName>
+                  <persName type="function">
+                     <roleName>Königin von Spanien, dann Kaiserin</roleName>
                   </persName>
                   <birth>
                      <date notBefore="1691-01-01" notAfter="1691-12-31">1691</date>
@@ -1796,6 +1805,11 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                   </death>
                   <idno type="GND">https://d-nb.info/gnd/122035143</idno>
                   <idno type="NDB">https://www.deutsche-biographie.de/sfz56823.html#indexcontent</idno>
+                  <idno type="WIKIDATA">http://www.wikidata.org/entity/Q57528</idno>
+                  <figure>
+                     <graphic url="emt_person_id__110.jpg"/>
+                     <caption>David Richter the Elder - Elisabeth Christine von Braunschweig-Wolfenbüttel 1720.jpg</caption>
+                  </figure>
                </person>
                <person xml:id="emt_person_id__111">
                   <persName type="name">Österreich, Maria Elisabeth von</persName>
@@ -2527,6 +2541,11 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                   </death>
                   <idno type="GND">https://d-nb.info/gnd/119488930</idno>
                   <idno type="NDB">https://www.deutsche-biographie.de/sfz69714.html#indexcontent</idno>
+                  <idno type="WIKIDATA">http://www.wikidata.org/entity/Q26724</idno>
+                  <figure>
+                     <graphic url="emt_person_id__166.jpg"/>
+                     <caption>Franque - Eléonore-Marie d'Autriche.jpg</caption>
+                  </figure>
                </person>
                <person xml:id="emt_person_id__167">
                   <persName type="name">Packenius, Johann SJ</persName>
@@ -2671,7 +2690,13 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                   </figure>
                </person>
                <person xml:id="emt_person_id__178">
-                  <persName type="name">Schwerin, NN 1678</persName>
+                  <persName type="name">Schwerin, Friedrich Heinrich von</persName>
+                  <persName type="function">
+                     <roleName>kaiserlicher Hauptmann</roleName>
+                  </persName>
+                  <birth>
+                     <date notBefore="1654-01-01" notAfter="1654-12-31">1654</date>
+                  </birth>
                </person>
                <person xml:id="emt_person_id__179">
                   <persName type="name">Althann, Christoph Johann von</persName>
@@ -2798,7 +2823,7 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                      <roleName>Graf</roleName>
                   </persName>
                   <persName type="function">
-                     <roleName>pfalz-neuburgischer Obersthofmeister 1685-90, kaiserlicher Kämmerer, Statthalter in Neuburg 1691</roleName>
+                     <roleName>pfalz-neuburgischer Großhofmeister, kaiserlicher Kämmerer, Statthalter in Neuburg</roleName>
                   </persName>
                   <birth>
                      <date notBefore="1648-01-01" notAfter="1648-12-31">1648</date>
@@ -2808,6 +2833,8 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                   </death>
                   <idno type="GND">https://d-nb.info/gnd/136021026</idno>
                   <idno type="NDB">https://www.deutsche-biographie.de/sfz18002.html</idno>
+                  <idno type="WIKIDATA">http://www.wikidata.org/entity/Q55850140</idno>
+                  <idno type="URL">https://viecpro.acdh.oeaw.ac.at/persons/300431</idno>
                </person>
                <person xml:id="emt_person_id__190">
                   <persName type="name">Glass, Marta</persName>
@@ -3775,6 +3802,7 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                   <death>
                      <date notBefore="1684-01-01" notAfter="1684-12-31">1684</date>
                   </death>
+                  <idno type="URL">https://viecpro.acdh.oeaw.ac.at/persons/279503</idno>
                </person>
                <person xml:id="emt_person_id__271">
                   <persName type="name">Oettingen-Wallerstein, Anna Dorothea von, geb. Wolkenstein</persName>
@@ -4047,7 +4075,6 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                </person>
                <person xml:id="emt_person_id__293">
                   <persName type="name">Egloff, Gottfried Heinrich von</persName>
-                  <idno type="URL">https://digi.ub.uni-heidelberg.de/diglit/kindlervonknobloch1898bd1/0288/image</idno>
                </person>
                <person xml:id="emt_person_id__295">
                   <persName type="name">Lämle, Ernst Friedrich von</persName>
@@ -4311,10 +4338,13 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                </person>
                <person xml:id="emt_person_id__319">
                   <persName type="name">Egloff, Marquard Ignaz von</persName>
+                  <persName type="function">
+                     <roleName>pfalz-neuburgischer Oberstallmeister</roleName>
+                  </persName>
                   <death>
                      <date notBefore="1733-01-01" notAfter="1733-12-31">1733</date>
                   </death>
-                  <idno type="URL">https://digi.ub.uni-heidelberg.de/diglit/kindlervonknobloch1898bd1/0288/image</idno>
+                  <idno type="URL">https://hvneuburg.wordpress.com/wp-content/uploads/2019/12/hofrat.pdf</idno>
                </person>
                <person xml:id="emt_person_id__320">
                   <persName type="name">Egloff, Barbara von, geb.Seibolsdorff</persName>
@@ -4951,7 +4981,19 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                   </figure>
                </person>
                <person xml:id="emt_person_id__374">
-                  <persName type="name">Schmidt, NN, ist 1683 in Bayern in Ungnade gefallen</persName>
+                  <persName type="name">Schmid von Haslbach, Kaspar</persName>
+                  <persName type="function">
+                     <roleName>Kanzler des Geheimen Rates in Kurbayern</roleName>
+                  </persName>
+                  <birth>
+                     <date notBefore="1622-01-01" notAfter="1622-12-31">1622</date>
+                  </birth>
+                  <death>
+                     <date notBefore="1693-01-01" notAfter="1693-12-31">1693</date>
+                  </death>
+                  <idno type="GND">https://d-nb.info/gnd/118795198</idno>
+                  <idno type="NDB">https://www.deutsche-biographie.de/sfz6793.html#indexcontent</idno>
+                  <idno type="WIKIDATA">http://www.wikidata.org/entity/Q1735134</idno>
                </person>
                <person xml:id="emt_person_id__375">
                   <persName type="name">Justi / Giusti, Diplomat 1683</persName>
@@ -5120,12 +5162,6 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                      <graphic url="emt_person_id__388.jpg"/>
                      <caption>Detail of Marie Thérèse d'Autriche by Nocret.jpg</caption>
                   </figure>
-               </person>
-               <person xml:id="emt_person_id__389">
-                  <persName type="name">Sachsen, NN von, 1683 beim Entsatz von Wien</persName>
-                  <persName type="title">
-                     <roleName>Herzog</roleName>
-                  </persName>
                </person>
                <person xml:id="emt_person_id__390">
                   <persName type="name">Auersperg, Franz Karl von</persName>
@@ -6137,6 +6173,9 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                </person>
                <person xml:id="emt_person_id__489">
                   <persName type="name">Sickingen, NN von</persName>
+                  <persName type="function">
+                     <roleName>war kaiserlicher Edelknabe</roleName>
+                  </persName>
                </person>
                <person xml:id="emt_person_id__490">
                   <persName type="name">Cheverny, Louis de Clemont-Gallerande de</persName>
@@ -6206,7 +6245,7 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                      <roleName>Graf</roleName>
                   </persName>
                   <persName type="function">
-                     <roleName>kaiserlicher Generalkriegskomissar</roleName>
+                     <roleName>kaiserlicher Generalkriegskomissar 1688 - 1693</roleName>
                   </persName>
                   <birth>
                      <date notBefore="1642-01-01" notAfter="1642-12-31">1642</date>
@@ -7285,6 +7324,9 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                </person>
                <person xml:id="emt_person_id__599">
                   <persName type="name">Ehrmanns (Ermans) zum Schlug, Joachim Wilhelm</persName>
+                  <persName type="function">
+                     <roleName>pfalz-neuburgischer Hofrat</roleName>
+                  </persName>
                   <birth>
                      <date notBefore="1658-01-01" notAfter="1658-12-31">1658</date>
                   </birth>
@@ -7301,7 +7343,7 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                   <idno type="URL">https://de.wikipedia.org/wiki/Liste_der_Adelsgeschlechter_%C3%96sterreichs_unter_der_Enns/A%E2%80%93H#E</idno>
                </person>
                <person xml:id="emt_person_id__601">
-                  <persName type="name">Eck von Hungersbach, Christian</persName>
+                  <persName type="name">Eck/Egg von Hungersbach, Christian von</persName>
                   <persName type="title">
                      <roleName>Graf</roleName>
                   </persName>
@@ -7316,6 +7358,8 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                   </death>
                   <idno type="GND">https://d-nb.info/gnd/1051948495</idno>
                   <idno type="NDB">https://www.deutsche-biographie.de/1051948495.html</idno>
+                  <idno type="WIKIDATA">http://www.wikidata.org/entity/Q55238322</idno>
+                  <idno type="URL">https://viecpro.acdh.oeaw.ac.at/persons/299030</idno>
                </person>
                <person xml:id="emt_person_id__603">
                   <persName type="name">Rietberg und Ostfriesland, Christine Charlotte von, geb. Württemberg</persName>
@@ -7588,6 +7632,7 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                   <idno type="GND">https://d-nb.info/gnd/12303633X</idno>
                   <idno type="NDB">https://www.deutsche-biographie.de/pnd12303633X.html#index</idno>
                   <idno type="WIKIDATA">http://www.wikidata.org/entity/Q933350</idno>
+                  <idno type="URL">https://www.catholic-hierarchy.org/bishop/bdelde.html</idno>
                   <figure>
                      <graphic url="emt_person_id__621.jpg"/>
                      <caption>Jean Louis d Elderen.jpg</caption>
@@ -7972,7 +8017,7 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                   </figure>
                </person>
                <person xml:id="emt_person_id__652">
-                  <persName type="name">Braunschweig (Welfen), Haus</persName>
+                  <persName type="name">Braunschweig, Haus</persName>
                </person>
                <person xml:id="emt_person_id__653">
                   <persName type="name">Lamberg, Judith Rebekka von, geb. Wrbna</persName>
@@ -8073,12 +8118,20 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                   </death>
                   <idno type="GND">https://d-nb.info/gnd/104086491</idno>
                   <idno type="NDB">https://www.deutsche-biographie.de/sfz15434.html#index</idno>
+                  <idno type="WIKIDATA">http://www.wikidata.org/entity/Q237940</idno>
+                  <figure>
+                     <graphic url="emt_person_id__659.jpg"/>
+                     <caption>Justus Sustermans - Eleonora Gonzaga (1598-1655), Empress in black dress.jpg</caption>
+                  </figure>
                </person>
                <person xml:id="emt_person_id__660">
-                  <persName type="name">Schiefer, "Junge" bei Bruder Friedrich</persName>
+                  <persName type="name">Schifer, Rudolf</persName>
                </person>
                <person xml:id="emt_person_id__661">
-                  <persName type="name">Schiefer, Vater des bei Bruder Friedrich dienenden Jungen</persName>
+                  <persName type="name">Schifer, Johann Georg Ehrenreich</persName>
+                  <birth>
+                     <date notBefore="1629-01-01" notAfter="1629-12-31">1629</date>
+                  </birth>
                </person>
                <person xml:id="emt_person_id__662">
                   <persName type="name">NN, soll Hofmeister von Bruder Philipp werden 1686</persName>
@@ -10096,12 +10149,12 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                   <idno type="URL">https://leibniz-connection.adw-goe.de/src/webroot/persons/view/9350</idno>
                </person>
                <person xml:id="emt_person_id__830">
-                  <persName type="name">Elteren (Autel), Johann Friedrich von</persName>
+                  <persName type="name">Elter/Elteren (d'Autel/van Elteren) zu Vogelsang, Johann Friedrich von</persName>
                   <persName type="title">
                      <roleName>Graf</roleName>
                   </persName>
                   <persName type="function">
-                     <roleName>General</roleName>
+                     <roleName>pfalz-neuburgischer und kaiserlicher General</roleName>
                   </persName>
                   <birth>
                      <date notBefore="1645-01-01" notAfter="1645-12-31">1645</date>
@@ -10335,21 +10388,23 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                   <idno type="URL">hbl.lzmk.hr/clanak/5360</idno>
                </person>
                <person xml:id="emt_person_id__848">
-                  <persName type="name">Sickingen, Anna Margaretha von, geb. Gräfin von Metternich-Winneburg</persName>
+                  <persName type="name">Metternich-Winneburg, Anna Eleonora von, geb. Brömser von Rüdesheim</persName>
                   <persName type="function">
-                     <roleName>Hoffräulein der Kaiserin Eleonora Gonzaga, Obersthofmeisterin von kurpfälzischen Prinzessinnen</roleName>
+                     <roleName>Obersthofmeisterin der Kaiserin Eleonora Gonzaga</roleName>
+                  </persName>
+                  <death>
+                     <date notBefore="1658-01-01" notAfter="1658-12-31">1658</date>
+                  </death>
+               </person>
+               <person xml:id="emt_person_id__849">
+                  <persName type="name">Sickingen, Anna Margaretha von, geb. Metternich-Winneburg</persName>
+                  <persName type="function">
+                     <roleName>Obersthofmeisterin der pfälzischen Prinzessinnen</roleName>
                   </persName>
                   <death>
                      <date notBefore="1700-01-01" notAfter="1700-12-31">1700</date>
                   </death>
                   <idno type="URL">lagis.hessen.de/de/personen/hessische-biografie/alle-eintraege/8612</idno>
-               </person>
-               <person xml:id="emt_person_id__849">
-                  <persName type="name">Sickingen, NN. von</persName>
-                  <persName type="function">
-                     <roleName>Tochter von Franz und Anna Margaretha von Sickingen</roleName>
-                  </persName>
-                  <idno type="GND">https://d-nb.info/gnd/129339954</idno>
                </person>
                <person xml:id="emt_person_id__850">
                   <persName type="name">Martinitz, Georg Adam von</persName>
@@ -10937,7 +10992,7 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                   <idno type="URL">https://austria-forum.org/af/AustriaWiki/Franz_Anton_Bawyr_von_Frankenberg</idno>
                </person>
                <person xml:id="emt_person_id__892">
-                  <persName type="name">Steingens, Herr, 1689 in Augsburg</persName>
+                  <persName type="name">Steingens, NN, Vater von Daniel S.</persName>
                </person>
                <person xml:id="emt_person_id__893">
                   <persName type="name">Lothringen, Joseph Innozenz von</persName>
@@ -11879,7 +11934,7 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                      <roleName>Fürst</roleName>
                   </persName>
                   <persName type="function">
-                     <roleName>Offizier</roleName>
+                     <roleName>kaiserlicher und pfalz-neuburgischer General, pfalz-neuburgischer Obristhofmeister und Großhofmeister, Präsident des pfalz-neuburgischen Hofkriegsrats</roleName>
                   </persName>
                   <birth>
                      <date notBefore="1664-01-01" notAfter="1664-12-31">1664</date>
@@ -14160,10 +14215,24 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                   </persName>
                </person>
                <person xml:id="emt_person_id__1513">
-                  <persName type="name">Salm-Neuburg (1704 für Trabantenhauptmannstelle empfohlen)</persName>
+                  <persName type="name">Salm-Reifferscheidt, Franz Wilhelm von</persName>
                   <persName type="title">
                      <roleName>Graf</roleName>
                   </persName>
+                  <birth>
+                     <date notBefore="1672-01-01" notAfter="1672-12-31">1672</date>
+                  </birth>
+                  <death>
+                     <date notBefore="1734-01-01" notAfter="1734-12-31">1734</date>
+                  </death>
+                  <idno type="GND">https://d-nb.info/gnd/139641726</idno>
+                  <idno type="NDB">https://www.deutsche-biographie.de/sfz109776.html#indexcontent</idno>
+                  <idno type="WIKIDATA">http://www.wikidata.org/entity/Q76259380</idno>
+                  <idno type="URL">https://viecpro.acdh.oeaw.ac.at/persons/188273</idno>
+                  <figure>
+                     <graphic url="emt_person_id__1513.jpg"/>
+                     <caption>Franz Wilhelm Salm-Reifferscheidt.jpg</caption>
+                  </figure>
                </person>
                <person xml:id="emt_person_id__1514">
                   <persName type="name">Oppenheimer, Samuel ben Simeon (auch Samuel Heidelberg)</persName>
@@ -15767,7 +15836,26 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                   <idno type="URL">https://leibniz-connection.adw-goe.de/src/webroot/persons/view/977</idno>
                </person>
                <person xml:id="emt_person_id__1706">
-                  <persName type="name">kaiserlicher (General)kriegskommissar 1707</persName>
+                  <persName type="name">Schlick von Passaun, Leopold Josef</persName>
+                  <persName type="title">
+                     <roleName>Graf</roleName>
+                  </persName>
+                  <persName type="function">
+                     <roleName>kaiserlicher Generalkriegskommissar 1705 - 1713</roleName>
+                  </persName>
+                  <birth>
+                     <date notBefore="1663-01-01" notAfter="1663-12-31">1663</date>
+                  </birth>
+                  <death>
+                     <date notBefore="1723-01-01" notAfter="1723-12-31">1723</date>
+                  </death>
+                  <idno type="GND">https://d-nb.info/gnd/101453089X</idno>
+                  <idno type="NDB">https://www.deutsche-biographie.de/pnd101453089X.html#indexcontent</idno>
+                  <idno type="WIKIDATA">http://www.wikidata.org/entity/Q1819826</idno>
+                  <figure>
+                     <graphic url="emt_person_id__1706.jpg"/>
+                     <caption>Leopoldus Comes a Schlick.jpg</caption>
+                  </figure>
                </person>
                <person xml:id="emt_person_id__1707">
                   <persName type="name">Piper, Carl</persName>
@@ -15789,7 +15877,7 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                   </figure>
                </person>
                <person xml:id="emt_person_id__1708">
-                  <persName type="name">Schwester des Donnen (1707 empfohlen)</persName>
+                  <persName type="name">Schwester des Hofmalers Douven</persName>
                </person>
                <person xml:id="emt_person_id__1709">
                   <persName type="name">Zinzendorf, Franz Ludwig von</persName>
@@ -16277,7 +16365,7 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                <person xml:id="emt_person_id__1744">
                   <persName type="name">Steingens, Daniel</persName>
                   <persName type="function">
-                     <roleName>Amtsträger und Diplomat</roleName>
+                     <roleName>Amtsträger und Diplomat, Kabinettssekretär der Kurfürstin von der Pfalz</roleName>
                   </persName>
                   <idno type="GND">https://d-nb.info/gnd/137737092</idno>
                </person>
@@ -16642,9 +16730,6 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                      <graphic url="emt_person_id__1771.jpg"/>
                      <caption>Queen Maria Luisa of Spain, Princess of Savoy.jpg</caption>
                   </figure>
-               </person>
-               <person xml:id="emt_person_id__1772">
-                  <persName type="name">Wettin, Haus (Kursachsen)</persName>
                </person>
                <person xml:id="emt_person_id__1774">
                   <persName type="name">Santini, Marc'Antonio ("Internuntio" 1708)</persName>
@@ -17082,9 +17167,6 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                   <persName type="function">
                      <roleName>Drost in Cronenburg</roleName>
                   </persName>
-               </person>
-               <person xml:id="emt_person_id__1887">
-                  <persName type="name">Schönborn, "Vetter" des Kurfürsten von Mainz 1709</persName>
                </person>
                <person xml:id="emt_person_id__1888">
                   <persName type="name">Löwenstein-Wertheim-Rochefort, Maximilian Karl zu</persName>
