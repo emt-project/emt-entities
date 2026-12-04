@@ -3666,7 +3666,7 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                <person xml:id="emt_person_id__256">
                   <persName type="name">Rougemont, Francesco de</persName>
                   <persName type="function">
-                     <roleName>pfalz-neuburgischer Resident in Spanien 1676-1685</roleName>
+                     <roleName>pfalz-neuburgischer Resident in Spanien 1676-1689</roleName>
                   </persName>
                </person>
                <person xml:id="emt_person_id__258">
@@ -6131,7 +6131,7 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                   <idno type="WIKIDATA">http://www.wikidata.org/entity/Q82706502</idno>
                </person>
                <person xml:id="emt_person_id__484">
-                  <persName type="name">Werschowizin, Fräulein von, 1690 und 1691</persName>
+                  <persName type="name">Vřesovec z Vřesovic (Wrschowetz), Fräulein NN von</persName>
                   <persName type="title">
                      <roleName>Gräfin</roleName>
                   </persName>
@@ -6745,7 +6745,10 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                   <idno type="WIKIDATA">http://www.wikidata.org/entity/Q110366527</idno>
                </person>
                <person xml:id="emt_person_id__536">
-                  <persName type="name">Windischgrätz, Fräulein von (1691)</persName>
+                  <persName type="name">Windischgrätz, Katharina Elisabeth, vereh. Völkersam</persName>
+                  <persName type="function">
+                     <roleName>Hoffräulein bei Hedwig Elisabeth Sobieski</roleName>
+                  </persName>
                </person>
                <person xml:id="emt_person_id__537">
                   <persName type="name">Fräulein, das 1691 mit Hedwig Elisabeth von Pfalz-Neuburg nach Polen wollte</persName>
@@ -9037,9 +9040,6 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                      <date notBefore="1688-01-01" notAfter="1688-12-31">1688</date>
                   </death>
                   <idno type="URL">https://kaiserhof.geschichte.lmu.de/10357</idno>
-               </person>
-               <person xml:id="emt_person_id__746">
-                  <persName type="name">Yvelin de Roquemont, Sieur 1688</persName>
                </person>
                <person xml:id="emt_person_id__748">
                   <persName type="name">Wassenhoven (Wisenhoffen), Pater, 1688 in Wien</persName>
@@ -12179,7 +12179,10 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                   </persName>
                </person>
                <person xml:id="emt_person_id__1123">
-                  <persName type="name">Tellier(s), NN wird 1697/98 mit dem Maler Douven nach Italien geschickt</persName>
+                  <persName type="name">Thoilliey de Theilliers (Telliers), Paul Martin</persName>
+                  <persName type="function">
+                     <roleName>Hofkammerrat</roleName>
+                  </persName>
                </person>
                <person xml:id="emt_person_id__1157">
                   <persName type="name">Virmond, Hugo Damian von</persName>
@@ -14758,10 +14761,14 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                   </figure>
                </person>
                <person xml:id="emt_person_id__1558">
-                  <persName type="name">Beauvernoir / Bouuerman (1705, wegen Prinzessin Wilhelmine Karoline von Brandenburg-Ansbach)</persName>
+                  <persName type="name">Beauvernois, Alexis de</persName>
+                  <persName type="function">
+                     <roleName>Offizier</roleName>
+                  </persName>
+                  <idno type="URL">https://en.wikipedia.org/wiki/Philippe,_Chevalier_de_Lorraine</idno>
                </person>
                <person xml:id="emt_person_id__1559">
-                  <persName type="name">Beauvernoir, Frau des (1705, wegen Prinzessin Wilhelmine Karoline von Brandenburg-Ansbach)</persName>
+                  <persName type="name">Beauvernois, Eva Anoinette de, geb. Uffeln</persName>
                </person>
                <person xml:id="emt_person_id__1560">
                   <persName type="name">Desvieux (französischer Offizier, 1705 Gefangenenaustausch)</persName>
@@ -14967,7 +14974,23 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                   <idno type="URL">https://viecpro.acdh.oeaw.ac.at/persons/324022</idno>
                </person>
                <person xml:id="emt_person_id__1609">
-                  <persName type="name">Westerloh (1705 kaiserlicher Erlass/Schreiben seinetwegen)</persName>
+                  <persName type="name">Merode-Westerloo, Jean Philippe Eugène de</persName>
+                  <persName type="title">
+                     <roleName>Marquis</roleName>
+                  </persName>
+                  <birth>
+                     <date notBefore="1674-01-01" notAfter="1674-12-31">1674</date>
+                  </birth>
+                  <death>
+                     <date notBefore="1732-01-01" notAfter="1732-12-31">1732</date>
+                  </death>
+                  <idno type="GND">https://d-nb.info/gnd/120923866</idno>
+                  <idno type="WIKIDATA">http://www.wikidata.org/entity/Q315203</idno>
+                  <idno type="URL">https://de.wikipedia.org/wiki/Jean_Philippe_Eug%C3%A8ne_de_Merode-Westerloo</idno>
+                  <figure>
+                     <graphic url="emt_person_id__1609.jpg"/>
+                     <caption>Jean-Philippe-Eugène de Mérode-Westerloo.jpg</caption>
+                  </figure>
                </person>
                <person xml:id="emt_person_id__1610">
                   <persName type="name">Ferara, Alfonso</persName>
@@ -15738,10 +15761,17 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                   </figure>
                </person>
                <person xml:id="emt_person_id__1696">
-                  <persName type="name">Trichâteau, Marquis de</persName>
+                  <persName type="name">Trichâteau, Honoré-Henri-Arnold du Châtelet, Marquis de</persName>
+                  <persName type="title">
+                     <roleName>Marquis</roleName>
+                  </persName>
                   <persName type="function">
                      <roleName>lothringischer Gesandter in Münster 1706-1707</roleName>
                   </persName>
+                  <death>
+                     <date notBefore="1720-01-01" notAfter="1720-12-31">1720</date>
+                  </death>
+                  <idno type="URL">https://de.wikipedia.org/wiki/Haus_du_Ch%C3%A2telet#Linie_de_Trich%C3%A2teau</idno>
                </person>
                <person xml:id="emt_person_id__1697">
                   <persName type="name">Bartholdi-Micrander, Friedrich Heinrich von</persName>
@@ -16232,7 +16262,8 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                   <persName type="name">Rummel, Familie</persName>
                </person>
                <person xml:id="emt_person_id__1734">
-                  <persName type="name">Witt, Familie</persName>
+                  <persName type="name">von der Recke auf Witten, Familie</persName>
+                  <idno type="URL">https://wiki.genealogy.net/Herrschaft_Witten</idno>
                </person>
                <person xml:id="emt_person_id__1735">
                   <persName type="name">Welsperg, Joseph Karl von</persName>
@@ -17466,7 +17497,17 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                   <idno type="URL">http://www.genmarenostrum.com/pagine-lettere/letterad/doria/DORIA%20DEL%20CARRETTO.htm</idno>
                </person>
                <person xml:id="emt_person_id__1947">
-                  <persName type="name">Tursi, Tochter des (1710 erwähnt)</persName>
+                  <persName type="name">Cattolica, Costanza Teresa del Bosco e Sadoval, geb. Tursi, Principessa della</persName>
+                  <persName type="title">
+                     <roleName>Fürstin</roleName>
+                  </persName>
+                  <birth>
+                     <date notBefore="1661-01-01" notAfter="1661-12-31">1661</date>
+                  </birth>
+                  <death>
+                     <date notBefore="1729-01-01" notAfter="1729-12-31">1729</date>
+                  </death>
+                  <idno type="URL">http://www.genmarenostrum.com/pagine-lettere/letterad/doria/DORIA%20DEL%20CARRETTO.htm</idno>
                </person>
                <person xml:id="emt_person_id__1948">
                   <persName type="name">Kammertrabant, 1710 empfohlen</persName>
