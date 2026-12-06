@@ -9699,7 +9699,7 @@
   "322": {
     "id": 322,
     "order": "322.00000000000000000000",
-    "name": "Liechtenstein-Castelcorn, Karl von",
+    "name": "Liechtenstein-Kastelkorn, Karl von",
     "gnd": "https://d-nb.info/gnd/120079666",
     "other_url": "",
     "emt_id": "emt_person_id__322",
@@ -26901,16 +26901,16 @@
   "984": {
     "id": 984,
     "order": "916.00000000000000000000",
-    "name": "Geist (1696 Umkreis, 1705 Obersthofmeister von Pfalzgraf Karl Philipp)",
+    "name": "Hagen genannt Geist (Geist von Hagen), Erasmus Ulrich von",
     "gnd": "",
-    "other_url": "",
+    "other_url": "https://de.wikipedia.org/wiki/Hagen_genannt_Geist",
     "emt_id": "emt_person_id__984",
     "internal_comment": "",
     "color": "",
     "lebensdaten": "",
     "ndb": "",
     "year_of_birth": null,
-    "year_of_death": null,
+    "year_of_death": "1705",
     "wikidata_url": "",
     "wikidata_enriched": false,
     "img_name": "",
@@ -26919,13 +26919,19 @@
     "birth_date_written": "",
     "death_date_written": "",
     "geschlecht": "",
-    "funktionsbezeichnungen": "",
-    "unidentifiziert": true,
-    "titel": [],
+    "funktionsbezeichnungen": "Hofmarschall Karl Philipps von Pfalz-Neuburg",
+    "unidentifiziert": false,
+    "titel": [
+      {
+        "id": 19689,
+        "value": "Graf",
+        "color": "purple"
+      }
+    ],
     "geistlich": null,
     "Hofstaat": null,
     "Konfession": null,
-    "andere Quellen": ""
+    "andere Quellen": "Sinapius, Curiositäten, Bd. 2, S.92"
   },
   "1016": {
     "id": 1016,
@@ -43562,7 +43568,7 @@
   "2161": {
     "id": 2161,
     "order": "1482.00000000000000000000",
-    "name": "Kinsky, Vetter des Grafen Wenzel Norbert von Kinsky",
+    "name": "Kinsky, Karl",
     "gnd": "",
     "other_url": "",
     "emt_id": "emt_person_id__2161",
@@ -43580,13 +43586,19 @@
     "birth_date_written": "",
     "death_date_written": "",
     "geschlecht": "",
-    "funktionsbezeichnungen": "",
+    "funktionsbezeichnungen": "Prälat und Domkantor zu Breslau",
     "unidentifiziert": true,
-    "titel": [],
+    "titel": [
+      {
+        "id": 19689,
+        "value": "Graf",
+        "color": "purple"
+      }
+    ],
     "geistlich": null,
     "Hofstaat": null,
     "Konfession": null,
-    "andere Quellen": ""
+    "andere Quellen": "Sinapius, Curiositäten, Bd. 2, S. 123"
   },
   "2162": {
     "id": 2162,

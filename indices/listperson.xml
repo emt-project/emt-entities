@@ -4376,7 +4376,7 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                   </figure>
                </person>
                <person xml:id="emt_person_id__322">
-                  <persName type="name">Liechtenstein-Castelcorn, Karl von</persName>
+                  <persName type="name">Liechtenstein-Kastelkorn, Karl von</persName>
                   <persName type="title">
                      <roleName>Graf</roleName>
                   </persName>
@@ -11319,7 +11319,17 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                   <idno type="WIKIDATA">http://www.wikidata.org/entity/Q2087308</idno>
                </person>
                <person xml:id="emt_person_id__984">
-                  <persName type="name">Geist (1696 Umkreis, 1705 Obersthofmeister von Pfalzgraf Karl Philipp)</persName>
+                  <persName type="name">Hagen genannt Geist (Geist von Hagen), Erasmus Ulrich von</persName>
+                  <persName type="title">
+                     <roleName>Graf</roleName>
+                  </persName>
+                  <persName type="function">
+                     <roleName>Hofmarschall Karl Philipps von Pfalz-Neuburg</roleName>
+                  </persName>
+                  <death>
+                     <date notBefore="1705-01-01" notAfter="1705-12-31">1705</date>
+                  </death>
+                  <idno type="URL">https://de.wikipedia.org/wiki/Hagen_genannt_Geist</idno>
                </person>
                <person xml:id="emt_person_id__1016">
                   <persName type="name">Hois (Hoyos?), NN</persName>
@@ -18059,7 +18069,13 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                   <persName type="name">Abgesandter des Kurfürsten von Bayern beim Kaiser 1701</persName>
                </person>
                <person xml:id="emt_person_id__2161">
-                  <persName type="name">Kinsky, Vetter des Grafen Wenzel Norbert von Kinsky</persName>
+                  <persName type="name">Kinsky, Karl</persName>
+                  <persName type="title">
+                     <roleName>Graf</roleName>
+                  </persName>
+                  <persName type="function">
+                     <roleName>Prälat und Domkantor zu Breslau</roleName>
+                  </persName>
                </person>
                <person xml:id="emt_person_id__2162">
                   <persName type="name">Sara, alte Bedienstete von EMTs Mutter 1701</persName>
