@@ -95,7 +95,7 @@
     "birth_date_written": null,
     "death_date_written": null,
     "geschlecht": "m.",
-    "funktionsbezeichnungen": "Rektor des Jesuitenkollegs in Graz bis 1684, Beichtvater von Kaiserin Eleonora Magdalena 1684 bis 1705 (?)",
+    "funktionsbezeichnungen": "Beichtvater von Kaiserin Eleonora Magdalena",
     "unidentifiziert": false,
     "titel": [
       {
@@ -1645,7 +1645,7 @@
     "gnd": "",
     "other_url": "https://oberdeutsche-personendatenbank.digitale-sammlungen.de/Datenbank/Pottier,_Karl_(Jesuit)",
     "emt_id": "emt_person_id__52",
-    "internal_comment": "Duhr, Jesuiten, Band 3, S. 872 (vorher und nachher viele Beichtväter Pfalz-Neuburg, inkl. Rehm, Pontifeser etc.). vgl. Krieger, „Eine kaiserliche Brautwerbung in Kopenhagen 1697“. S. 166: JW schickte im Dez. 1696 einen Jesuiten „aus seiner Umgebung“ namens Karl von Pottier zur Bekehrung der Prinzessin nach Dänemark; der Artikel wertet dessen Berichte aus. Feldkamp, „Der Nachlass des Komponisten, Diplomaten und Bischofs Agostino Steffani (1654-1728) im Archiv der Propaganda Fide“, 308.: Pottier, Karl, SJ,kurpfälzischer Hofbeichtvater von Johann Wilhelm von der Pfalz, Missionar in Hannover; gest. 1722 in Trier. War offenbar Korrespondent von Steffani.   Duhr: Pottier war Luxemburger, blieb 10 Jahre Beichtvater JWs   Nach Lau, Regierungskollegien 266 war Pottier aber nur 1697-1702 Beichtvater JWs und ab 1702 war es Ferdinand Orban",
+    "internal_comment": "Beichtvater von Johann Wihelm von Pfalz-Neuburg 1697-1702\nDuhr, Jesuiten, Band 3, S. 872 (vorher und nachher viele Beichtväter Pfalz-Neuburg, inkl. Rehm, Pontifeser etc.). vgl. Krieger, „Eine kaiserliche Brautwerbung in Kopenhagen 1697“. S. 166: JW schickte im Dez. 1696 einen Jesuiten „aus seiner Umgebung“ namens Karl von Pottier zur Bekehrung der Prinzessin nach Dänemark; der Artikel wertet dessen Berichte aus. Feldkamp, „Der Nachlass des Komponisten, Diplomaten und Bischofs Agostino Steffani (1654-1728) im Archiv der Propaganda Fide“, 308.: Pottier, Karl, SJ,kurpfälzischer Hofbeichtvater von Johann Wilhelm von der Pfalz, Missionar in Hannover; gest. 1722 in Trier. War offenbar Korrespondent von Steffani.   Duhr: Pottier war Luxemburger, blieb 10 Jahre Beichtvater JWs   Nach Lau, Regierungskollegien 266 war Pottier aber nur 1697-1702 Beichtvater JWs und ab 1702 war es Ferdinand Orban",
     "color": null,
     "lebensdaten": null,
     "ndb": "",
@@ -1659,7 +1659,7 @@
     "birth_date_written": null,
     "death_date_written": null,
     "geschlecht": "m.",
-    "funktionsbezeichnungen": "Beichtvater von Johann Wihelm von Pfalz-Neuburg 1697-1702",
+    "funktionsbezeichnungen": "Beichtvater von Johann Wihelm von Pfalz-Neuburg",
     "unidentifiziert": false,
     "titel": [
       {
@@ -1671,7 +1671,7 @@
     "geistlich": "geistlich",
     "Hofstaat": "Pfalz-Neuburg",
     "Konfession": "katholisch",
-    "andere Quellen": ""
+    "andere Quellen": "Duhr, Geschichte III, 872.\n\nKrieger, Albert: Eine kaiserliche Brautwerbung in Kopenhagen 1697. Neue heidelberger Jahrbücher 9 (1899) 164-181."
   },
   "53": {
     "id": 53,
@@ -1873,11 +1873,11 @@
   "59": {
     "id": 59,
     "order": "59.00000000000000000000",
-    "name": "Tanner, Johann Evangelist SJ",
+    "name": "Tanner/Thanner, Johann Evangelist SJ",
     "gnd": "http://d-nb.info/gnd/117299367",
     "other_url": "",
     "emt_id": "emt_person_id__59",
-    "internal_comment": "Beichtvater EMT; Duhr, Jesuiten, Band 3,S. 795, 868",
+    "internal_comment": "Beichtvater EMT; Duhr, Jesuiten, Band 3,S. 795, 868.",
     "color": "",
     "lebensdaten": null,
     "ndb": "https://www.deutsche-biographie.de/sfzT0920.html#indexcontent",
@@ -1903,7 +1903,7 @@
     "geistlich": "geistlich",
     "Hofstaat": "Kaiserhof",
     "Konfession": "katholisch",
-    "andere Quellen": ""
+    "andere Quellen": "Duhr, Geschichte III, 795, 868f."
   },
   "60": {
     "id": 60,
@@ -4923,7 +4923,7 @@
     "gnd": "",
     "other_url": "https://viecpro.acdh.oeaw.ac.at/persons/320314",
     "emt_id": "emt_person_id__154",
-    "internal_comment": "Beichtvater Leopolds I., Duhr, Jesuiten, Band 3, S. 789-792. Leibnizkorrespondent https://leibniz-connection.adw-goe.de/src/webroot/persons/view/848 aber dort auch bestätigt, dass keine Normdaten. Todesjahr auch bestätigt bei https://www.jesuitica.be/wp-content/uploads/2020/05/Defuncti_1640-1740_vol_V_S_Z.pdf S.138",
+    "internal_comment": "Beichtvater Leopolds I., Duhr, Jesuiten, Band 3, S. 789-792. Leibnizkorrespondent  aber dort auch bestätigt, dass keine Normdaten. Todesjahr auch bestätigt bei https://www.jesuitica.be/wp-content/uploads/2020/05/Defuncti_1640-1740_vol_V_S_Z.pdf S.138",
     "color": "",
     "lebensdaten": "",
     "ndb": "",
@@ -4937,13 +4937,19 @@
     "birth_date_written": "",
     "death_date_written": "",
     "geschlecht": "m.",
-    "funktionsbezeichnungen": null,
+    "funktionsbezeichnungen": "Beichtvater Kaiser Leopolds I.",
     "unidentifiziert": false,
-    "titel": [],
+    "titel": [
+      {
+        "id": 19694,
+        "value": "Pater",
+        "color": "yellow"
+      }
+    ],
     "geistlich": "geistlich",
-    "Hofstaat": null,
+    "Hofstaat": "Kaiserhof",
     "Konfession": "katholisch",
-    "andere Quellen": ""
+    "andere Quellen": "Duhr, Geschichte III, 789-792.\n\nhttps://leibniz-connection.adw-goe.de/src/webroot/persons/view/848"
   },
   "155": {
     "id": 155,
@@ -5066,8 +5072,14 @@
     "death_date_written": "1679?",
     "geschlecht": "m.",
     "funktionsbezeichnungen": null,
-    "unidentifiziert": false,
-    "titel": [],
+    "unidentifiziert": true,
+    "titel": [
+      {
+        "id": 19694,
+        "value": "Pater",
+        "color": "yellow"
+      }
+    ],
     "geistlich": "geistlich",
     "Hofstaat": null,
     "Konfession": "katholisch",
@@ -7765,13 +7777,13 @@
     "order": "251.00000000000000000000",
     "name": "Sauter, Michael SJ",
     "gnd": "",
-    "other_url": "",
+    "other_url": "https://oberdeutsche-personendatenbank.digitale-sammlungen.de/Datenbank/Sauter,_Michael_(Schwaben)",
     "emt_id": "emt_person_id__251",
-    "internal_comment": "Wahrscheinlich Michael Sauter SJ, 1618-1684, siehe https://https://zdjp.si/wp-content/uploads/2023/11/AH-31-2023-2_JUZNIC.pdf",
+    "internal_comment": "nicht beichtvater EMTs - kommt bei Duhr III nur mehrfach als Rektor verschiedener Kollegien vor, nicht in VieCPro, und lt. Duhr ist Thanner in Wien von Anfang an Beichtvater von ihr.",
     "color": "",
     "lebensdaten": "",
     "ndb": "",
-    "year_of_birth": "1618",
+    "year_of_birth": null,
     "year_of_death": "1684",
     "wikidata_url": "",
     "wikidata_enriched": false,
@@ -7781,7 +7793,7 @@
     "birth_date_written": "",
     "death_date_written": "",
     "geschlecht": "m.",
-    "funktionsbezeichnungen": "Beichtvater der Kaiserin Eleonora Magdalena 1680-1684",
+    "funktionsbezeichnungen": "Rektor des Jesuitenkollegiums in Wien",
     "unidentifiziert": false,
     "titel": [
       {
@@ -7791,7 +7803,7 @@
       }
     ],
     "geistlich": "geistlich",
-    "Hofstaat": null,
+    "Hofstaat": "Kaiserhof",
     "Konfession": "katholisch",
     "andere Quellen": ""
   },
@@ -14750,7 +14762,7 @@
     "birth_date_written": "",
     "death_date_written": "",
     "geschlecht": "m.",
-    "funktionsbezeichnungen": "Leibarzt Kurfürst Philipp Wilhelms, Beichtvater Kurfürstin Elisabeth Amalias",
+    "funktionsbezeichnungen": "Leibarzt Kurfürst Philipp Wilhelms und Beichtvater Kurfürstin Elisabeth Amalias von Pfalz-Neuburg",
     "unidentifiziert": false,
     "titel": [
       {
@@ -14762,7 +14774,7 @@
     "geistlich": "geistlich",
     "Hofstaat": "Pfalz-Neuburg",
     "Konfession": "konvertiert (evangelisch HB, katholisch)",
-    "andere Quellen": ""
+    "andere Quellen": "Kofler, Ephrem: Gabriel Pontifeser und der Schatz zu Klausen. Neue Zeitschrift des Ferdinandeums für Tirol und Vorarlberg 10 (1844): 85–128, hier 118.\n\nKozák, Valentina Marguerite: Palace Networks at the Court of Carlos II: Maria Anna of Palatinate-Neuburg’s Confessor, Gabriel Pontifeser, and the Queen’s German Chamber (1690–1700). Renaissance and Reformation 43/4 (2021) 101–124, hier 107."
   },
   "504": {
     "id": 504,
@@ -17218,7 +17230,7 @@
     "gnd": "https://d-nb.info/gnd/1047376849",
     "other_url": "",
     "emt_id": "emt_person_id__595",
-    "internal_comment": "Duhr, Jesuiten, 872",
+    "internal_comment": "Duhr, Jesuiten, 872   bis 1695",
     "color": "",
     "lebensdaten": "",
     "ndb": "",
@@ -17232,7 +17244,7 @@
     "birth_date_written": "",
     "death_date_written": "",
     "geschlecht": "m.",
-    "funktionsbezeichnungen": "Jesuit, Beichtvater Johann Wilhlems von Pfalz-Neuburg bis 1695",
+    "funktionsbezeichnungen": "Jesuit, Beichtvater Johann Wilhlems von Pfalz-Neuburg",
     "unidentifiziert": false,
     "titel": [
       {
@@ -17242,9 +17254,9 @@
       }
     ],
     "geistlich": "geistlich",
-    "Hofstaat": null,
+    "Hofstaat": "Pfalz-Neuburg",
     "Konfession": "katholisch",
-    "andere Quellen": ""
+    "andere Quellen": "Duhr, Geschichte III, 872."
   },
   "596": {
     "id": 596,
@@ -19569,7 +19581,7 @@
     "death_date_written": "",
     "geschlecht": "m.",
     "funktionsbezeichnungen": "Beichtvater der Kaiserin Eleonora Gonzaga-Nevers",
-    "unidentifiziert": false,
+    "unidentifiziert": true,
     "titel": [],
     "geistlich": "geistlich",
     "Hofstaat": "Kaiserhof",
@@ -19801,9 +19813,15 @@
     "geschlecht": "m.",
     "funktionsbezeichnungen": "Beichtvater von Pfalzgraf Ludwig Anton",
     "unidentifiziert": false,
-    "titel": [],
+    "titel": [
+      {
+        "id": 19694,
+        "value": "Pater",
+        "color": "yellow"
+      }
+    ],
     "geistlich": "geistlich",
-    "Hofstaat": null,
+    "Hofstaat": "Pfalz-Neuburg",
     "Konfession": "katholisch",
     "andere Quellen": "Fejér, Defuncti II, 51.\n\nDuhr, Geschichte III, 885."
   },
@@ -20533,11 +20551,17 @@
     "geschlecht": "m.",
     "funktionsbezeichnungen": "",
     "unidentifiziert": false,
-    "titel": [],
+    "titel": [
+      {
+        "id": 19694,
+        "value": "Pater",
+        "color": "yellow"
+      }
+    ],
     "geistlich": "geistlich",
     "Hofstaat": null,
     "Konfession": "katholisch",
-    "andere Quellen": ""
+    "andere Quellen": "Schmidt, Erziehung, CXXXIV.\n\nDuhr, Geschichte III, 600.\n\nFefér, Defuncti II, 305."
   },
   "706": {
     "id": 706,
@@ -20561,8 +20585,14 @@
     "death_date_written": "",
     "geschlecht": "m.",
     "funktionsbezeichnungen": "",
-    "unidentifiziert": false,
-    "titel": [],
+    "unidentifiziert": true,
+    "titel": [
+      {
+        "id": 19694,
+        "value": "Pater",
+        "color": "yellow"
+      }
+    ],
     "geistlich": "geistlich",
     "Hofstaat": null,
     "Konfession": "katholisch",
@@ -29925,8 +29955,8 @@
     "img_source": "",
     "birth_date_written": "",
     "death_date_written": "",
-    "geschlecht": "",
-    "funktionsbezeichnungen": "Beichtvater Elisabeth Amalias von Pfalz-Neuburg 1698-1701",
+    "geschlecht": "m.",
+    "funktionsbezeichnungen": "Beichtvater von Kurfürstin Elisabeth Amalia von Pfalz-Neuburg",
     "unidentifiziert": false,
     "titel": [
       {
@@ -29935,9 +29965,9 @@
         "color": "yellow"
       }
     ],
-    "geistlich": null,
-    "Hofstaat": null,
-    "Konfession": null,
+    "geistlich": "geistlich",
+    "Hofstaat": "Pfalz-Neuburg",
+    "Konfession": "katholisch",
     "andere Quellen": ""
   },
   "1213": {
@@ -32124,9 +32154,15 @@
     "birth_date_written": "",
     "death_date_written": "",
     "geschlecht": "m.",
-    "funktionsbezeichnungen": "Beichtvater von Kurfürstin Elisabeth Amalie bis 1709, 1714 Beichtvater von Karl Philipp von Pfalz-Neuburg",
+    "funktionsbezeichnungen": "Beichtvater von Kurfürstin Elisabeth Amalie und von Karl Philipp von Pfalz-Neuburg",
     "unidentifiziert": false,
-    "titel": [],
+    "titel": [
+      {
+        "id": 19694,
+        "value": "Pater",
+        "color": "yellow"
+      }
+    ],
     "geistlich": "geistlich",
     "Hofstaat": null,
     "Konfession": "katholisch",
@@ -33014,7 +33050,7 @@
     "geistlich": "geistlich",
     "Hofstaat": "Spanien",
     "Konfession": "katholisch",
-    "andere Quellen": ""
+    "andere Quellen": "Kozák, Valentina Marguerite: Palace Networks at the Court of Carlos II: Maria Anna of Palatinate-Neuburg’s Confessor, Gabriel Pontifeser, and the Queen’s German Chamber (1690–1700). Renaissance and Reformation 43/4 (2021) 101–124."
   },
   "1447": {
     "id": 1447,
@@ -33492,8 +33528,14 @@
     "death_date_written": "",
     "geschlecht": "m.",
     "funktionsbezeichnungen": "",
-    "unidentifiziert": false,
-    "titel": [],
+    "unidentifiziert": true,
+    "titel": [
+      {
+        "id": 19694,
+        "value": "Pater",
+        "color": "yellow"
+      }
+    ],
     "geistlich": "geistlich",
     "Hofstaat": null,
     "Konfession": "katholisch",
@@ -33506,7 +33548,7 @@
     "gnd": "https://d-nb.info/gnd/122385888",
     "other_url": "",
     "emt_id": "emt_person_id__1495",
-    "internal_comment": "Duhr siehe Pottier. Ich habe ihn auch für chiffriert \"Bourpan\" in EMT o.D.1704 45/7-39 getaggt, weil mir aus dem Kontext klar scheint, dass sie die Chiffren verwechselt hat (habe vorher bei Bittner gecheckt: kein Bourpan oder ähnlich)",
+    "internal_comment": "ab 1702 Duhr siehe Pottier. Ich habe ihn auch für chiffriert \"Bourpan\" in EMT o.D.1704 45/7-39 getaggt, weil mir aus dem Kontext klar scheint, dass sie die Chiffren verwechselt hat (habe vorher bei Bittner gecheckt: kein Bourpan oder ähnlich)",
     "color": "",
     "lebensdaten": "",
     "ndb": "https://www.deutsche-biographie.de/pnd122385888.html#indexcontent",
@@ -33520,7 +33562,7 @@
     "birth_date_written": "",
     "death_date_written": "",
     "geschlecht": "m.",
-    "funktionsbezeichnungen": "Beichtvater von Johann Wihelm von Pfalz-Neuburg ab 1702",
+    "funktionsbezeichnungen": "Beichtvater von Johann Wihelm von Pfalz-Neuburg",
     "unidentifiziert": false,
     "titel": [
       {
@@ -35512,11 +35554,17 @@
     "geschlecht": "m.",
     "funktionsbezeichnungen": "Beichtvater von Elisabeth Christine von Braunschweig-Wolfenbüttel",
     "unidentifiziert": false,
-    "titel": [],
+    "titel": [
+      {
+        "id": 19694,
+        "value": "Pater",
+        "color": "yellow"
+      }
+    ],
     "geistlich": "geistlich",
     "Hofstaat": null,
     "Konfession": "katholisch",
-    "andere Quellen": ""
+    "andere Quellen": "Duhr, Geschichte IV/2, 435-437."
   },
   "1562": {
     "id": 1562,
@@ -37961,17 +38009,23 @@
     "ndb": "",
     "year_of_birth": "1654",
     "year_of_death": "1711",
-    "wikidata_url": "",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q55874586",
     "wikidata_enriched": false,
     "img_name": "",
-    "img_fetched": false,
+    "img_fetched": true,
     "img_source": "",
     "birth_date_written": "",
     "death_date_written": "",
     "geschlecht": "m.",
-    "funktionsbezeichnungen": "Beichtvater Kaiser Josephs I. und Kaiserin Amalia Wilhelminas",
+    "funktionsbezeichnungen": "Beichtvater von Kaiser Joseph I. und Kaiserin Amalia Wilhelmina",
     "unidentifiziert": false,
-    "titel": [],
+    "titel": [
+      {
+        "id": 19694,
+        "value": "Pater",
+        "color": "yellow"
+      }
+    ],
     "geistlich": "geistlich",
     "Hofstaat": "Kaiserhof",
     "Konfession": "katholisch",
@@ -41220,7 +41274,7 @@
     "birth_date_written": "",
     "death_date_written": "",
     "geschlecht": "m.",
-    "funktionsbezeichnungen": "Beichtvater",
+    "funktionsbezeichnungen": "Beichtvater des sächsischen Kurprinzen Friedrich August II.",
     "unidentifiziert": false,
     "titel": [
       {
@@ -41230,7 +41284,7 @@
       }
     ],
     "geistlich": "geistlich",
-    "Hofstaat": null,
+    "Hofstaat": "",
     "Konfession": "katholisch",
     "andere Quellen": ""
   },

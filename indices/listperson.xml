@@ -109,7 +109,7 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                      <roleName>Pater</roleName>
                   </persName>
                   <persName type="function">
-                     <roleName>Rektor des Jesuitenkollegs in Graz bis 1684, Beichtvater von Kaiserin Eleonora Magdalena 1684 bis 1705 (?)</roleName>
+                     <roleName>Beichtvater von Kaiserin Eleonora Magdalena</roleName>
                   </persName>
                   <birth>
                      <date notBefore="1635-01-01" notAfter="1635-12-31">1635</date>
@@ -926,7 +926,7 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                      <roleName>Pater</roleName>
                   </persName>
                   <persName type="function">
-                     <roleName>Beichtvater von Johann Wihelm von Pfalz-Neuburg 1697-1702</roleName>
+                     <roleName>Beichtvater von Johann Wihelm von Pfalz-Neuburg</roleName>
                   </persName>
                   <death>
                      <date notBefore="1722-01-01" notAfter="1722-12-31">1722</date>
@@ -1012,7 +1012,7 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                   <idno type="WIKIDATA">http://www.wikidata.org/entity/Q88477</idno>
                </person>
                <person xml:id="emt_person_id__59">
-                  <persName type="name">Tanner, Johann Evangelist SJ</persName>
+                  <persName type="name">Tanner/Thanner, Johann Evangelist SJ</persName>
                   <persName type="title">
                      <roleName>Pater</roleName>
                   </persName>
@@ -2394,6 +2394,12 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                </person>
                <person xml:id="emt_person_id__154">
                   <persName type="name">Stettinger, Christoph  SJ</persName>
+                  <persName type="title">
+                     <roleName>Pater</roleName>
+                  </persName>
+                  <persName type="function">
+                     <roleName>Beichtvater Kaiser Leopolds I.</roleName>
+                  </persName>
                   <birth>
                      <date notBefore="1628-01-01" notAfter="1628-12-31">1628</date>
                   </birth>
@@ -2443,6 +2449,9 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                </person>
                <person xml:id="emt_person_id__158">
                   <persName type="name">Pater Joseph (Nadasch SJ?)</persName>
+                  <persName type="title">
+                     <roleName>Pater</roleName>
+                  </persName>
                   <idno type="URL">https://viecpro.acdh.oeaw.ac.at/persons/165793</idno>
                </person>
                <person xml:id="emt_person_id__159">
@@ -3604,14 +3613,12 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                      <roleName>Pater</roleName>
                   </persName>
                   <persName type="function">
-                     <roleName>Beichtvater der Kaiserin Eleonora Magdalena 1680-1684</roleName>
+                     <roleName>Rektor des Jesuitenkollegiums in Wien</roleName>
                   </persName>
-                  <birth>
-                     <date notBefore="1618-01-01" notAfter="1618-12-31">1618</date>
-                  </birth>
                   <death>
                      <date notBefore="1684-01-01" notAfter="1684-12-31">1684</date>
                   </death>
+                  <idno type="URL">https://oberdeutsche-personendatenbank.digitale-sammlungen.de/Datenbank/Sauter,_Michael_(Schwaben)</idno>
                </person>
                <person xml:id="emt_person_id__252">
                   <persName type="name">Philipp IV. von Spanien</persName>
@@ -6384,7 +6391,7 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                      <roleName>Pater</roleName>
                   </persName>
                   <persName type="function">
-                     <roleName>Leibarzt Kurfürst Philipp Wilhelms, Beichtvater Kurfürstin Elisabeth Amalias</roleName>
+                     <roleName>Leibarzt Kurfürst Philipp Wilhelms und Beichtvater Kurfürstin Elisabeth Amalias von Pfalz-Neuburg</roleName>
                   </persName>
                   <birth>
                      <date notBefore="1629-01-01" notAfter="1629-12-31">1629</date>
@@ -7315,7 +7322,7 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                      <roleName>Pater</roleName>
                   </persName>
                   <persName type="function">
-                     <roleName>Jesuit, Beichtvater Johann Wilhlems von Pfalz-Neuburg bis 1695</roleName>
+                     <roleName>Jesuit, Beichtvater Johann Wilhlems von Pfalz-Neuburg</roleName>
                   </persName>
                   <birth>
                      <date notBefore="1635-01-01" notAfter="1635-12-31">1635</date>
@@ -8385,6 +8392,9 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                </person>
                <person xml:id="emt_person_id__679">
                   <persName type="name">Dorm, Ernst SJ</persName>
+                  <persName type="title">
+                     <roleName>Pater</roleName>
+                  </persName>
                   <persName type="function">
                      <roleName>Beichtvater von Pfalzgraf Ludwig Anton</roleName>
                   </persName>
@@ -8629,6 +8639,9 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                </person>
                <person xml:id="emt_person_id__705">
                   <persName type="name">Herwartz, Peter SJ</persName>
+                  <persName type="title">
+                     <roleName>Pater</roleName>
+                  </persName>
                   <death>
                      <date notBefore="1696-01-01" notAfter="1696-12-31">1696</date>
                   </death>
@@ -8636,6 +8649,9 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                </person>
                <person xml:id="emt_person_id__706">
                   <persName type="name">Jesuit, Prokurator der böhmischen Provinz 1687</persName>
+                  <persName type="title">
+                     <roleName>Pater</roleName>
+                  </persName>
                </person>
                <person xml:id="emt_person_id__707">
                   <persName type="name">Fugger von Kirchberg, Magdalena Theresia, vereh. Mollard</persName>
@@ -12595,7 +12611,7 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                      <roleName>Pater</roleName>
                   </persName>
                   <persName type="function">
-                     <roleName>Beichtvater Elisabeth Amalias von Pfalz-Neuburg 1698-1701</roleName>
+                     <roleName>Beichtvater von Kurfürstin Elisabeth Amalia von Pfalz-Neuburg</roleName>
                   </persName>
                   <death>
                      <date notBefore="1701-01-01" notAfter="1701-12-31">1701</date>
@@ -13492,8 +13508,11 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                </person>
                <person xml:id="emt_person_id__1321">
                   <persName type="name">Staudacher, Nikolaus SJ</persName>
+                  <persName type="title">
+                     <roleName>Pater</roleName>
+                  </persName>
                   <persName type="function">
-                     <roleName>Beichtvater von Kurfürstin Elisabeth Amalie bis 1709, 1714 Beichtvater von Karl Philipp von Pfalz-Neuburg</roleName>
+                     <roleName>Beichtvater von Kurfürstin Elisabeth Amalie und von Karl Philipp von Pfalz-Neuburg</roleName>
                   </persName>
                   <birth>
                      <date notBefore="1660-01-01" notAfter="1660-12-31">1660</date>
@@ -14045,6 +14064,9 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                </person>
                <person xml:id="emt_person_id__1494">
                   <persName type="name">Beichtvater der Neuburger Karmelitinnen 1702</persName>
+                  <persName type="title">
+                     <roleName>Pater</roleName>
+                  </persName>
                </person>
                <person xml:id="emt_person_id__1495">
                   <persName type="name">Orban, Ferdinand SJ</persName>
@@ -14052,7 +14074,7 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                      <roleName>Pater</roleName>
                   </persName>
                   <persName type="function">
-                     <roleName>Beichtvater von Johann Wihelm von Pfalz-Neuburg ab 1702</roleName>
+                     <roleName>Beichtvater von Johann Wihelm von Pfalz-Neuburg</roleName>
                   </persName>
                   <birth>
                      <date notBefore="1655-01-01" notAfter="1655-12-31">1655</date>
@@ -14859,6 +14881,9 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                </person>
                <person xml:id="emt_person_id__1561">
                   <persName type="name">Plöckner, Wolfgang SJ</persName>
+                  <persName type="title">
+                     <roleName>Pater</roleName>
+                  </persName>
                   <persName type="function">
                      <roleName>Beichtvater von Elisabeth Christine von Braunschweig-Wolfenbüttel</roleName>
                   </persName>
@@ -15921,8 +15946,11 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                </person>
                <person xml:id="emt_person_id__1701">
                   <persName type="name">Bischoff, Engelbert SJ</persName>
+                  <persName type="title">
+                     <roleName>Pater</roleName>
+                  </persName>
                   <persName type="function">
-                     <roleName>Beichtvater Kaiser Josephs I. und Kaiserin Amalia Wilhelminas</roleName>
+                     <roleName>Beichtvater von Kaiser Joseph I. und Kaiserin Amalia Wilhelmina</roleName>
                   </persName>
                   <birth>
                      <date notBefore="1654-01-01" notAfter="1654-12-31">1654</date>
@@ -15931,6 +15959,7 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                      <date notBefore="1711-01-01" notAfter="1711-12-31">1711</date>
                   </death>
                   <idno type="GND">https://d-nb.info/gnd/124773435</idno>
+                  <idno type="WIKIDATA">http://www.wikidata.org/entity/Q55874586</idno>
                   <idno type="URL">https://viecpro.acdh.oeaw.ac.at/persons/246923</idno>
                </person>
                <person xml:id="emt_person_id__1702">
@@ -17249,7 +17278,7 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                      <roleName>Pater</roleName>
                   </persName>
                   <persName type="function">
-                     <roleName>Beichtvater</roleName>
+                     <roleName>Beichtvater des sächsischen Kurprinzen Friedrich August II.</roleName>
                   </persName>
                   <birth>
                      <date notBefore="1629-01-01" notAfter="1629-12-31">1629</date>
