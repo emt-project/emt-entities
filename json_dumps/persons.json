@@ -628,7 +628,7 @@
     "birth_date_written": null,
     "death_date_written": null,
     "geschlecht": null,
-    "funktionsbezeichnungen": "Leibarzt",
+    "funktionsbezeichnungen": "kaiserlicher Leibarzt",
     "unidentifiziert": false,
     "titel": [
       {
@@ -1659,7 +1659,7 @@
     "birth_date_written": null,
     "death_date_written": null,
     "geschlecht": "m.",
-    "funktionsbezeichnungen": "Beichtvater von Johann Wihelm von Pfalz-Neuburg",
+    "funktionsbezeichnungen": "Beichtvater von Kurfürst Johann Wihelm von Pfalz-Neuburg",
     "unidentifiziert": false,
     "titel": [
       {
@@ -1891,7 +1891,7 @@
     "birth_date_written": null,
     "death_date_written": null,
     "geschlecht": "m.",
-    "funktionsbezeichnungen": "Beichtvater",
+    "funktionsbezeichnungen": "Beichtvater von Kaiserin Eleonora Magdalena von Pfalz-Neuburg",
     "unidentifiziert": false,
     "titel": [
       {
@@ -2515,10 +2515,10 @@
     "ndb": "https://www.deutsche-biographie.de/pnd129971219.html#indexcontent",
     "year_of_birth": "1657",
     "year_of_death": "1686",
-    "wikidata_url": "",
+    "wikidata_url": "https://www.bavarikon.de/search?terms=133554848",
     "wikidata_enriched": true,
     "img_name": null,
-    "img_fetched": false,
+    "img_fetched": true,
     "img_source": null,
     "birth_date_written": null,
     "death_date_written": null,
@@ -3181,7 +3181,7 @@
     "birth_date_written": null,
     "death_date_written": null,
     "geschlecht": null,
-    "funktionsbezeichnungen": "Leibarzt",
+    "funktionsbezeichnungen": "Leibarzt von Kaiserin Eleonora Magdalena von Pfalz-Neuburg",
     "unidentifiziert": false,
     "titel": [
       {
@@ -4937,7 +4937,7 @@
     "birth_date_written": "",
     "death_date_written": "",
     "geschlecht": "m.",
-    "funktionsbezeichnungen": "Beichtvater Kaiser Leopolds I.",
+    "funktionsbezeichnungen": "Beichtvater von Kaiser Leopold I.",
     "unidentifiziert": false,
     "titel": [
       {
@@ -6222,7 +6222,7 @@
     "birth_date_written": "",
     "death_date_written": "",
     "geschlecht": null,
-    "funktionsbezeichnungen": "Leibarzt in Wien",
+    "funktionsbezeichnungen": "kaiserlicher Leibarzt",
     "unidentifiziert": false,
     "titel": [
       {
@@ -8311,7 +8311,7 @@
     "birth_date_written": "",
     "death_date_written": "",
     "geschlecht": null,
-    "funktionsbezeichnungen": "Leibarzt",
+    "funktionsbezeichnungen": "kaiserlicher Leibarzt",
     "unidentifiziert": false,
     "titel": [
       {
@@ -10085,14 +10085,14 @@
     "id": 333,
     "order": "333.00000000000000000000",
     "name": "Melm (Mehlheim), Gottfried",
-    "gnd": "",
-    "other_url": "https://www.drmelm.de/wp-content/uploads/2024/11/Chronik-Melmsche-Apotheke.pdf",
+    "gnd": "https://explore.gnd.network/gnd/1243946083",
+    "other_url": "",
     "emt_id": "emt_person_id__333",
-    "internal_comment": "Lau, Regierungskollegien II, 261\nProtestant, aber 1682 für Nachfolge Huber als EMTs Leibarzt von PW vorgeschlagen",
+    "internal_comment": "Protestant, aber 1682 für Nachfolge Huber als EMTs Leibarzt von PW vorgeschlagen\nLeibarzt JWs 1679-1686. Konfession: in Wachsmuth-Melm steht ausdrücklich und ausführlich, dass die FAmilie seit den 1730 und Gottfried reformiert waren und er das auch blieb als Leibarzt.",
     "color": "",
     "lebensdaten": "",
     "ndb": "",
-    "year_of_birth": null,
+    "year_of_birth": "1637",
     "year_of_death": "1686",
     "wikidata_url": "",
     "wikidata_enriched": false,
@@ -10101,8 +10101,8 @@
     "img_source": "",
     "birth_date_written": "",
     "death_date_written": "",
-    "geschlecht": "",
-    "funktionsbezeichnungen": "Leibarzt Johann Wilhelms 1679-1686",
+    "geschlecht": "m.",
+    "funktionsbezeichnungen": "Leibarzt von Kurfürst Philipp Wilhelm und Kurprinz Johann Wilhelm von Pfalz-Neuburg",
     "unidentifiziert": false,
     "titel": [
       {
@@ -10112,9 +10112,9 @@
       }
     ],
     "geistlich": null,
-    "Hofstaat": null,
-    "Konfession": null,
-    "andere Quellen": ""
+    "Hofstaat": "Pfalz-Neuburg",
+    "Konfession": "evangelisch H.B.",
+    "andere Quellen": "Lau, Regierungskollegien II, 261.\n\nWachsmuth-Melm, Carl-Ludwig/Rico Quaschny: 300 Jahre im Dienst der Gesundheit. Ein Streifzug durch die Geschichte der Apothekerfamilie Wachsmuth-Melm 1703-2003. (Oerlinghausen 2003) 10-18."
   },
   "334": {
     "id": 334,
@@ -10137,7 +10137,7 @@
     "birth_date_written": "",
     "death_date_written": "",
     "geschlecht": "",
-    "funktionsbezeichnungen": null,
+    "funktionsbezeichnungen": "Leibarzt von Erzherzogin (Pfalzgräfin) Maria Josepha",
     "unidentifiziert": true,
     "titel": [
       {
@@ -10172,7 +10172,7 @@
     "birth_date_written": "",
     "death_date_written": "",
     "geschlecht": "m.",
-    "funktionsbezeichnungen": "Leibarzt Kaiser Leopolds I.",
+    "funktionsbezeichnungen": "Leibarzt von Kaiser Leopold I.",
     "unidentifiziert": false,
     "titel": [
       {
@@ -10207,7 +10207,7 @@
     "birth_date_written": "um 1640",
     "death_date_written": "",
     "geschlecht": "",
-    "funktionsbezeichnungen": "Leibarzt",
+    "funktionsbezeichnungen": "kaiserlicher Leibarzt",
     "unidentifiziert": false,
     "titel": [
       {
@@ -11313,7 +11313,7 @@
     "birth_date_written": "",
     "death_date_written": "",
     "geschlecht": "",
-    "funktionsbezeichnungen": "pfälzischer Leibarzt",
+    "funktionsbezeichnungen": "pfalz-neuburgischer Leibarzt",
     "unidentifiziert": false,
     "titel": [
       {
@@ -11476,7 +11476,7 @@
     "birth_date_written": "",
     "death_date_written": "",
     "geschlecht": "",
-    "funktionsbezeichnungen": "Leibarzt",
+    "funktionsbezeichnungen": "kaiserlicher Leibarzt",
     "unidentifiziert": true,
     "titel": [],
     "geistlich": null,
@@ -13051,7 +13051,7 @@
     "gnd": "https://d-nb.info/gnd/133554848",
     "other_url": "https://hdbg.eu/kloster/index.php/chorherren/detail?id=29",
     "emt_id": "emt_person_id__436",
-    "internal_comment": "",
+    "internal_comment": "Propst von Sankt Florian 1667-1689",
     "color": "",
     "lebensdaten": "",
     "ndb": "https://www.deutsche-biographie.de/pnd133554848.html#indexcontent",
@@ -13065,13 +13065,13 @@
     "birth_date_written": "",
     "death_date_written": "",
     "geschlecht": "m.",
-    "funktionsbezeichnungen": "Propst von Sankt Florian 1667-1689",
+    "funktionsbezeichnungen": "Propst von Sankt Florian (Bayern)",
     "unidentifiziert": false,
     "titel": [],
     "geistlich": "geistlich",
     "Hofstaat": null,
     "Konfession": "katholisch",
-    "andere Quellen": ""
+    "andere Quellen": "https://www.bavarikon.de/search?terms=133554848"
   },
   "437": {
     "id": 437,
@@ -14762,7 +14762,7 @@
     "birth_date_written": "",
     "death_date_written": "",
     "geschlecht": "m.",
-    "funktionsbezeichnungen": "Leibarzt Kurfürst Philipp Wilhelms und Beichtvater Kurfürstin Elisabeth Amalias von Pfalz-Neuburg",
+    "funktionsbezeichnungen": "Leibarzt von Kurfürst Philipp Wilhelm und Beichtvater von Kurfürstin Elisabeth Amalia von Pfalz-Neuburg",
     "unidentifiziert": false,
     "titel": [
       {
@@ -16581,7 +16581,7 @@
     "birth_date_written": "",
     "death_date_written": "",
     "geschlecht": "",
-    "funktionsbezeichnungen": "",
+    "funktionsbezeichnungen": "Leibarzt von Kurfürst Philipp Wilhelm von Pfalz-Neuburg",
     "unidentifiziert": true,
     "titel": [
       {
@@ -17226,7 +17226,7 @@
   "595": {
     "id": 595,
     "order": "590.00000000000000000000",
-    "name": "Weisweiler, Heinrich",
+    "name": "Weisweiler, Heinrich SJ",
     "gnd": "https://d-nb.info/gnd/1047376849",
     "other_url": "",
     "emt_id": "emt_person_id__595",
@@ -17244,7 +17244,7 @@
     "birth_date_written": "",
     "death_date_written": "",
     "geschlecht": "m.",
-    "funktionsbezeichnungen": "Jesuit, Beichtvater Johann Wilhlems von Pfalz-Neuburg",
+    "funktionsbezeichnungen": "Beichtvater von Kurfürst Johann Wilhlems von Pfalz-Neuburg",
     "unidentifiziert": false,
     "titel": [
       {
@@ -18176,20 +18176,20 @@
     "gnd": "",
     "other_url": "https://gw.geneanet.org/cvpolier?lang=de&n=fugger&p=maria+katharina",
     "emt_id": "emt_person_id__626",
-    "internal_comment": "als Tochter von Franz Ernst Graf Fugger greifbar bisher nur auf https://gw.geneanet.org/cvpolier?lang=de&n=fugger&oc=0&p=franz+ernst  getaggt (nach Überlegung ohne cert low), weil sie vom Alter und der Angabe, ihr Vater sei kaiserlicher Geheimrat, her passt. Lau, Regierungskollegien 287 erwähnt auch eine Gräfin Maria Katharina, Tochter von Graf Paul von Fugger als Hofdame von Kurfürstin Anna Maria Luisa 1696-1704. Sie ist aber schon 1675 geboren und somit nicht mehr klein, und ihr Vater ist Reichshofrat, sodass EMT vermutlich nicht Geheimrat sondern Rhr geschrieben hätte. Zu ihm https://de.wikipedia.org/wiki/Paul_Fugger   und zu seiner Tochter https://gw.geneanet.org/cvpolier?lang=de&n=fugger&p=maria+katharina",
+    "internal_comment": "als Tochter von Franz Ernst Graf Fugger greifbar bisher nur auf https://gw.geneanet.org/cvpolier?lang=de&n=fugger&oc=0&p=franz+ernst  getaggt (nach Überlegung ohne cert low), weil sie vom Alter und der Angabe, ihr Vater sei kaiserlicher Geheimrat, her passt. Lau, Regierungskollegien 287 erwähnt auch eine Gräfin Maria Katharina, Tochter von Graf Paul von Fugger als Hofdame von Kurfürstin Anna Maria Luisa 1696-1704. Sie ist aber schon 1675 geboren und somit nicht mehr klein, und ihr Vater ist Reichshofrat, sodass EMT vermutlich nicht Geheimrat sondern Rhr geschrieben hätte. Zu ihm https://de.wikipedia.org/wiki/Paul_Fugger   und zu seiner Tochter https://gw.geneanet.org/cvpolier?lang=de&n=fugger&p=maria+katharina\n\nhier gibt es auch ihre Lebensdaten im Eintrag ihres Vaters https://bg.wikipedia.org/wiki/%D0%A4%D1%80%D0%B0%D0%BD%D1%86_%D0%95%D1%80%D0%BD%D1%81%D1%82_%D0%A4%D1%83%D0%B3%D0%B5%D1%80_%D1%84%D0%BE%D0%BD_%D0%9A%D0%B8%D1%80%D1%85%D0%B1%D0%B5%D1%80%D0%B3-%D0%92%D0%B0%D0%B9%D1%81%D0%B5%D0%BD%D1%85%D0%BE%D1%80%D0%BD",
     "color": "",
     "lebensdaten": "",
     "ndb": "",
     "year_of_birth": "1680",
     "year_of_death": "1753",
-    "wikidata_url": "",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q102536893",
     "wikidata_enriched": false,
     "img_name": "",
-    "img_fetched": false,
+    "img_fetched": true,
     "img_source": "",
     "birth_date_written": "",
     "death_date_written": "",
-    "geschlecht": "",
+    "geschlecht": "f.",
     "funktionsbezeichnungen": "",
     "unidentifiziert": false,
     "titel": [
@@ -18201,7 +18201,7 @@
     ],
     "geistlich": null,
     "Hofstaat": null,
-    "Konfession": null,
+    "Konfession": "katholisch",
     "andere Quellen": ""
   },
   "627": {
@@ -19580,7 +19580,7 @@
     "birth_date_written": "",
     "death_date_written": "",
     "geschlecht": "m.",
-    "funktionsbezeichnungen": "Beichtvater der Kaiserin Eleonora Gonzaga-Nevers",
+    "funktionsbezeichnungen": "Beichtvater von Kaiserin Eleonora Gonzaga-Nevers",
     "unidentifiziert": true,
     "titel": [],
     "geistlich": "geistlich",
@@ -21684,11 +21684,11 @@
   "744": {
     "id": 744,
     "order": "739.00000000000000000000",
-    "name": "Sipi (Sixi?) von Stuhlweißenburg / Székesfehérvár 1688",
+    "name": "Sipahi von Stuhlweißenburg / Székesfehérvár 1688",
     "gnd": "",
     "other_url": "",
     "emt_id": "emt_person_id__744",
-    "internal_comment": "kommt zur Übergabe der Stadt nach Wien\nes kann sich aber auch um einen kaiserlichen Militär handeln, denn er kommt auf der Post nach Wien!",
+    "internal_comment": "kommt zur Übergabe der Stadt nach Wien, ist ein militärischer Rang (Auskunft Cziráki)",
     "color": "",
     "lebensdaten": "",
     "ndb": "",
@@ -21752,7 +21752,7 @@
     "gnd": "",
     "other_url": "",
     "emt_id": "emt_person_id__748",
-    "internal_comment": "gibt sein Urteil ab in Hinblick auf die nach dem Tod des Kurfürsten in Köln anstehende Wahl eines Nachfolgers, Juni 1688 ist W. in Wien; wird im März 1689 in Wien erwartet\nschreibt im April 1689 ein Gutachten in Wien wegen portugiesischer Sache ab.  EMT lässt ihn 1698 kommen anscheinend wg. Lebenswandel der Brüder Franz Ludwig und Karl samt Forstmeister in Schlesiennichts Passendes bei Lau oder VieCPro gefunden. In Duhr Bd. 3, S. 64 wird ein Jesuitenrektor Ignaz Wassenhoven erwähnt, aber unklar, wo Rektor. Googlesuche: scheints 1638-1714, publiziert hat er auch, aber nichts Gescheites zu finden",
+    "internal_comment": "gibt sein Urteil ab in Hinblick auf die nach dem Tod des Kurfürsten in Köln anstehende Wahl eines Nachfolgers, Juni 1688 ist W. in Wien; wird im März 1689 in Wien erwartet\nschreibt im April 1689 ein Gutachten in Wien wegen portugiesischer Sache ab.  EMT lässt ihn 1698 kommen anscheinend wg. Lebenswandel der Brüder Franz Ludwig und Karl samt Forstmeister in Schlesien nichts Passendes bei Lau oder VieCPro gefunden. In Duhr Bd. 3, S. 64 wird ein Jesuitenrektor Ignaz Wassenhoven erwähnt, aber unklar, wo Rektor. Googlesuche: scheints 1638-1714, publiziert hat er auch, aber nichts Gescheites zu finden",
     "color": "",
     "lebensdaten": "",
     "ndb": "",
@@ -21767,7 +21767,7 @@
     "death_date_written": "",
     "geschlecht": "m.",
     "funktionsbezeichnungen": "",
-    "unidentifiziert": false,
+    "unidentifiziert": true,
     "titel": [],
     "geistlich": "geistlich",
     "Hofstaat": null,
@@ -25606,7 +25606,7 @@
     "birth_date_written": "",
     "death_date_written": "",
     "geschlecht": "m.",
-    "funktionsbezeichnungen": "Beichtvater Philipp Wilhelms",
+    "funktionsbezeichnungen": "Beichtvater von Kurfürst Philipp Wilhelm von Pfalz-Neuburg",
     "unidentifiziert": false,
     "titel": [
       {
@@ -30281,8 +30281,8 @@
     "img_source": "",
     "birth_date_written": "",
     "death_date_written": "",
-    "geschlecht": "",
-    "funktionsbezeichnungen": "kaiserlicher Geheimrat und Kämmerer",
+    "geschlecht": "m.",
+    "funktionsbezeichnungen": "kaiserlicher Kämmerer und Geheimrat",
     "unidentifiziert": false,
     "titel": [
       {
@@ -30292,9 +30292,9 @@
       }
     ],
     "geistlich": null,
-    "Hofstaat": null,
-    "Konfession": null,
-    "andere Quellen": ""
+    "Hofstaat": "Kaiserhof",
+    "Konfession": "katholisch",
+    "andere Quellen": "https://viecpro.acdh.oeaw.ac.at/persons/158291"
   },
   "1225": {
     "id": 1225,
@@ -33562,7 +33562,7 @@
     "birth_date_written": "",
     "death_date_written": "",
     "geschlecht": "m.",
-    "funktionsbezeichnungen": "Beichtvater von Johann Wihelm von Pfalz-Neuburg",
+    "funktionsbezeichnungen": "Beichtvater von Kurfürst Johann Wihelm von Pfalz-Neuburg",
     "unidentifiziert": false,
     "titel": [
       {
@@ -34227,9 +34227,9 @@
     "order": "1162.00000000000000000000",
     "name": "Fugger von Kirchberg, Maria Katharina/Aloysia von, vereh. Lazansky von Bukowa",
     "gnd": "",
-    "other_url": "https://gw.geneanet.org/fcicogna?lang=de&n=lazansky&p=adam+veit",
+    "other_url": "https://gw.geneanet.org/fcicogna?lang=de&n=fugger+von+mickhausen&p=maria+katharina",
     "emt_id": "emt_person_id__1517",
-    "internal_comment": "heiratete 1704, woraufhin JW ihren Mann unter Berufung darauf, dass sie ehemaliges Hoffräulein seiner Frau ist, bei EMT empfiehlt  https://gw.geneanet.org/fcicogna?lang=de&n=lazansky&p=adam+veit",
+    "internal_comment": "heiratete 1704, woraufhin JW ihren Mann unter Berufung darauf, dass sie ehemaliges Hoffräulein seiner Frau ist, bei EMT empfiehlt  https://gw.geneanet.org/fcicogna?lang=de&n=lazansky&p=adam+veit\nEr https://de.wikipedia.org/wiki/Paul_Fugger ist ihr VAter laut https://gw.geneanet.org/fcicogna?lang=de&n=fugger+von+mickhausen&p=maria+katharina der dort verlinkte Kaiser und Höfe-Eintrag könnte das bestätigen, dzt. aber unzugänglich Eintrag auf Kaiserhof",
     "color": "",
     "lebensdaten": "",
     "ndb": "",
@@ -35145,7 +35145,7 @@
     "birth_date_written": "",
     "death_date_written": "",
     "geschlecht": "m.",
-    "funktionsbezeichnungen": "Leibarzt Kurfürst Johann Wilhelms von Pfalz-Neuburg",
+    "funktionsbezeichnungen": "Leibarzt von Kurfürst Johann Wilhelm von Pfalz-Neuburg",
     "unidentifiziert": false,
     "titel": [
       {
@@ -35552,7 +35552,7 @@
     "birth_date_written": "",
     "death_date_written": "",
     "geschlecht": "m.",
-    "funktionsbezeichnungen": "Beichtvater von Elisabeth Christine von Braunschweig-Wolfenbüttel",
+    "funktionsbezeichnungen": "Beichtvater von Kaiserin Elisabeth Christine von Braunschweig-Wolfenbüttel",
     "unidentifiziert": false,
     "titel": [
       {
@@ -36975,7 +36975,7 @@
     "birth_date_written": "",
     "death_date_written": "",
     "geschlecht": "m.",
-    "funktionsbezeichnungen": "Leibarzt Anton Ulrichs von Braunschweig-Wolfenbüttel",
+    "funktionsbezeichnungen": "Leibarzt von Herzog Anton Ulrich von Braunschweig-Wolfenbüttel",
     "unidentifiziert": false,
     "titel": [
       {
@@ -41274,7 +41274,7 @@
     "birth_date_written": "",
     "death_date_written": "",
     "geschlecht": "m.",
-    "funktionsbezeichnungen": "Beichtvater des sächsischen Kurprinzen Friedrich August II.",
+    "funktionsbezeichnungen": "Beichtvater Kurprinz Friedrich August II. von Sachsen",
     "unidentifiziert": false,
     "titel": [
       {
@@ -41553,7 +41553,7 @@
     "birth_date_written": "",
     "death_date_written": "",
     "geschlecht": "",
-    "funktionsbezeichnungen": "Arzt",
+    "funktionsbezeichnungen": "Leibarzt von Bischof Alexander Sigismund von Pfalz-Neuburg",
     "unidentifiziert": true,
     "titel": [],
     "geistlich": null,
@@ -43488,7 +43488,7 @@
     "img_source": "",
     "birth_date_written": "",
     "death_date_written": "",
-    "geschlecht": "",
+    "geschlecht": "f.",
     "funktionsbezeichnungen": "Kammerfräulein der Herzogin von Lothringen, Hoffräulein von Kaiserin Eleonora Magdalena",
     "unidentifiziert": false,
     "titel": [
@@ -43499,8 +43499,8 @@
       }
     ],
     "geistlich": null,
-    "Hofstaat": null,
-    "Konfession": null,
+    "Hofstaat": "Kaiserhof",
+    "Konfession": "katholisch",
     "andere Quellen": ""
   },
   "2158": {
@@ -43686,7 +43686,7 @@
   "1520": {
     "id": 1520,
     "order": "1485.00000000000000000000",
-    "name": "Sekretär des Emmerich Thököly, 1683 festgenommen",
+    "name": "Szirmay, András",
     "gnd": "",
     "other_url": "",
     "emt_id": "emt_person_id__1520",
@@ -43694,8 +43694,8 @@
     "color": "",
     "lebensdaten": "",
     "ndb": "",
-    "year_of_birth": null,
-    "year_of_death": null,
+    "year_of_birth": "1656",
+    "year_of_death": "1728",
     "wikidata_url": "",
     "wikidata_enriched": false,
     "img_name": "",
@@ -43703,14 +43703,14 @@
     "img_source": "",
     "birth_date_written": "",
     "death_date_written": "",
-    "geschlecht": "",
-    "funktionsbezeichnungen": "",
-    "unidentifiziert": true,
+    "geschlecht": "m.",
+    "funktionsbezeichnungen": "Sekretär des Emmerich Thököly",
+    "unidentifiziert": false,
     "titel": [],
     "geistlich": null,
     "Hofstaat": null,
     "Konfession": null,
-    "andere Quellen": ""
+    "andere Quellen": "Kincses, Katalin Mária: Szirmay András feljegyzései 1680–1713 (Folia Rákócziana 9/1-2). Vol. I: 1680–1704, Vaja 2004; Vol. II: 1705–1713, Vaja 2007"
   },
   "2164": {
     "id": 2164,
@@ -44683,7 +44683,7 @@
     "gnd": "https://d-nb.info/gnd/136021271",
     "other_url": "https://www.deutsche-biographie.de/sfz18029.html#indexcontent",
     "emt_id": "emt_person_id__2266",
-    "internal_comment": "Henker, Prosopografie, 143f.",
+    "internal_comment": "pfalz-neuburgischer Obersthofmeister 1679-1685, ab 1685 Oberstkämmerer Bayern. Wird mehrfach als Reichshofrat genannt, bei Gschließer ist er aber unter denen, die zwar ernannt, aber nie eingeführt wurden",
     "color": "",
     "lebensdaten": "",
     "ndb": "",
@@ -44696,8 +44696,8 @@
     "img_source": "",
     "birth_date_written": "",
     "death_date_written": "",
-    "geschlecht": "",
-    "funktionsbezeichnungen": "pfalz-neuburgischer Obersthofmiester 1679-1685, ab 1685 Oberstkämmerer Bayern",
+    "geschlecht": "m.",
+    "funktionsbezeichnungen": "pfalz-neuburgischer Obersthofmeister, kurbayerischer Oberstkämmerer, (ernannter) Reichshofrat",
     "unidentifiziert": false,
     "titel": [
       {
@@ -44707,9 +44707,9 @@
       }
     ],
     "geistlich": "",
-    "Hofstaat": "",
-    "Konfession": "",
-    "andere Quellen": ""
+    "Hofstaat": "Pfalz-Neuburg, Kaiserhof, Kurbayern",
+    "Konfession": "katholisch",
+    "andere Quellen": "Henker, Prosopografie, 143f.\n\nGschließer. Reichshofrat, 357."
   },
   "2267": {
     "id": 2267,

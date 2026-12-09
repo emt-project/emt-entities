@@ -395,7 +395,7 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                      <roleName>Doktor</roleName>
                   </persName>
                   <persName type="function">
-                     <roleName>Leibarzt</roleName>
+                     <roleName>kaiserlicher Leibarzt</roleName>
                   </persName>
                   <birth>
                      <date notBefore="1645-01-01" notAfter="1645-12-31">1645</date>
@@ -926,7 +926,7 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                      <roleName>Pater</roleName>
                   </persName>
                   <persName type="function">
-                     <roleName>Beichtvater von Johann Wihelm von Pfalz-Neuburg</roleName>
+                     <roleName>Beichtvater von Kurfürst Johann Wihelm von Pfalz-Neuburg</roleName>
                   </persName>
                   <death>
                      <date notBefore="1722-01-01" notAfter="1722-12-31">1722</date>
@@ -1017,7 +1017,7 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                      <roleName>Pater</roleName>
                   </persName>
                   <persName type="function">
-                     <roleName>Beichtvater</roleName>
+                     <roleName>Beichtvater von Kaiserin Eleonora Magdalena von Pfalz-Neuburg</roleName>
                   </persName>
                   <birth>
                      <date notBefore="1618-01-01" notAfter="1618-12-31">1618</date>
@@ -1320,6 +1320,7 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                   </death>
                   <idno type="GND">https://d-nb.info/gnd/129971219</idno>
                   <idno type="NDB">https://www.deutsche-biographie.de/pnd129971219.html#indexcontent</idno>
+                  <idno type="WIKIDATA">https://www.bavarikon.de/search?terms=133554848</idno>
                </person>
                <person xml:id="emt_person_id__80">
                   <persName type="name">Baden-Baden, Hermann von</persName>
@@ -1651,7 +1652,7 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                      <roleName>Doktor</roleName>
                   </persName>
                   <persName type="function">
-                     <roleName>Leibarzt</roleName>
+                     <roleName>Leibarzt von Kaiserin Eleonora Magdalena von Pfalz-Neuburg</roleName>
                   </persName>
                   <death>
                      <date notBefore="1682-01-01" notAfter="1682-12-31">1682</date>
@@ -2398,7 +2399,7 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                      <roleName>Pater</roleName>
                   </persName>
                   <persName type="function">
-                     <roleName>Beichtvater Kaiser Leopolds I.</roleName>
+                     <roleName>Beichtvater von Kaiser Leopold I.</roleName>
                   </persName>
                   <birth>
                      <date notBefore="1628-01-01" notAfter="1628-12-31">1628</date>
@@ -2944,7 +2945,7 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                      <roleName>Doktor</roleName>
                   </persName>
                   <persName type="function">
-                     <roleName>Leibarzt in Wien</roleName>
+                     <roleName>kaiserlicher Leibarzt</roleName>
                   </persName>
                   <birth>
                      <date notBefore="1615-01-01" notAfter="1615-12-31">1615</date>
@@ -3811,7 +3812,7 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                      <roleName>Doktor</roleName>
                   </persName>
                   <persName type="function">
-                     <roleName>Leibarzt</roleName>
+                     <roleName>kaiserlicher Leibarzt</roleName>
                   </persName>
                   <death>
                      <date notBefore="1684-01-01" notAfter="1684-12-31">1684</date>
@@ -4539,17 +4540,23 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                      <roleName>Doktor</roleName>
                   </persName>
                   <persName type="function">
-                     <roleName>Leibarzt Johann Wilhelms 1679-1686</roleName>
+                     <roleName>Leibarzt von Kurfürst Philipp Wilhelm und Kurprinz Johann Wilhelm von Pfalz-Neuburg</roleName>
                   </persName>
+                  <birth>
+                     <date notBefore="1637-01-01" notAfter="1637-12-31">1637</date>
+                  </birth>
                   <death>
                      <date notBefore="1686-01-01" notAfter="1686-12-31">1686</date>
                   </death>
-                  <idno type="URL">https://www.drmelm.de/wp-content/uploads/2024/11/Chronik-Melmsche-Apotheke.pdf</idno>
+                  <idno type="GND">https://d-nb.info/gnd/1243946083</idno>
                </person>
                <person xml:id="emt_person_id__334">
                   <persName type="name">Schorn, NN 1682</persName>
                   <persName type="title">
                      <roleName>Doktor</roleName>
+                  </persName>
+                  <persName type="function">
+                     <roleName>Leibarzt von Erzherzogin (Pfalzgräfin) Maria Josepha</roleName>
                   </persName>
                </person>
                <person xml:id="emt_person_id__335">
@@ -4558,7 +4565,7 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                      <roleName>Doktor</roleName>
                   </persName>
                   <persName type="function">
-                     <roleName>Leibarzt Kaiser Leopolds I.</roleName>
+                     <roleName>Leibarzt von Kaiser Leopold I.</roleName>
                   </persName>
                   <birth>
                      <date notBefore="1630-01-01" notAfter="1630-12-31">1630</date>
@@ -4581,7 +4588,7 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                      <roleName>Doktor</roleName>
                   </persName>
                   <persName type="function">
-                     <roleName>Leibarzt</roleName>
+                     <roleName>kaiserlicher Leibarzt</roleName>
                   </persName>
                   <birth>
                      <date notBefore="1640-01-01" notAfter="1640-12-31">1640</date>
@@ -5036,7 +5043,7 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                      <roleName>Doktor</roleName>
                   </persName>
                   <persName type="function">
-                     <roleName>pfälzischer Leibarzt</roleName>
+                     <roleName>pfalz-neuburgischer Leibarzt</roleName>
                   </persName>
                   <idno type="URL">https://neuburgarchiv.wordpress.com/wp-content/uploads/2013/02/waberer-bis-wellenstein-w-596-01-bis-637-03.pdf</idno>
                </person>
@@ -5096,7 +5103,7 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                <person xml:id="emt_person_id__382">
                   <persName type="name">Leibarzt, der EMT 1683 betreut</persName>
                   <persName type="function">
-                     <roleName>Leibarzt</roleName>
+                     <roleName>kaiserlicher Leibarzt</roleName>
                   </persName>
                </person>
                <person xml:id="emt_person_id__383">
@@ -5714,7 +5721,7 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                <person xml:id="emt_person_id__436">
                   <persName type="name">Fuhrmann, David</persName>
                   <persName type="function">
-                     <roleName>Propst von Sankt Florian 1667-1689</roleName>
+                     <roleName>Propst von Sankt Florian (Bayern)</roleName>
                   </persName>
                   <birth>
                      <date notBefore="1621-01-01" notAfter="1621-12-31">1621</date>
@@ -6391,7 +6398,7 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                      <roleName>Pater</roleName>
                   </persName>
                   <persName type="function">
-                     <roleName>Leibarzt Kurfürst Philipp Wilhelms und Beichtvater Kurfürstin Elisabeth Amalias von Pfalz-Neuburg</roleName>
+                     <roleName>Leibarzt von Kurfürst Philipp Wilhelm und Beichtvater von Kurfürstin Elisabeth Amalia von Pfalz-Neuburg</roleName>
                   </persName>
                   <birth>
                      <date notBefore="1629-01-01" notAfter="1629-12-31">1629</date>
@@ -7030,6 +7037,9 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                   <persName type="title">
                      <roleName>Doktor</roleName>
                   </persName>
+                  <persName type="function">
+                     <roleName>Leibarzt von Kurfürst Philipp Wilhelm von Pfalz-Neuburg</roleName>
+                  </persName>
                </person>
                <person xml:id="emt_person_id__575">
                   <persName type="name">Sachsen, Johann Georg IV. von</persName>
@@ -7317,12 +7327,12 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                   </figure>
                </person>
                <person xml:id="emt_person_id__595">
-                  <persName type="name">Weisweiler, Heinrich</persName>
+                  <persName type="name">Weisweiler, Heinrich SJ</persName>
                   <persName type="title">
                      <roleName>Pater</roleName>
                   </persName>
                   <persName type="function">
-                     <roleName>Jesuit, Beichtvater Johann Wilhlems von Pfalz-Neuburg</roleName>
+                     <roleName>Beichtvater von Kurfürst Johann Wilhlems von Pfalz-Neuburg</roleName>
                   </persName>
                   <birth>
                      <date notBefore="1635-01-01" notAfter="1635-12-31">1635</date>
@@ -7730,6 +7740,7 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                   <death>
                      <date notBefore="1753-01-01" notAfter="1753-12-31">1753</date>
                   </death>
+                  <idno type="WIKIDATA">http://www.wikidata.org/entity/Q102536893</idno>
                   <idno type="URL">https://gw.geneanet.org/cvpolier?lang=de&amp;n=fugger&amp;p=maria+katharina</idno>
                </person>
                <person xml:id="emt_person_id__627">
@@ -8291,7 +8302,7 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                <person xml:id="emt_person_id__672">
                   <persName type="name">Streidl, Johann</persName>
                   <persName type="function">
-                     <roleName>Beichtvater der Kaiserin Eleonora Gonzaga-Nevers</roleName>
+                     <roleName>Beichtvater von Kaiserin Eleonora Gonzaga-Nevers</roleName>
                   </persName>
                   <idno type="URL">https://viecpro.acdh.oeaw.ac.at/persons/68616</idno>
                </person>
@@ -9108,7 +9119,7 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                   <idno type="URL">https://de.wikipedia.org/wiki/Gottlieb_von_Windisch-Graetz</idno>
                </person>
                <person xml:id="emt_person_id__744">
-                  <persName type="name">Sipi (Sixi?) von Stuhlweißenburg / Székesfehérvár 1688</persName>
+                  <persName type="name">Sipahi von Stuhlweißenburg / Székesfehérvár 1688</persName>
                </person>
                <person xml:id="emt_person_id__745">
                   <persName type="name">Starhemberg, Helena Dorothea von, geb. Starhemberg</persName>
@@ -10856,7 +10867,7 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                      <roleName>Pater</roleName>
                   </persName>
                   <persName type="function">
-                     <roleName>Beichtvater Philipp Wilhelms</roleName>
+                     <roleName>Beichtvater von Kurfürst Philipp Wilhelm von Pfalz-Neuburg</roleName>
                   </persName>
                   <birth>
                      <date notBefore="1604-01-01" notAfter="1604-12-31">1604</date>
@@ -12741,7 +12752,7 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                      <roleName>Graf</roleName>
                   </persName>
                   <persName type="function">
-                     <roleName>kaiserlicher Geheimrat und Kämmerer</roleName>
+                     <roleName>kaiserlicher Kämmerer und Geheimrat</roleName>
                   </persName>
                   <birth>
                      <date notBefore="1661-01-01" notAfter="1661-12-31">1661</date>
@@ -14074,7 +14085,7 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                      <roleName>Pater</roleName>
                   </persName>
                   <persName type="function">
-                     <roleName>Beichtvater von Johann Wihelm von Pfalz-Neuburg</roleName>
+                     <roleName>Beichtvater von Kurfürst Johann Wihelm von Pfalz-Neuburg</roleName>
                   </persName>
                   <birth>
                      <date notBefore="1655-01-01" notAfter="1655-12-31">1655</date>
@@ -14381,7 +14392,7 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                   <death>
                      <date notBefore="1748-01-01" notAfter="1748-12-31">1748</date>
                   </death>
-                  <idno type="URL">https://gw.geneanet.org/fcicogna?lang=de&amp;n=lazansky&amp;p=adam+veit</idno>
+                  <idno type="URL">https://gw.geneanet.org/fcicogna?lang=de&amp;n=fugger+von+mickhausen&amp;p=maria+katharina</idno>
                </person>
                <person xml:id="emt_person_id__1518">
                   <persName type="name">Lazansky, Adam Veit</persName>
@@ -14726,7 +14737,7 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                      <roleName>Doktor</roleName>
                   </persName>
                   <persName type="function">
-                     <roleName>Leibarzt Kurfürst Johann Wilhelms von Pfalz-Neuburg</roleName>
+                     <roleName>Leibarzt von Kurfürst Johann Wilhelm von Pfalz-Neuburg</roleName>
                   </persName>
                   <birth>
                      <date notBefore="1653-01-01" notAfter="1653-12-31">1653</date>
@@ -14885,7 +14896,7 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                      <roleName>Pater</roleName>
                   </persName>
                   <persName type="function">
-                     <roleName>Beichtvater von Elisabeth Christine von Braunschweig-Wolfenbüttel</roleName>
+                     <roleName>Beichtvater von Kaiserin Elisabeth Christine von Braunschweig-Wolfenbüttel</roleName>
                   </persName>
                   <birth>
                      <date notBefore="1659-01-01" notAfter="1659-12-31">1659</date>
@@ -15505,7 +15516,7 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                      <roleName>Doktor</roleName>
                   </persName>
                   <persName type="function">
-                     <roleName>Leibarzt Anton Ulrichs von Braunschweig-Wolfenbüttel</roleName>
+                     <roleName>Leibarzt von Herzog Anton Ulrich von Braunschweig-Wolfenbüttel</roleName>
                   </persName>
                   <birth>
                      <date notBefore="1660-01-01" notAfter="1660-12-31">1660</date>
@@ -17278,7 +17289,7 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                      <roleName>Pater</roleName>
                   </persName>
                   <persName type="function">
-                     <roleName>Beichtvater des sächsischen Kurprinzen Friedrich August II.</roleName>
+                     <roleName>Beichtvater Kurprinz Friedrich August II. von Sachsen</roleName>
                   </persName>
                   <birth>
                      <date notBefore="1629-01-01" notAfter="1629-12-31">1629</date>
@@ -17360,7 +17371,7 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                <person xml:id="emt_person_id__1890">
                   <persName type="name">Leibarzt von Alexander Sigismund von Pfalz-Neuburg (1709)</persName>
                   <persName type="function">
-                     <roleName>Arzt</roleName>
+                     <roleName>Leibarzt von Bischof Alexander Sigismund von Pfalz-Neuburg</roleName>
                   </persName>
                </person>
                <person xml:id="emt_person_id__1891">
@@ -18123,7 +18134,16 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                   <persName type="name">Vogt, Generalleutnant 1702</persName>
                </person>
                <person xml:id="emt_person_id__1520">
-                  <persName type="name">Sekretär des Emmerich Thököly, 1683 festgenommen</persName>
+                  <persName type="name">Szirmay, András</persName>
+                  <persName type="function">
+                     <roleName>Sekretär des Emmerich Thököly</roleName>
+                  </persName>
+                  <birth>
+                     <date notBefore="1656-01-01" notAfter="1656-12-31">1656</date>
+                  </birth>
+                  <death>
+                     <date notBefore="1728-01-01" notAfter="1728-12-31">1728</date>
+                  </death>
                </person>
                <person xml:id="emt_person_id__2164">
                   <persName type="name">NN, 1684 als Sprachmeister empfohlen</persName>
@@ -18466,7 +18486,7 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                      <roleName>Graf</roleName>
                   </persName>
                   <persName type="function">
-                     <roleName>pfalz-neuburgischer Obersthofmiester 1679-1685, ab 1685 Oberstkämmerer Bayern</roleName>
+                     <roleName>pfalz-neuburgischer Obersthofmeister, kurbayerischer Oberstkämmerer, (ernannter) Reichshofrat</roleName>
                   </persName>
                   <birth>
                      <date notBefore="1637-01-01" notAfter="1637-12-31">1637</date>
