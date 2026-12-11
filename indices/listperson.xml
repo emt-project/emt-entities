@@ -1391,8 +1391,11 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                </person>
                <person xml:id="emt_person_id__83">
                   <persName type="name">Goëss, Johann von</persName>
+                  <persName type="title">
+                     <roleName>Kardinal</roleName>
+                  </persName>
                   <persName type="function">
-                     <roleName>Bischof von Gurk, Kardinal</roleName>
+                     <roleName>Bischof von Gurk</roleName>
                   </persName>
                   <birth>
                      <date notBefore="1612-01-01" notAfter="1612-12-31">1612</date>
@@ -2862,10 +2865,11 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                   <idno type="URL">https://viecpro.acdh.oeaw.ac.at/persons/300431</idno>
                </person>
                <person xml:id="emt_person_id__190">
-                  <persName type="name">Glass, Marta</persName>
+                  <persName type="name">Glas/Glass, Marta</persName>
                   <persName type="function">
                      <roleName>Hebamme</roleName>
                   </persName>
+                  <idno type="URL">https://viecpro.acdh.oeaw.ac.at/persons/253402</idno>
                </person>
                <person xml:id="emt_person_id__191">
                   <persName type="name">Oettingen-Wallerstein, Wolfgang von</persName>
@@ -3219,7 +3223,7 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                <person xml:id="emt_person_id__217">
                   <persName type="name">Giustinian, Ascanio</persName>
                   <persName type="function">
-                     <roleName>venezianischer Botschafter in Wien 1677-1681</roleName>
+                     <roleName>venezianischer Botschafter in Wien</roleName>
                   </persName>
                   <birth>
                      <date notBefore="1640-01-01" notAfter="1640-12-31">1640</date>
@@ -5151,7 +5155,14 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                   </persName>
                </person>
                <person xml:id="emt_person_id__383">
-                  <persName type="name">Schlüsselamtmann zu Krems 1683</persName>
+                  <persName type="name">Wagner zu Wagenheimb, Simon</persName>
+                  <persName type="function">
+                     <roleName>Schlüsselamtmann zu Krems</roleName>
+                  </persName>
+                  <death>
+                     <date notBefore="1700-01-01" notAfter="1700-12-31">1700</date>
+                  </death>
+                  <idno type="URL">https://data.matricula-online.eu/de/oesterreich/st-poelten/krems-st-veit/03-05/?pg=295</idno>
                </person>
                <person xml:id="emt_person_id__384">
                   <persName type="name">Leslie, Jakob von</persName>
@@ -5310,13 +5321,9 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                   </figure>
                </person>
                <person xml:id="emt_person_id__395">
-                  <persName type="name">Golstein, Johann Friedrich von</persName>
-                  <persName type="function">
-                     <roleName>Kanzler Jülich-Berg</roleName>
-                  </persName>
-                  <death>
-                     <date notBefore="1687-01-01" notAfter="1687-12-31">1687</date>
-                  </death>
+                  <persName type="name">Golstein/Goltstein</persName>
+                  <idno type="GND">https://d-nb.info/gnd/132856326X</idno>
+                  <idno type="WIKIDATA">http://www.wikidata.org/entity/Q1536704</idno>
                   <idno type="URL">https://de.wikipedia.org/wiki/Goltstein_(Adelsgeschlecht)</idno>
                </person>
                <person xml:id="emt_person_id__396">
@@ -7895,9 +7902,6 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                </person>
                <person xml:id="emt_person_id__633">
                   <persName type="name">Giulia</persName>
-                  <persName type="function">
-                     <roleName>1687 erwähnt</roleName>
-                  </persName>
                </person>
                <person xml:id="emt_person_id__634">
                   <persName type="name">Keisgens, NN., Amme Eleonora Magdalenas</persName>
@@ -10230,7 +10234,7 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                <person xml:id="emt_person_id__822">
                   <persName type="name">Goëss, Johann Peter von</persName>
                   <persName type="function">
-                     <roleName>Reichshofrat, kaiserlicher Gesandter in den Niederlanden 1698 bis 1707</roleName>
+                     <roleName>Reichshofrat, Diplomat</roleName>
                   </persName>
                   <birth>
                      <date notBefore="1667-01-01" notAfter="1667-12-31">1667</date>
@@ -10238,7 +10242,13 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                   <death>
                      <date notBefore="1716-01-01" notAfter="1716-12-31">1716</date>
                   </death>
-                  <idno type="URL">https://de.wikipedia.org/wiki/Go%C3%ABss_(Adelsgeschlecht)</idno>
+                  <idno type="GND">https://d-nb.info/gnd/136096018</idno>
+                  <idno type="NDB">https://www.deutsche-biographie.de/pnd136096018.html#indexcontent</idno>
+                  <idno type="WIKIDATA">http://www.wikidata.org/entity/Q55850550</idno>
+                  <figure>
+                     <graphic url="emt_person_id__822.jpg"/>
+                     <caption>Wappen der Grafen von Goess nach Tyroff.png</caption>
+                  </figure>
                </person>
                <person xml:id="emt_person_id__823">
                   <persName type="name">Bocholtz, Johann Arnold von</persName>
@@ -11210,6 +11220,8 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                </person>
                <person xml:id="emt_person_id__895">
                   <persName type="name">Gersdorff, Herr von 1690</persName>
+                  <idno type="GND">https://d-nb.info/gnd/139786074</idno>
+                  <idno type="WIKIDATA">http://www.wikidata.org/entity/Q457120</idno>
                </person>
                <person xml:id="emt_person_id__896">
                   <persName type="name">Gravenegg, Frau von 1690</persName>
@@ -12134,7 +12146,7 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                      <roleName>Freiherr</roleName>
                   </persName>
                   <persName type="function">
-                     <roleName>Hofrat und Oberstkanzler Pfalz-Neuburg</roleName>
+                     <roleName>pfalz-neuburgischer Hofrat und Oberstkanzler</roleName>
                   </persName>
                   <birth>
                      <date notBefore="1644-01-01" notAfter="1644-12-31">1644</date>
@@ -12239,9 +12251,6 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                   <idno type="NDB">https://www.deutsche-biographie.de/140446834.html#indexcontent</idno>
                   <idno type="WIKIDATA">http://www.wikidata.org/entity/Q95310718</idno>
                   <idno type="URL">https://kaiserhof.geschichte.lmu.de/16355</idno>
-               </person>
-               <person xml:id="emt_person_id__1112">
-                  <persName type="name">Gesandter Modenas in Kurpfalz (1697</persName>
                </person>
                <person xml:id="emt_person_id__1113">
                   <persName type="name">Masius, Hector Gottfried</persName>
@@ -12592,9 +12601,6 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                   <persName type="function">
                      <roleName>Diplomat</roleName>
                   </persName>
-                  <birth>
-                     <date notBefore="1650-01-01" notAfter="1650-12-31">1650</date>
-                  </birth>
                   <death>
                      <date notBefore="1718-01-01" notAfter="1718-12-31">1718</date>
                   </death>
@@ -18092,7 +18098,7 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                      <roleName>Gräfin</roleName>
                   </persName>
                   <persName type="function">
-                     <roleName>Obersthofmeisterin</roleName>
+                     <roleName>Obersthofmeisterin der Erzherzoginnen Maria Elisabeth und Maria Magdalena Josepha</roleName>
                   </persName>
                   <birth>
                      <date notBefore="1655-01-01" notAfter="1655-12-31">1655</date>
@@ -18100,6 +18106,7 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                   <death>
                      <date notBefore="1725-01-01" notAfter="1725-12-31">1725</date>
                   </death>
+                  <idno type="WIKIDATA">http://www.wikidata.org/entity/Q110366589</idno>
                   <idno type="URL">https://viecpro.acdh.oeaw.ac.at/persons/188038</idno>
                </person>
                <person xml:id="emt_person_id__2115">
