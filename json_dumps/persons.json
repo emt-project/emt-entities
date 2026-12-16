@@ -1044,7 +1044,7 @@
     "order": "32.00000000000000000000",
     "name": "Hessen-Wanfried, Karl von",
     "gnd": "https://d-nb.info/gnd/1262047951",
-    "other_url": "",
+    "other_url": "https://lagis.hessen.de/de/personen/hessische-biografie/alle-eintraege/15941?suchbegriff=Hessen-Wanfried&kontext=gsearch&zeiger=1",
     "emt_id": "emt_person_id__32",
     "internal_comment": "Sohn von Landgraf Ernst von Hessen-Rheinfels, Bruder von Lgf Wilhelm I. von Hessen-Rotenburg. dürfte auch kath. sein.",
     "color": null,
@@ -1059,7 +1059,7 @@
     "img_source": null,
     "birth_date_written": null,
     "death_date_written": null,
-    "geschlecht": null,
+    "geschlecht": "m.",
     "funktionsbezeichnungen": null,
     "unidentifiziert": false,
     "titel": [
@@ -1071,7 +1071,7 @@
     ],
     "geistlich": null,
     "Hofstaat": null,
-    "Konfession": null,
+    "Konfession": "katholisch",
     "andere Quellen": ""
   },
   "33": {
@@ -1761,7 +1761,7 @@
     "gnd": "",
     "other_url": "http://www.s197410804.online.de/ABC/obm.htm",
     "emt_id": "emt_person_id__55",
-    "internal_comment": "in Heidelberg, korrespondieren im Fall Vezzi",
+    "internal_comment": "in Heidelberg, korrespondieren im Fall Vezzi  Stadtschultheiß Heidelberg 1705 - 1717",
     "color": null,
     "lebensdaten": null,
     "ndb": "",
@@ -1774,8 +1774,8 @@
     "img_source": null,
     "birth_date_written": null,
     "death_date_written": null,
-    "geschlecht": null,
-    "funktionsbezeichnungen": "Stadtschultheiß Heidelberg 1705 - 1717",
+    "geschlecht": "m.",
+    "funktionsbezeichnungen": "Stadtschultheiß in Heidelberg",
     "unidentifiziert": false,
     "titel": [],
     "geistlich": null,
@@ -16834,7 +16834,7 @@
     "order": "580.00000000000000000000",
     "name": "Hessen-Kassel, Karl von",
     "gnd": "https://d-nb.info/gnd/118560050",
-    "other_url": "",
+    "other_url": "https://lagis.hessen.de/de/personen/hessische-biografie/alle-eintraege/5826",
     "emt_id": "emt_person_id__585",
     "internal_comment": "",
     "color": "",
@@ -16849,7 +16849,7 @@
     "img_source": "commonsMedia",
     "birth_date_written": "",
     "death_date_written": "",
-    "geschlecht": "",
+    "geschlecht": "m.",
     "funktionsbezeichnungen": "",
     "unidentifiziert": false,
     "titel": [
@@ -16861,7 +16861,7 @@
     ],
     "geistlich": null,
     "Hofstaat": null,
-    "Konfession": null,
+    "Konfession": "evangelisch H.B.",
     "andere Quellen": ""
   },
   "586": {
@@ -21383,7 +21383,7 @@
     "img_source": "commonsMedia",
     "birth_date_written": "",
     "death_date_written": "",
-    "geschlecht": "",
+    "geschlecht": "m.",
     "funktionsbezeichnungen": "kaiserlicher General",
     "unidentifiziert": false,
     "titel": [
@@ -21395,8 +21395,8 @@
     ],
     "geistlich": null,
     "Hofstaat": null,
-    "Konfession": null,
-    "andere Quellen": ""
+    "Konfession": "konvertiert (evangelisch A.B. zu katholisch)",
+    "andere Quellen": "Schmidt-Brentano, Generale, 42."
   },
   "737": {
     "id": 737,
@@ -23473,7 +23473,7 @@
     "order": "801.00000000000000000000",
     "name": "Hessen-Darmstadt, Philipp von",
     "gnd": "https://d-nb.info/gnd/132306093",
-    "other_url": "",
+    "other_url": "https://lagis.hessen.de/de/personen/hessische-biografie/alle-eintraege/16119?suchbegriff=Hessen-Darmstadt%20Philipp&kontext=gsearch&zeiger=2",
     "emt_id": "emt_person_id__807",
     "internal_comment": "1709 Philipp als den Landgrafen in Sizilien getaggt, weil er tatsächlich dort war: Knöpp, Konversionen 173.",
     "color": "",
@@ -23488,7 +23488,7 @@
     "img_source": "commonsMedia",
     "birth_date_written": "",
     "death_date_written": "",
-    "geschlecht": "",
+    "geschlecht": "m.",
     "funktionsbezeichnungen": "kaiserlicher General",
     "unidentifiziert": false,
     "titel": [
@@ -23500,8 +23500,8 @@
     ],
     "geistlich": null,
     "Hofstaat": null,
-    "Konfession": null,
-    "andere Quellen": ""
+    "Konfession": "konvertiert (evangelisch A.B. zu katholisch)",
+    "andere Quellen": "Schmidt-Brentano, Generale, 43."
   },
   "808": {
     "id": 808,
@@ -23708,14 +23708,14 @@
     "ndb": "",
     "year_of_birth": "1673",
     "year_of_death": "1714",
-    "wikidata_url": "",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q17414282",
     "wikidata_enriched": false,
     "img_name": "",
-    "img_fetched": false,
+    "img_fetched": true,
     "img_source": "",
     "birth_date_written": "",
     "death_date_written": "",
-    "geschlecht": "",
+    "geschlecht": "f.",
     "funktionsbezeichnungen": "",
     "unidentifiziert": false,
     "titel": [
@@ -23727,7 +23727,7 @@
     ],
     "geistlich": null,
     "Hofstaat": null,
-    "Konfession": null,
+    "Konfession": "katholisch",
     "andere Quellen": ""
   },
   "816": {
@@ -23750,7 +23750,7 @@
     "img_source": "commonsMedia",
     "birth_date_written": "",
     "death_date_written": "",
-    "geschlecht": "",
+    "geschlecht": "m.",
     "funktionsbezeichnungen": "",
     "unidentifiziert": false,
     "titel": [
@@ -23762,7 +23762,7 @@
     ],
     "geistlich": null,
     "Hofstaat": null,
-    "Konfession": null,
+    "Konfession": "evangelisch-reformiert",
     "andere Quellen": ""
   },
   "817": {
@@ -23770,7 +23770,7 @@
     "order": "811.00000000000000000000",
     "name": "Hessen-Rheinfels, Ernst von",
     "gnd": "https://d-nb.info/gnd/118963287",
-    "other_url": "",
+    "other_url": "https://lagis.hessen.de/de/personen/hessische-biografie/alle-eintraege/5782",
     "emt_id": "emt_person_id__817",
     "internal_comment": "",
     "color": "",
@@ -23785,7 +23785,7 @@
     "img_source": "commonsMedia",
     "birth_date_written": "",
     "death_date_written": "",
-    "geschlecht": "",
+    "geschlecht": "m.",
     "funktionsbezeichnungen": "",
     "unidentifiziert": false,
     "titel": [
@@ -23797,7 +23797,7 @@
     ],
     "geistlich": null,
     "Hofstaat": null,
-    "Konfession": null,
+    "Konfession": "konvertiert (evangelisch H.B. zu katholisch)",
     "andere Quellen": ""
   },
   "818": {
@@ -25041,7 +25041,7 @@
     "gnd": "https://d-nb.info/gnd/1013373960",
     "other_url": "https://de.wikipedia.org/wiki/Nikolaus_Bartholom%C3%A4us_von_Danckelmann",
     "emt_id": "emt_person_id__858",
-    "internal_comment": "",
+    "internal_comment": "Konfession: Dankelmanns sind teils ref., teils luth. und Brömbsens haben Domherren im lutherischen Lübecker Domkapitel, daher unklar, was von beiden sie war.",
     "color": "",
     "lebensdaten": "",
     "ndb": "https://www.deutsche-biographie.de/pnd1013373960.html#indexcontent",
@@ -27226,7 +27226,7 @@
     "order": "930.00000000000000000000",
     "name": "Hessen-Rotenburg, Anna Johannetta von",
     "gnd": "https://d-nb.info/gnd/1403293953",
-    "other_url": "",
+    "other_url": "https://lagis.hessen.de/de/personen/hessische-biografie/alle-eintraege/15946",
     "emt_id": "emt_person_id__1062",
     "internal_comment": "https://de.wikipedia.org/wiki/Johannetta_von_Hessen-Rotenburg",
     "color": "",
@@ -27241,8 +27241,8 @@
     "img_source": "",
     "birth_date_written": "",
     "death_date_written": "",
-    "geschlecht": "",
-    "funktionsbezeichnungen": "",
+    "geschlecht": "f.",
+    "funktionsbezeichnungen": "Stiftsdame in Stift Thorn (Limburg)",
     "unidentifiziert": false,
     "titel": [
       {
@@ -27251,9 +27251,9 @@
         "color": "light-red"
       }
     ],
-    "geistlich": null,
+    "geistlich": "geistlich",
     "Hofstaat": null,
-    "Konfession": null,
+    "Konfession": "katholisch",
     "andere Quellen": ""
   },
   "1063": {
@@ -27334,9 +27334,9 @@
   "1065": {
     "id": 1065,
     "order": "933.00000000000000000000",
-    "name": "Hessen-Rotenburg, Ernestina von",
+    "name": "Hessen-Rotenburg, Ernestina Aloysia von, vereh. Cerda de Villa Longa",
     "gnd": "https://d-nb.info/gnd/1337016632",
-    "other_url": "",
+    "other_url": "https://lagis.hessen.de/de/personen/hessische-biografie/alle-eintraege/15947?datensatz-id=15947&kontext=xsearch&zeiger=1",
     "emt_id": "emt_person_id__1065",
     "internal_comment": "https://de.wikipedia.org/wiki/Ernestina_von_Hessen-Rotenburg",
     "color": "",
@@ -27351,7 +27351,7 @@
     "img_source": "",
     "birth_date_written": "",
     "death_date_written": "",
-    "geschlecht": "",
+    "geschlecht": "f.",
     "funktionsbezeichnungen": "",
     "unidentifiziert": false,
     "titel": [
@@ -27363,7 +27363,7 @@
     ],
     "geistlich": null,
     "Hofstaat": null,
-    "Konfession": null,
+    "Konfession": "katholisch",
     "andere Quellen": ""
   },
   "1066": {
@@ -27772,7 +27772,7 @@
     "order": "949.00000000000000000000",
     "name": "Hessen-Wanfried, Charlotte Amalie von, verh. Rákóczi",
     "gnd": "https://d-nb.info/gnd/1403299757",
-    "other_url": "",
+    "other_url": "https://lagis.hessen.de/de/personen/hessische-biografie/alle-eintraege/15952?suchbegriff=Hessen-Wanfried%20Charlotte&kontext=gsearch&zeiger=1",
     "emt_id": "emt_person_id__1081",
     "internal_comment": "da sie schon 1694 geheiratet hat, habe ich sie ebenso wie ihre 1696 ebenfalls bereits verheirateten Schwestern und Kusinen nicht in den Sammeltag der hessischen Prinzessinnen, die für den portugiesischen Granden in Frage kamen, getan. sondern nur getaggt, wo sie ausdrücklich angesprochen ist",
     "color": "",
@@ -27787,7 +27787,7 @@
     "img_source": "commonsMedia",
     "birth_date_written": "",
     "death_date_written": "",
-    "geschlecht": "",
+    "geschlecht": "f.",
     "funktionsbezeichnungen": "",
     "unidentifiziert": false,
     "titel": [
@@ -27799,22 +27799,22 @@
     ],
     "geistlich": null,
     "Hofstaat": null,
-    "Konfession": null,
+    "Konfession": "katholisch",
     "andere Quellen": ""
   },
   "1082": {
     "id": 1082,
     "order": "950.00000000000000000000",
-    "name": "Hessen-Wanfried, Alexandrine Juliane von, geb. Leiningen-Dagsberg, verw. Hessen-Darmstadt-Itten",
+    "name": "Hessen-Wanfried, Alexandrine Juliane von, geb. Leiningen-Dagsburg, verw. Hessen-Darmstadt-Itten",
     "gnd": "",
-    "other_url": "",
+    "other_url": "https://lagis.hessen.de/de/personen/hessische-biografie/alle-eintraege/15941?suchbegriff=Hessen-Wanfried%20Alexandrine%20Juliane&kontext=gsearch&zeiger=1",
     "emt_id": "emt_person_id__1082",
-    "internal_comment": "2. Frau von Landgraf Karl von Hessen-Wanfried",
+    "internal_comment": "2. Frau von Landgraf Karl von Hessen-Wanfried, in erster Ehe verh. mit Hessen zu Itter und Vöhl, Georg „der Mittlere“ (III.) Landgraf von.",
     "color": "",
     "lebensdaten": "",
     "ndb": "",
     "year_of_birth": "1651",
-    "year_of_death": "1711",
+    "year_of_death": "1703",
     "wikidata_url": "",
     "wikidata_enriched": false,
     "img_name": "",
@@ -27822,7 +27822,7 @@
     "img_source": "",
     "birth_date_written": "",
     "death_date_written": "",
-    "geschlecht": "",
+    "geschlecht": "f.",
     "funktionsbezeichnungen": "",
     "unidentifiziert": false,
     "titel": [
@@ -27834,8 +27834,8 @@
     ],
     "geistlich": null,
     "Hofstaat": null,
-    "Konfession": null,
-    "andere Quellen": ""
+    "Konfession": "katholisch",
+    "andere Quellen": "https://lagis.hessen.de/de/personen/hessische-biografie/alle-eintraege/15943?suchbegriff=Leiningen%20Dagsburg&kontext=gsearch&zeiger=13"
   },
   "1083": {
     "id": 1083,
@@ -28773,7 +28773,7 @@
     "order": "983.00000000000000000000",
     "name": "Hessen-Darmstadt, Heinrich von",
     "gnd": "https://d-nb.info/gnd/1089498950",
-    "other_url": "",
+    "other_url": "https://lagis.hessen.de/de/personen/hessische-biografie/alle-eintraege/16120",
     "emt_id": "emt_person_id__1115",
     "internal_comment": "",
     "color": "",
@@ -28788,7 +28788,7 @@
     "img_source": "",
     "birth_date_written": "",
     "death_date_written": "",
-    "geschlecht": "",
+    "geschlecht": "m.",
     "funktionsbezeichnungen": "kaiserlicher General",
     "unidentifiziert": false,
     "titel": [
@@ -28800,7 +28800,7 @@
     ],
     "geistlich": null,
     "Hofstaat": null,
-    "Konfession": null,
+    "Konfession": "konvertiert (evangelisch A.B. zu katholisch zu evangelisch A.B.)",
     "andere Quellen": ""
   },
   "1117": {
@@ -29172,7 +29172,7 @@
     "img_source": "commonsMedia",
     "birth_date_written": "",
     "death_date_written": "",
-    "geschlecht": "",
+    "geschlecht": "m.",
     "funktionsbezeichnungen": "kaiserlicher General",
     "unidentifiziert": false,
     "titel": [
@@ -29182,9 +29182,9 @@
         "color": "dark-cyan"
       }
     ],
-    "geistlich": null,
+    "geistlich": "geistlich",
     "Hofstaat": null,
-    "Konfession": null,
+    "Konfession": "konvertiert (evangelisch A.B. zu katholisch)",
     "andere Quellen": ""
   },
   "1160": {
@@ -35746,9 +35746,9 @@
   "1605": {
     "id": 1605,
     "order": "1218.00000000000000000000",
-    "name": "Hessen-Kassel, Marie Luise von",
+    "name": "Hessen-Kassel, Marie Luise von, vereh. Nassau-Dietz",
     "gnd": "https://d-nb.info/gnd/1024253732",
-    "other_url": "",
+    "other_url": "https://lagis.hessen.de/de/personen/hessische-biografie/alle-eintraege/5833",
     "emt_id": "emt_person_id__1605",
     "internal_comment": "Hessen-Kassel wird 1705 von EMT als Haus mit möglicher Prinzessin für Karl VI. genannt (aber nicht von Orban, Leibnizedition) aber einzige zu der Zeit unverheiratete Tochter des Landgrafen Karl, daher wohl klarer Fall",
     "color": "",
@@ -35763,7 +35763,7 @@
     "img_source": "commonsMedia",
     "birth_date_written": "",
     "death_date_written": "",
-    "geschlecht": "",
+    "geschlecht": "f.",
     "funktionsbezeichnungen": "",
     "unidentifiziert": false,
     "titel": [
@@ -35780,7 +35780,7 @@
     ],
     "geistlich": null,
     "Hofstaat": null,
-    "Konfession": null,
+    "Konfession": "evangelisch H.B.",
     "andere Quellen": ""
   },
   "1606": {
@@ -38228,7 +38228,7 @@
     "img_source": "commonsMedia",
     "birth_date_written": "",
     "death_date_written": "",
-    "geschlecht": "",
+    "geschlecht": "m.",
     "funktionsbezeichnungen": "",
     "unidentifiziert": false,
     "titel": [
@@ -38238,9 +38238,9 @@
         "color": "dark-cyan"
       }
     ],
-    "geistlich": null,
+    "geistlich": "",
     "Hofstaat": null,
-    "Konfession": null,
+    "Konfession": "katholisch",
     "andere Quellen": ""
   },
   "1713": {

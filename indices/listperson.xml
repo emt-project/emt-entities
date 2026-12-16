@@ -649,6 +649,7 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                   </death>
                   <idno type="GND">https://d-nb.info/gnd/1262047951</idno>
                   <idno type="WIKIDATA">http://www.wikidata.org/entity/Q870668</idno>
+                  <idno type="URL">https://lagis.hessen.de/de/personen/hessische-biografie/alle-eintraege/15941?suchbegriff=Hessen-Wanfried&amp;kontext=gsearch&amp;zeiger=1</idno>
                </person>
                <person xml:id="emt_person_id__33">
                   <persName type="name">Lothringen, Karl V. von</persName>
@@ -972,7 +973,7 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                <person xml:id="emt_person_id__55">
                   <persName type="name">Brugger, Leonhard</persName>
                   <persName type="function">
-                     <roleName>Stadtschultheiß Heidelberg 1705 - 1717</roleName>
+                     <roleName>Stadtschultheiß in Heidelberg</roleName>
                   </persName>
                   <idno type="URL">http://www.s197410804.online.de/ABC/obm.htm</idno>
                </person>
@@ -7308,6 +7309,7 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                   <idno type="GND">https://d-nb.info/gnd/118560050</idno>
                   <idno type="NDB">https://www.deutsche-biographie.de/pnd118560050.html#indexcontent</idno>
                   <idno type="WIKIDATA">http://www.wikidata.org/entity/Q62516</idno>
+                  <idno type="URL">https://lagis.hessen.de/de/personen/hessische-biografie/alle-eintraege/5826</idno>
                   <figure>
                      <graphic url="emt_person_id__585.jpg"/>
                      <caption>Karl, 1654-1730, lantgreve av Hessen-Kassel (Georg Engelhard Schröder) - Nationalmuseum - 14774.tif</caption>
@@ -10086,6 +10088,7 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                   <idno type="GND">https://d-nb.info/gnd/132306093</idno>
                   <idno type="NDB">https://www.deutsche-biographie.de/pnd132306093.html#indexcontent</idno>
                   <idno type="WIKIDATA">http://www.wikidata.org/entity/Q669773</idno>
+                  <idno type="URL">https://lagis.hessen.de/de/personen/hessische-biografie/alle-eintraege/16119?suchbegriff=Hessen-Darmstadt%20Philipp&amp;kontext=gsearch&amp;zeiger=2</idno>
                   <figure>
                      <graphic url="emt_person_id__807.jpg"/>
                      <caption>Philipphessdarm.jpg</caption>
@@ -10180,6 +10183,7 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                   <death>
                      <date notBefore="1714-01-01" notAfter="1714-12-31">1714</date>
                   </death>
+                  <idno type="WIKIDATA">http://www.wikidata.org/entity/Q17414282</idno>
                   <idno type="URL">https://de.wikipedia.org/wiki/Philipp_von_Hessen-Darmstadt</idno>
                </person>
                <person xml:id="emt_person_id__816">
@@ -10216,6 +10220,7 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                   <idno type="GND">https://d-nb.info/gnd/118963287</idno>
                   <idno type="NDB">https://www.deutsche-biographie.de/sfz13631.html#</idno>
                   <idno type="WIKIDATA">http://www.wikidata.org/entity/Q70941</idno>
+                  <idno type="URL">https://lagis.hessen.de/de/personen/hessische-biografie/alle-eintraege/5782</idno>
                   <figure>
                      <graphic url="emt_person_id__817.jpg"/>
                      <caption>Ernst von Hessen-Rheinfels.jpg</caption>
@@ -11663,6 +11668,9 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                   <persName type="title">
                      <roleName>Landgräfin</roleName>
                   </persName>
+                  <persName type="function">
+                     <roleName>Stiftsdame in Stift Thorn (Limburg)</roleName>
+                  </persName>
                   <birth>
                      <date notBefore="1680-01-01" notAfter="1680-12-31">1680</date>
                   </birth>
@@ -11671,6 +11679,7 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                   </death>
                   <idno type="GND">https://d-nb.info/gnd/1403293953</idno>
                   <idno type="WIKIDATA">http://www.wikidata.org/entity/Q108575380</idno>
+                  <idno type="URL">https://lagis.hessen.de/de/personen/hessische-biografie/alle-eintraege/15946</idno>
                </person>
                <person xml:id="emt_person_id__1063">
                   <persName type="name">Hessen-Wanfried, Sophie Leopoldine von</persName>
@@ -11705,7 +11714,7 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                   <idno type="WIKIDATA">http://www.wikidata.org/entity/Q110490662</idno>
                </person>
                <person xml:id="emt_person_id__1065">
-                  <persName type="name">Hessen-Rotenburg, Ernestina von</persName>
+                  <persName type="name">Hessen-Rotenburg, Ernestina Aloysia von, vereh. Cerda de Villa Longa</persName>
                   <persName type="title">
                      <roleName>Landgräfin</roleName>
                   </persName>
@@ -11717,6 +11726,7 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                   </death>
                   <idno type="GND">https://d-nb.info/gnd/1337016632</idno>
                   <idno type="WIKIDATA">http://www.wikidata.org/entity/Q108599491</idno>
+                  <idno type="URL">https://lagis.hessen.de/de/personen/hessische-biografie/alle-eintraege/15947?datensatz-id=15947&amp;kontext=xsearch&amp;zeiger=1</idno>
                </person>
                <person xml:id="emt_person_id__1066">
                   <persName type="name">Ruffini, Doktor (wird 1696 nach Spanien geschickt)</persName>
@@ -11887,13 +11897,14 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                   </death>
                   <idno type="GND">https://d-nb.info/gnd/1403299757</idno>
                   <idno type="WIKIDATA">http://www.wikidata.org/entity/Q53100</idno>
+                  <idno type="URL">https://lagis.hessen.de/de/personen/hessische-biografie/alle-eintraege/15952?suchbegriff=Hessen-Wanfried%20Charlotte&amp;kontext=gsearch&amp;zeiger=1</idno>
                   <figure>
                      <graphic url="emt_person_id__1081.jpg"/>
                      <caption>Sarolta Amália hessen–wanfriedi hercegnő.jpg</caption>
                   </figure>
                </person>
                <person xml:id="emt_person_id__1082">
-                  <persName type="name">Hessen-Wanfried, Alexandrine Juliane von, geb. Leiningen-Dagsberg, verw. Hessen-Darmstadt-Itten</persName>
+                  <persName type="name">Hessen-Wanfried, Alexandrine Juliane von, geb. Leiningen-Dagsburg, verw. Hessen-Darmstadt-Itten</persName>
                   <persName type="title">
                      <roleName>Landgräfin</roleName>
                   </persName>
@@ -11901,8 +11912,9 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                      <date notBefore="1651-01-01" notAfter="1651-12-31">1651</date>
                   </birth>
                   <death>
-                     <date notBefore="1711-01-01" notAfter="1711-12-31">1711</date>
+                     <date notBefore="1703-01-01" notAfter="1703-12-31">1703</date>
                   </death>
+                  <idno type="URL">https://lagis.hessen.de/de/personen/hessische-biografie/alle-eintraege/15941?suchbegriff=Hessen-Wanfried%20Alexandrine%20Juliane&amp;kontext=gsearch&amp;zeiger=1</idno>
                </person>
                <person xml:id="emt_person_id__1083">
                   <persName type="name">Hessen-Wanfried, Sophie Magdalene von, geb. Salm-Reifferscheidt</persName>
@@ -12342,6 +12354,7 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                   <idno type="GND">https://d-nb.info/gnd/1089498950</idno>
                   <idno type="NDB">https://www.deutsche-biographie.de/pnd1089498950.html#index</idno>
                   <idno type="WIKIDATA">http://www.wikidata.org/entity/Q1599554</idno>
+                  <idno type="URL">https://lagis.hessen.de/de/personen/hessische-biografie/alle-eintraege/16120</idno>
                </person>
                <person xml:id="emt_person_id__1117">
                   <persName type="name">Fede, Antonio Maria / Macio</persName>
@@ -15169,7 +15182,7 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                   <idno type="URL">https://lagis.hessen.de/de/personen/hessische-biografie/alle-eintraege/16222</idno>
                </person>
                <person xml:id="emt_person_id__1605">
-                  <persName type="name">Hessen-Kassel, Marie Luise von</persName>
+                  <persName type="name">Hessen-Kassel, Marie Luise von, vereh. Nassau-Dietz</persName>
                   <persName type="title">
                      <roleName>Landgräfin</roleName>
                   </persName>
@@ -15185,6 +15198,7 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                   <idno type="GND">https://d-nb.info/gnd/1024253732</idno>
                   <idno type="NDB">https://www.deutsche-biographie.de/pnd1024253732.html#indexcontent</idno>
                   <idno type="WIKIDATA">http://www.wikidata.org/entity/Q62593</idno>
+                  <idno type="URL">https://lagis.hessen.de/de/personen/hessische-biografie/alle-eintraege/5833</idno>
                   <figure>
                      <graphic url="emt_person_id__1605.jpg"/>
                      <caption>Lancelet Volders - Portrait of Maria Louise, princess of Hessen-Kassel.JPG</caption>
