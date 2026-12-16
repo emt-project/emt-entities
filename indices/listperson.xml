@@ -405,6 +405,7 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                   </death>
                   <idno type="GND">https://d-nb.info/gnd/124549101</idno>
                   <idno type="WIKIDATA">http://www.wikidata.org/entity/Q16859329</idno>
+                  <idno type="URL">https://viecpro.acdh.oeaw.ac.at/persons/77153</idno>
                </person>
                <person xml:id="emt_person_id__21">
                   <persName type="name">Redinghoven, Johann Gottfried von</persName>
@@ -437,7 +438,7 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                      <roleName>Graf</roleName>
                   </persName>
                   <persName type="function">
-                     <roleName>Oberstkämmerer</roleName>
+                     <roleName>pfalz-neuburgischer Oberstkämmerer</roleName>
                   </persName>
                   <birth>
                      <date notBefore="1642-01-01" notAfter="1642-12-31">1642</date>
@@ -2547,7 +2548,7 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                      <roleName>Graf</roleName>
                   </persName>
                   <persName type="function">
-                     <roleName>Diplomat, kaiserlicher Gesandter in Spanien 1697-98</roleName>
+                     <roleName>Diplomat, kaiserlicher Gesandter in Spanien, kaiserlicher Obersthofmeister</roleName>
                   </persName>
                   <birth>
                      <date notBefore="1637-01-01" notAfter="1637-12-31">1637</date>
@@ -2557,6 +2558,7 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                   </death>
                   <idno type="GND">https://d-nb.info/gnd/116484225</idno>
                   <idno type="NDB">https://www.deutsche-biographie.de/sfz26103.html#indexcontent</idno>
+                  <idno type="URL">https://viecpro.acdh.oeaw.ac.at/persons/255370</idno>
                </person>
                <person xml:id="emt_person_id__165">
                   <persName type="name">Christofl, pfalz-neuburgischer Kurier 1677</persName>
@@ -4141,13 +4143,23 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                   <persName type="name">Obersthofmeisterin 1678, wahrscheinlich der Herzogin von Pfalz-Neuburg</persName>
                </person>
                <person xml:id="emt_person_id__297">
-                  <persName type="name">Herberstein, NN von</persName>
+                  <persName type="name">Herberstein, Ferdinand Ehrenreich von</persName>
                   <persName type="title">
                      <roleName>Graf</roleName>
                   </persName>
+                  <persName type="function">
+                     <roleName>Reichshofrat, kaiserlicher Kämmerer</roleName>
+                  </persName>
+                  <birth>
+                     <date notBefore="1619-01-01" notAfter="1619-12-31">1619</date>
+                  </birth>
                   <death>
-                     <date notBefore="1720-01-01" notAfter="1720-12-31">1720</date>
+                     <date notBefore="1692-01-01" notAfter="1692-12-31">1692</date>
                   </death>
+                  <idno type="GND">https://d-nb.info/gnd/135895472</idno>
+                  <idno type="NDB">https://www.deutsche-biographie.de/sfz31406.html#indexcontent</idno>
+                  <idno type="WIKIDATA">http://www.wikidata.org/entity/Q94860196</idno>
+                  <idno type="URL">https://kaiserhof.geschichte.lmu.de/19653</idno>
                </person>
                <person xml:id="emt_person_id__298">
                   <persName type="name">Sebestyéni, András</persName>
@@ -5577,7 +5589,7 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                <person xml:id="emt_person_id__417">
                   <persName type="name">Henriquez d'Avalos, Francisco</persName>
                   <persName type="function">
-                     <roleName>spanischer Botschafter in Portugal 1682-1684</roleName>
+                     <roleName>spanischer Botschafter in Portugal</roleName>
                   </persName>
                </person>
                <person xml:id="emt_person_id__418">
@@ -6554,9 +6566,9 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                   <persName type="name">Fastenprediger bei Kaiserinwitwe Eleonora 1685</persName>
                </person>
                <person xml:id="emt_person_id__513">
-                  <persName type="name">Heißler von Heitersheim, Donat Johann</persName>
+                  <persName type="name">Heißler/Heusler von Heitersheim, Donat Johann</persName>
                   <persName type="function">
-                     <roleName>Obrist, Generalfeldwachtmeister</roleName>
+                     <roleName>kaiserlicher General</roleName>
                   </persName>
                   <birth>
                      <date notBefore="1648-01-01" notAfter="1648-12-31">1648</date>
@@ -7118,11 +7130,13 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                   <idno type="URL">https://viecpro.acdh.oeaw.ac.at/persons/312821</idno>
                </person>
                <person xml:id="emt_person_id__572">
-                  <persName type="name">Heister, Johann Rudolf von</persName>
+                  <persName type="name">Heister, Johann Rudolf von, OFM (ausgetreten)</persName>
+                  <idno type="WIKIDATA">http://www.wikidata.org/entity/Q27968966</idno>
                   <idno type="URL">https://de.wikipedia.org/wiki/Heister_(Adelsgeschlecht)</idno>
                </person>
                <person xml:id="emt_person_id__573">
                   <persName type="name">Heister, Johann von</persName>
+                  <idno type="WIKIDATA">http://www.wikidata.org/entity/Q27968966</idno>
                   <idno type="URL">https://de.wikipedia.org/wiki/Heister_(Adelsgeschlecht)</idno>
                </person>
                <person xml:id="emt_person_id__574">
@@ -7255,6 +7269,7 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                   <idno type="GND">https://d-nb.info/gnd/136846564</idno>
                   <idno type="NDB">https://www.deutsche-biographie.de/pnd136846564.html#indexcontent</idno>
                   <idno type="WIKIDATA">http://www.wikidata.org/entity/Q327563</idno>
+                  <idno type="URL">https://lagis.hessen.de/de/personen/hessische-biografie/alle-eintraege/6559?suchbegriff=Hessen-Darmstadt%20Elisabeth%20Dorothea&amp;kontext=gsearch&amp;zeiger=2</idno>
                   <figure>
                      <graphic url="emt_person_id__583.jpg"/>
                      <caption>Elisabeth Dorothea Landgräfin von Hessen-Homburg.png</caption>
@@ -7364,6 +7379,7 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                   <idno type="GND">https://d-nb.info/gnd/100455840</idno>
                   <idno type="NDB">https://www.deutsche-biographie.de/pnd100455840.html#indexcontent</idno>
                   <idno type="WIKIDATA">http://www.wikidata.org/entity/Q504498</idno>
+                  <idno type="URL">https://lagis.hessen.de/de/personen/hessische-biografie/alle-eintraege/1335?suchbegriff=Hessen-Darmstadt%20Ernst%20Ludwig&amp;kontext=gsearch&amp;zeiger=1</idno>
                   <figure>
                      <graphic url="emt_person_id__589.jpg"/>
                      <caption>Johann Christian Fiedler - Bildnis des Landgrafen Ernst Ludwig von Hessen-Darmstadt.jpg</caption>
@@ -7373,12 +7389,13 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                   <persName type="name">Bergerin (im Hofstaat von Kurfürstin Elisabeth Amalies von Pfalz-Neuburg, 1693)</persName>
                </person>
                <person xml:id="emt_person_id__592">
-                  <persName type="name">Heddersdorf, Georg Eberhard von</persName>
+                  <persName type="name">Heddersdorf/Hettersdorf/Heidersdorf, Georg Eberhard von</persName>
                   <persName type="function">
                      <roleName>kaiserlicher Generalfeldmarschalleutnant, Festungskommandant von Heidelberg</roleName>
                   </persName>
                   <idno type="GND">https://d-nb.info/gnd/1012793699</idno>
                   <idno type="NDB">https://www.deutsche-biographie.de/pnd1012793699.html#index</idno>
+                  <idno type="WIKIDATA">http://www.wikidata.org/entity/Q19285546</idno>
                   <idno type="URL">https://haidelberg.de/docs/georg-eberhard-von-heydersdorff-heddersdorff</idno>
                </person>
                <person xml:id="emt_person_id__593">
@@ -7905,11 +7922,12 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                      <roleName>Gräfin</roleName>
                   </persName>
                   <persName type="function">
-                     <roleName>Hoffräulein</roleName>
+                     <roleName>Hoffräulein der Kaiserin Eleonora Gonzaga-Nevers</roleName>
                   </persName>
                   <death>
                      <date notBefore="1692-01-01" notAfter="1692-12-31">1692</date>
                   </death>
+                  <idno type="URL">https://viecpro.acdh.oeaw.ac.at/persons/67942</idno>
                </person>
                <person xml:id="emt_person_id__633">
                   <persName type="name">Giulia</persName>
@@ -8272,14 +8290,15 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                      <roleName>Gräfin</roleName>
                   </persName>
                   <persName type="function">
-                     <roleName>Obersthofmeisterin EMT</roleName>
+                     <roleName>Obersthofmeisterin von Kaiserin Eleonora Magdalena</roleName>
                   </persName>
                   <birth>
-                     <date notBefore="1602-01-01" notAfter="1602-12-31">1602</date>
+                     <date notBefore="1607-01-01" notAfter="1607-12-31">1607</date>
                   </birth>
                   <death>
                      <date notBefore="1679-01-01" notAfter="1679-12-31">1679</date>
                   </death>
+                  <idno type="WIKIDATA">http://www.wikidata.org/entity/Q102544779</idno>
                   <idno type="URL">https://viecpro.acdh.oeaw.ac.at/persons/250661</idno>
                </person>
                <person xml:id="emt_person_id__659">
@@ -9422,9 +9441,6 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                   <persName type="title">
                      <roleName>Königin</roleName>
                   </persName>
-                  <persName type="function">
-                     <roleName>verwitwete Königin von Schweden</roleName>
-                  </persName>
                   <birth>
                      <date notBefore="1636-01-01" notAfter="1636-12-31">1636</date>
                   </birth>
@@ -9918,7 +9934,7 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                   <death>
                      <date notBefore="1735-01-01" notAfter="1735-12-31">1735</date>
                   </death>
-                  <idno type="URL">https://de.wikisource.org/wiki/BLK%C3%96:Herberstein,_das_Haus,_Genealogie</idno>
+                  <idno type="URL">https://viecpro.acdh.oeaw.ac.at/persons/256264</idno>
                </person>
                <person xml:id="emt_person_id__797">
                   <persName type="name">Schöning, Hans Adam von</persName>
@@ -11324,6 +11340,7 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                   <idno type="GND">https://d-nb.info/gnd/101508298</idno>
                   <idno type="NDB">https://d-nb.info/gnd/101508298</idno>
                   <idno type="WIKIDATA">http://www.wikidata.org/entity/Q270169</idno>
+                  <idno type="URL">https://lagis.hessen.de/de/personen/hessische-biografie/alle-eintraege/1334?suchbegriff=Hessen-Darmstadt%20Elisabeth%20Dorothea&amp;kontext=gsearch&amp;zeiger=1</idno>
                   <figure>
                      <graphic url="emt_person_id__969.jpg"/>
                      <caption>ElisaDoroSaGoHeDa.JPG</caption>
@@ -13169,13 +13186,14 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                   </persName>
                </person>
                <person xml:id="emt_person_id__1243">
-                  <persName type="name">Hamilton, Maria Eleonora, verh. Kokořovec (Kokorschowetz)</persName>
+                  <persName type="name">Hamilton, Maria Eleonora, vereh. Kokořovec/Kokorschowetz</persName>
                   <persName type="title">
                      <roleName>Gräfin</roleName>
                   </persName>
                   <persName type="function">
-                     <roleName>Hoffräulein</roleName>
+                     <roleName>Hof- und Kammerfräulein bei Kaiserin Eleonora Magdalena</roleName>
                   </persName>
+                  <idno type="URL">https://viecpro.acdh.oeaw.ac.at/persons/255162</idno>
                </person>
                <person xml:id="emt_person_id__1244">
                   <persName type="name">Vogt von Elspe, NN (Witwe 1699)</persName>
@@ -14139,7 +14157,7 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                <person xml:id="emt_person_id__1489">
                   <persName type="name">Hansen, NN</persName>
                   <persName type="function">
-                     <roleName>Obrist Pfalz-Neuburg</roleName>
+                     <roleName>pfalz-neuburgischer Obrist</roleName>
                   </persName>
                   <death>
                      <date notBefore="1702-01-01" notAfter="1702-12-31">1702</date>
@@ -15135,7 +15153,7 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                   </figure>
                </person>
                <person xml:id="emt_person_id__1572">
-                  <persName type="name">Hessen-Darmstadt, Dorothea Sophie von</persName>
+                  <persName type="name">Hessen-Darmstadt, Dorothea Sophie von, vereh. Hohenlohe-Öhringen</persName>
                   <persName type="title">
                      <roleName>Landgräfin</roleName>
                   </persName>
@@ -15145,7 +15163,10 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                   <death>
                      <date notBefore="1723-01-01" notAfter="1723-12-31">1723</date>
                   </death>
+                  <idno type="GND">https://d-nb.info/gnd/1097401162</idno>
+                  <idno type="NDB">https://www.deutsche-biographie.de/pnd1097401162.html#indexcontent</idno>
                   <idno type="WIKIDATA">http://www.wikidata.org/entity/Q3714353</idno>
+                  <idno type="URL">https://lagis.hessen.de/de/personen/hessische-biografie/alle-eintraege/16222</idno>
                </person>
                <person xml:id="emt_person_id__1605">
                   <persName type="name">Hessen-Kassel, Marie Luise von</persName>
@@ -15260,7 +15281,7 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                      <roleName>Graf</roleName>
                   </persName>
                   <persName type="function">
-                     <roleName>Fürstbischof von Wien 1702-1705, Fürsterzbischof von Salzburg 1709-1727</roleName>
+                     <roleName>Fürstbischof von Wien, dann Salzburg</roleName>
                   </persName>
                   <birth>
                      <date notBefore="1665-01-01" notAfter="1665-12-31">1665</date>
@@ -15271,6 +15292,7 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                   <idno type="GND">https://d-nb.info/gnd/10406286X</idno>
                   <idno type="NDB">https://www.deutsche-biographie.de/pnd10406286X.html#indexcontent</idno>
                   <idno type="WIKIDATA">http://www.wikidata.org/entity/Q603236</idno>
+                  <idno type="URL">https://catholic-hierarchy.org/bishop/bhzrf.html</idno>
                   <figure>
                      <graphic url="emt_person_id__1611.jpg"/>
                      <caption>Franz Anton von Harrach.jpg</caption>
@@ -17178,7 +17200,7 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                   <persName type="name">Lonfrano / Ronfrano, NN Marchese (1709 aus Spanien nach Wien gekommen)</persName>
                </person>
                <person xml:id="emt_person_id__1820">
-                  <persName type="name">Hartmann von Klarstein (Clarstein), Franz Maximilian von</persName>
+                  <persName type="name">Hartmann von Klarstein/Clarstein, Franz Maximilian von (František Maxmilián Hartmann z Klarsteinu)</persName>
                   <persName type="title">
                      <roleName>Graf</roleName>
                   </persName>
@@ -17191,10 +17213,14 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                   <death>
                      <date notBefore="1725-01-01" notAfter="1725-12-31">1725</date>
                   </death>
+                  <idno type="WIKIDATA">http://www.wikidata.org/entity/Q115978833</idno>
                   <idno type="URL">https://de.wikisource.org/wiki/BLK%C3%96:Hartmann-Klarstein,_das_Grafengeschlecht</idno>
                </person>
                <person xml:id="emt_person_id__1821">
                   <persName type="name">Hassfurter, Philipp SJ</persName>
+                  <persName type="title">
+                     <roleName>Pater</roleName>
+                  </persName>
                   <birth>
                      <date notBefore="1659-01-01" notAfter="1659-12-31">1659</date>
                   </birth>
@@ -17816,6 +17842,9 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                   <persName type="title">
                      <roleName>Graf</roleName>
                   </persName>
+                  <persName type="function">
+                     <roleName>kaiserlicher Offizier</roleName>
+                  </persName>
                   <birth>
                      <date notBefore="1674-01-01" notAfter="1674-12-31">1674</date>
                   </birth>
@@ -17972,7 +18001,7 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                      <roleName>Graf</roleName>
                   </persName>
                   <persName type="function">
-                     <roleName>Diplomat</roleName>
+                     <roleName>Diplomat, kaiserlicher Kämmerer, Reichshofrat</roleName>
                   </persName>
                   <birth>
                      <date notBefore="1669-01-01" notAfter="1669-12-31">1669</date>
@@ -17982,6 +18011,11 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                   </death>
                   <idno type="GND">https://d-nb.info/gnd/132626748</idno>
                   <idno type="NDB">https://www.deutsche-biographie.de/pnd132626748.html#indexcontent</idno>
+                  <idno type="WIKIDATA">http://www.wikidata.org/entity/Q24211</idno>
+                  <figure>
+                     <graphic url="emt_person_id__2024.jpg"/>
+                     <caption>Alois Thomas Raimund Harrach.jpg</caption>
+                  </figure>
                </person>
                <person xml:id="emt_person_id__2025">
                   <persName type="name">Whitworth, Charles</persName>
@@ -18178,7 +18212,8 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                   <death>
                      <date notBefore="1722-01-01" notAfter="1722-12-31">1722</date>
                   </death>
-                  <idno type="URL">https://it.wikipedia.org/wiki/Filippo_Hercolani,_I_principe_Hercolani</idno>
+                  <idno type="WIKIDATA">http://www.wikidata.org/entity/Q47468548</idno>
+                  <idno type="URL">https://www.treccani.it/enciclopedia/filippo-hercolani_(Dizionario-Biografico)/</idno>
                </person>
                <person xml:id="emt_person_id__2149">
                   <persName type="name">Kirch, Frau 1696</persName>
@@ -18731,6 +18766,25 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                      <roleName>Kammerdienerin bei Erzherzog Joseph</roleName>
                   </persName>
                   <idno type="URL">https://viecpro.acdh.oeaw.ac.at/persons/299638</idno>
+               </person>
+               <person xml:id="emt_person_id__2339">
+                  <persName type="name">Heister, Hannibal von</persName>
+                  <persName type="title">
+                     <roleName>Graf</roleName>
+                  </persName>
+                  <persName type="function">
+                     <roleName>kaiserlicher Kämmerer</roleName>
+                  </persName>
+                  <birth>
+                     <date notBefore="1650-01-01" notAfter="1650-12-31">1650</date>
+                  </birth>
+                  <death>
+                     <date notBefore="1719-01-01" notAfter="1719-12-31">1719</date>
+                  </death>
+                  <idno type="GND">https://d-nb.info/gnd/1269816284</idno>
+                  <idno type="NDB">https://www.deutsche-biographie.de/pnd1269816284.html#indexcontent</idno>
+                  <idno type="WIKIDATA">http://www.wikidata.org/entity/Q27968966</idno>
+                  <idno type="URL">https://viecpro.acdh.oeaw.ac.at/persons/160313</idno>
                </person>
             </listPerson>
          </div>

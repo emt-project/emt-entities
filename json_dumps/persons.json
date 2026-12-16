@@ -612,7 +612,7 @@
     "order": "20.00000000000000000000",
     "name": "Hertodt, Johann Ferdinand von",
     "gnd": "https://d-nb.info/gnd/124549101",
-    "other_url": "",
+    "other_url": "https://viecpro.acdh.oeaw.ac.at/persons/77153",
     "emt_id": "emt_person_id__20",
     "internal_comment": "habe ihn mit cert low auch 1705 getaggt, obwohl dort vom \"jungen\" Hertodt die Rede ist - VieCPro hat mehrere, scheints gabs auch einen Onkel, der 1705 noch lebte https://blgbl.de/w/Hertodt_Ritter_v._Todtenfeld,_Johann_Ferdinand_(%3F%E2%80%93%3F) aber unklar, muss weiter recherchiert werden",
     "color": null,
@@ -627,7 +627,7 @@
     "img_source": null,
     "birth_date_written": null,
     "death_date_written": null,
-    "geschlecht": null,
+    "geschlecht": "m.",
     "funktionsbezeichnungen": "kaiserlicher Leibarzt",
     "unidentifiziert": false,
     "titel": [
@@ -638,8 +638,8 @@
       }
     ],
     "geistlich": null,
-    "Hofstaat": null,
-    "Konfession": null,
+    "Hofstaat": "Kaiserhof",
+    "Konfession": "katholisch",
     "andere Quellen": ""
   },
   "21": {
@@ -720,8 +720,8 @@
     "img_source": null,
     "birth_date_written": null,
     "death_date_written": null,
-    "geschlecht": null,
-    "funktionsbezeichnungen": "Oberstkämmerer",
+    "geschlecht": "m.",
+    "funktionsbezeichnungen": "pfalz-neuburgischer Oberstkämmerer",
     "unidentifiziert": false,
     "titel": [
       {
@@ -731,9 +731,9 @@
       }
     ],
     "geistlich": null,
-    "Hofstaat": null,
-    "Konfession": null,
-    "andere Quellen": ""
+    "Hofstaat": "Pfalz-Neuburg",
+    "Konfession": "katholisch",
+    "andere Quellen": "Lau, Regierungskollegien, 264.\n\nHenker, Prosopographie, 168f."
   },
   "24": {
     "id": 24,
@@ -1349,7 +1349,7 @@
     "gnd": "",
     "other_url": "https://de.wikipedia.org/wiki/Heister_(Adelsgeschlecht)",
     "emt_id": "emt_person_id__41",
-    "internal_comment": "nur Familie nachgewiesen",
+    "internal_comment": "Witwe des Johann Rudolf von Heister. Konfession: nachdem ihr Mann ausgetretener Franziskaner war, dürfte sie wohl katholisch sein",
     "color": null,
     "lebensdaten": null,
     "ndb": "",
@@ -1360,15 +1360,15 @@
     "img_name": null,
     "img_fetched": true,
     "img_source": null,
-    "birth_date_written": null,
-    "death_date_written": null,
-    "geschlecht": null,
+    "birth_date_written": "vor 1692",
+    "death_date_written": "nach 1692",
+    "geschlecht": "f.",
     "funktionsbezeichnungen": null,
     "unidentifiziert": true,
     "titel": [],
     "geistlich": null,
     "Hofstaat": null,
-    "Konfession": null,
+    "Konfession": "katholisch",
     "andere Quellen": ""
   },
   "42": {
@@ -2151,13 +2151,13 @@
     "img_source": null,
     "birth_date_written": null,
     "death_date_written": null,
-    "geschlecht": null,
+    "geschlecht": "m.",
     "funktionsbezeichnungen": "Maler",
     "unidentifiziert": false,
     "titel": [],
     "geistlich": null,
     "Hofstaat": null,
-    "Konfession": null,
+    "Konfession": "katholisch?",
     "andere Quellen": ""
   },
   "68": {
@@ -5271,9 +5271,9 @@
     "order": "164.00000000000000000000",
     "name": "Harrach, Ferdinand Bonaventura von",
     "gnd": "http://d-nb.info/116484225",
-    "other_url": "",
+    "other_url": "https://viecpro.acdh.oeaw.ac.at/persons/255370",
     "emt_id": "emt_person_id__164",
-    "internal_comment": "",
+    "internal_comment": "Diplomat, kaiserlicher Gesandter in Spanien 1697-98",
     "color": "",
     "lebensdaten": "",
     "ndb": "https://www.deutsche-biographie.de/sfz26103.html#indexcontent",
@@ -5286,8 +5286,8 @@
     "img_source": "",
     "birth_date_written": "",
     "death_date_written": "",
-    "geschlecht": null,
-    "funktionsbezeichnungen": "Diplomat, kaiserlicher Gesandter in Spanien 1697-98",
+    "geschlecht": "m.",
+    "funktionsbezeichnungen": "Diplomat, kaiserlicher Gesandter in Spanien, kaiserlicher Obersthofmeister",
     "unidentifiziert": false,
     "titel": [
       {
@@ -5297,9 +5297,9 @@
       }
     ],
     "geistlich": null,
-    "Hofstaat": null,
-    "Konfession": null,
-    "andere Quellen": ""
+    "Hofstaat": "Kaiserhof",
+    "Konfession": "katholisch",
+    "andere Quellen": "Gschließer, Reichshofrat, 449f."
   },
   "165": {
     "id": 165,
@@ -6961,7 +6961,7 @@
     "img_source": "",
     "birth_date_written": "",
     "death_date_written": "",
-    "geschlecht": null,
+    "geschlecht": "f.",
     "funktionsbezeichnungen": null,
     "unidentifiziert": false,
     "titel": [
@@ -6973,7 +6973,7 @@
     ],
     "geistlich": null,
     "Hofstaat": null,
-    "Konfession": null,
+    "Konfession": "katholisch",
     "andere Quellen": ""
   },
   "224": {
@@ -8990,26 +8990,26 @@
   "297": {
     "id": 297,
     "order": "297.00000000000000000000",
-    "name": "Herberstein, NN von",
-    "gnd": "",
-    "other_url": "",
+    "name": "Herberstein, Ferdinand Ehrenreich von",
+    "gnd": "https://d-nb.info/gnd/135895472",
+    "other_url": "https://kaiserhof.geschichte.lmu.de/19653",
     "emt_id": "emt_person_id__297",
-    "internal_comment": "möglicherweise der Vater von Anna Maria v.H., die dort Hoffräulein ist und 1687 einen Hompesch heiratet. .... das wäre Wilhelm Degenhard († November 1720) Oberjägermeister in Jülich, ⚭ 1687 Maria Katharina von Herberstein",
+    "internal_comment": "unter den vielen Herbersteins habe ich jetzt ihn als den wahrscheinlichsten mit cert low für die Reise zu PW 1681 getaggt, weil er Reichshofrat ist",
     "color": "",
     "lebensdaten": "",
-    "ndb": "",
-    "year_of_birth": null,
-    "year_of_death": "1720",
-    "wikidata_url": "",
-    "wikidata_enriched": false,
+    "ndb": "https://www.deutsche-biographie.de/sfz31406.html#indexcontent",
+    "year_of_birth": "1619",
+    "year_of_death": "1692",
+    "wikidata_url": "http://www.wikidata.org/entity/Q94860196",
+    "wikidata_enriched": true,
     "img_name": "",
-    "img_fetched": false,
+    "img_fetched": true,
     "img_source": "",
     "birth_date_written": "",
     "death_date_written": "",
     "geschlecht": "m.",
-    "funktionsbezeichnungen": null,
-    "unidentifiziert": true,
+    "funktionsbezeichnungen": "Reichshofrat, kaiserlicher Kämmerer",
+    "unidentifiziert": false,
     "titel": [
       {
         "id": 19689,
@@ -9018,9 +9018,9 @@
       }
     ],
     "geistlich": null,
-    "Hofstaat": null,
+    "Hofstaat": "Kaiserhof",
     "Konfession": "katholisch",
-    "andere Quellen": ""
+    "andere Quellen": "Gschließer, Reichshofrat, 294."
   },
   "298": {
     "id": 298,
@@ -10735,10 +10735,10 @@
     "funktionsbezeichnungen": "Domherr in Breslau und Olmütz",
     "unidentifiziert": false,
     "titel": [],
-    "geistlich": "ja",
+    "geistlich": "geistlich",
     "Hofstaat": null,
     "Konfession": "katholisch",
-    "andere Quellen": "Petr Maťa, Noblesse et chapitres dans les pays de la Couronne de Bohême au XVIIe siècle, in: XVIIe siècle, Nr. 250, 63 (2011), S. 73–95"
+    "andere Quellen": "Petr Maťa: Noblesse et chapitres dans les pays de la Couronne de Bohême au XVIIe siècle, in: XVIIe siècle 250/63 (2011) 73–95."
   },
   "359": {
     "id": 359,
@@ -12400,7 +12400,7 @@
     "gnd": "",
     "other_url": "",
     "emt_id": "emt_person_id__417",
-    "internal_comment": "Bittner/Groß 525",
+    "internal_comment": "spanischer Botschafter in Portugal 1682-1684",
     "color": "",
     "lebensdaten": "",
     "ndb": "",
@@ -12413,14 +12413,14 @@
     "img_source": "",
     "birth_date_written": "",
     "death_date_written": "",
-    "geschlecht": "",
-    "funktionsbezeichnungen": "spanischer Botschafter in Portugal 1682-1684",
+    "geschlecht": "m.",
+    "funktionsbezeichnungen": "spanischer Botschafter in Portugal",
     "unidentifiziert": false,
     "titel": [],
     "geistlich": null,
     "Hofstaat": null,
-    "Konfession": null,
-    "andere Quellen": ""
+    "Konfession": "katholisch",
+    "andere Quellen": "Bittner/Groß, Repertorium I, 525."
   },
   "418": {
     "id": 418,
@@ -12522,7 +12522,7 @@
     "gnd": "https://d-nb.info/gnd/100011780",
     "other_url": "https://www.lagis-hessen.de/pnd/100011780",
     "emt_id": "emt_person_id__422",
-    "internal_comment": "",
+    "internal_comment": "In DB steht zwar \"evangelisch?\", aber in der Hessischen Biographie steht eindeutig evangelisch und das macht ja auch Sinn.",
     "color": "",
     "lebensdaten": "",
     "ndb": "https://www.deutsche-biographie.de/sfz19355.html#index",
@@ -12535,7 +12535,7 @@
     "img_source": "commonsMedia",
     "birth_date_written": "",
     "death_date_written": "",
-    "geschlecht": "",
+    "geschlecht": "f.",
     "funktionsbezeichnungen": "Äbtissin von Quedlinburg",
     "unidentifiziert": false,
     "titel": [
@@ -12545,9 +12545,9 @@
         "color": "light-red"
       }
     ],
-    "geistlich": null,
+    "geistlich": "geistlich",
     "Hofstaat": null,
-    "Konfession": null,
+    "Konfession": "evangelisch A.B.",
     "andere Quellen": ""
   },
   "423": {
@@ -14897,7 +14897,7 @@
   "513": {
     "id": 513,
     "order": "509.00000000000000000000",
-    "name": "Heißler von Heitersheim, Donat Johann",
+    "name": "Heißler/Heusler von Heitersheim, Donat Johann",
     "gnd": "https://d-nb.info/gnd/135932955",
     "other_url": "",
     "emt_id": "emt_person_id__513",
@@ -14914,8 +14914,8 @@
     "img_source": "commonsMedia",
     "birth_date_written": "",
     "death_date_written": "",
-    "geschlecht": "",
-    "funktionsbezeichnungen": "Obrist, Generalfeldwachtmeister",
+    "geschlecht": "m.",
+    "funktionsbezeichnungen": "kaiserlicher General",
     "unidentifiziert": false,
     "titel": [],
     "geistlich": null,
@@ -16408,30 +16408,30 @@
   "572": {
     "id": 572,
     "order": "567.00000000000000000000",
-    "name": "Heister, Johann Rudolf von",
+    "name": "Heister, Johann Rudolf von, OFM (ausgetreten)",
     "gnd": "",
     "other_url": "https://de.wikipedia.org/wiki/Heister_(Adelsgeschlecht)",
     "emt_id": "emt_person_id__572",
-    "internal_comment": "",
+    "internal_comment": "https://viecpro.acdh.oeaw.ac.at/persons/303084 VieCPro hat einen Gottfried Heister, der u.a. kais. Hofkriegsratsvizepräsident und Kämmerer war. Bei ihm endet alles 1678 (Schmidt-Brentano: 1679 gestorben) Johann Rudolf gibts aber weder bei VieCPro noch Schmidt-Brentano (dort ein Namen-und Datenloser, der aber 1716 noch lebt und mit dem Rudolf gest. 1717 der DB übereinstimmen könnte)\n\naus Franziskanerordern ausgetreten, JW besorgt für seine Witwe Nachweis der ehelichen Geburt, damit seine Kinder in Böhmen erben können (1692).",
     "color": "",
     "lebensdaten": "",
     "ndb": "",
     "year_of_birth": null,
     "year_of_death": null,
-    "wikidata_url": "",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q27968966",
     "wikidata_enriched": false,
     "img_name": "",
     "img_fetched": true,
     "img_source": "",
     "birth_date_written": "zwischen 1624 und 1630",
     "death_date_written": "ca. 1681",
-    "geschlecht": "",
+    "geschlecht": "m.",
     "funktionsbezeichnungen": "",
     "unidentifiziert": true,
     "titel": [],
-    "geistlich": null,
+    "geistlich": "geistlich",
     "Hofstaat": null,
-    "Konfession": null,
+    "Konfession": "katholisch",
     "andere Quellen": ""
   },
   "573": {
@@ -16441,26 +16441,26 @@
     "gnd": "",
     "other_url": "https://de.wikipedia.org/wiki/Heister_(Adelsgeschlecht)",
     "emt_id": "emt_person_id__573",
-    "internal_comment": "",
+    "internal_comment": "Vater des Johann Rudolf, um dessen Erben es 1692 geht",
     "color": "",
     "lebensdaten": "",
     "ndb": "",
     "year_of_birth": null,
     "year_of_death": null,
-    "wikidata_url": "",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q27968966",
     "wikidata_enriched": false,
     "img_name": "",
     "img_fetched": true,
     "img_source": "",
-    "birth_date_written": "",
+    "birth_date_written": "vor 1624",
     "death_date_written": "",
-    "geschlecht": "",
+    "geschlecht": "m.",
     "funktionsbezeichnungen": "",
     "unidentifiziert": true,
     "titel": [],
     "geistlich": null,
     "Hofstaat": null,
-    "Konfession": null,
+    "Konfession": "",
     "andere Quellen": ""
   },
   "574": {
@@ -16651,7 +16651,7 @@
     "img_source": "commonsMedia",
     "birth_date_written": "",
     "death_date_written": "",
-    "geschlecht": "",
+    "geschlecht": "f.",
     "funktionsbezeichnungen": "",
     "unidentifiziert": false,
     "titel": [
@@ -16663,7 +16663,7 @@
     ],
     "geistlich": null,
     "Hofstaat": null,
-    "Konfession": null,
+    "Konfession": "evangelisch A.B.",
     "andere Quellen": ""
   },
   "580": {
@@ -16764,7 +16764,7 @@
     "order": "578.00000000000000000000",
     "name": "Hessen-Darmstadt, Elisabeth Dorothea von, verh. Hessen-Homburg",
     "gnd": "https://d-nb.info/gnd/136846564",
-    "other_url": "",
+    "other_url": "https://lagis.hessen.de/de/personen/hessische-biografie/alle-eintraege/6559?suchbegriff=Hessen-Darmstadt%20Elisabeth%20Dorothea&kontext=gsearch&zeiger=2",
     "emt_id": "emt_person_id__583",
     "internal_comment": "lt. Leitgeb 54 auch kurz Heiratskandidatin für Joseph I., deshalb in JW 29.05.1697 bei Prinzessin Darmstadt getaggt und in EMT 1698.05.31 für die Prinzessin, die Maria Anna pusht, was lt. Leitgeb nämlich passiert.",
     "color": "",
@@ -16779,7 +16779,7 @@
     "img_source": "commonsMedia",
     "birth_date_written": "",
     "death_date_written": "",
-    "geschlecht": "",
+    "geschlecht": "f.",
     "funktionsbezeichnungen": "",
     "unidentifiziert": false,
     "titel": [
@@ -16791,7 +16791,7 @@
     ],
     "geistlich": null,
     "Hofstaat": null,
-    "Konfession": null,
+    "Konfession": "evangelisch A.B.",
     "andere Quellen": ""
   },
   "584": {
@@ -16968,7 +16968,7 @@
     "order": "584.00000000000000000000",
     "name": "Hessen-Darmstadt, Ernst Ludwig von",
     "gnd": "https://d-nb.info/gnd/100455840",
-    "other_url": "",
+    "other_url": "https://lagis.hessen.de/de/personen/hessische-biografie/alle-eintraege/1335?suchbegriff=Hessen-Darmstadt%20Ernst%20Ludwig&kontext=gsearch&zeiger=1",
     "emt_id": "emt_person_id__589",
     "internal_comment": "",
     "color": "",
@@ -16983,7 +16983,7 @@
     "img_source": "commonsMedia",
     "birth_date_written": "",
     "death_date_written": "",
-    "geschlecht": "",
+    "geschlecht": "m.",
     "funktionsbezeichnungen": "",
     "unidentifiziert": false,
     "titel": [
@@ -16995,7 +16995,7 @@
     ],
     "geistlich": null,
     "Hofstaat": null,
-    "Konfession": null,
+    "Konfession": "evangelisch A.B.",
     "andere Quellen": ""
   },
   "590": {
@@ -17030,31 +17030,31 @@
   "592": {
     "id": 592,
     "order": "587.00000000000000000000",
-    "name": "Heddersdorf, Georg Eberhard von",
+    "name": "Heddersdorf/Hettersdorf/Heidersdorf, Georg Eberhard von",
     "gnd": "https://d-nb.info/gnd/1012793699",
     "other_url": "https://haidelberg.de/docs/georg-eberhard-von-heydersdorff-heddersdorff",
     "emt_id": "emt_person_id__592",
-    "internal_comment": "Schmidt-Brentano, „Kaiserliche und k.k. Generale (1618-1815)“, 41.: „Hedersdorff, Jörg Eberhard Graf v. (+ nach 1719 ?), 28.5.1689 GFWMTitel; 20.6.1693 kassiert“.",
+    "internal_comment": "Schmidt-Brentano, „Kaiserliche und k.k. Generale (1618-1815)“, 41.: „Hedersdorff, Jörg Eberhard Graf v. (+ nach 1719 ?), 28.5.1689 GFWMTitel; 20.6.1693 kassiert“.\nFamilie scheint katholisch zu sein https://de.wikipedia.org/wiki/Hettersdorf_(Adelsgeschlecht)",
     "color": "",
     "lebensdaten": "",
     "ndb": "https://www.deutsche-biographie.de/pnd1012793699.html#index",
     "year_of_birth": null,
     "year_of_death": null,
-    "wikidata_url": "",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q19285546",
     "wikidata_enriched": true,
     "img_name": "",
-    "img_fetched": false,
+    "img_fetched": true,
     "img_source": "",
     "birth_date_written": "",
     "death_date_written": "",
-    "geschlecht": "",
+    "geschlecht": "m.",
     "funktionsbezeichnungen": "kaiserlicher Generalfeldmarschalleutnant, Festungskommandant von Heidelberg",
     "unidentifiziert": false,
     "titel": [],
     "geistlich": null,
     "Hofstaat": null,
-    "Konfession": null,
-    "andere Quellen": ""
+    "Konfession": "katholisch?",
+    "andere Quellen": "Schmidt-Brentano, Generale, 41."
   },
   "593": {
     "id": 593,
@@ -18263,9 +18263,9 @@
     "order": "627.00000000000000000000",
     "name": "Herberstein, Johanna Theresia von, vereh. Sorau",
     "gnd": "",
-    "other_url": "",
+    "other_url": "https://viecpro.acdh.oeaw.ac.at/persons/67942",
     "emt_id": "emt_person_id__632",
-    "internal_comment": "Wissgrill, 290",
+    "internal_comment": "Bei Wissgrill heißt es, dass sie im Oktober 1687 heiratete, was perfekt zu EMTs Brief passt. Geburtsjahr vor 1695: lt. Wissgrill starb ihr Vater 1694 (sie könnte also auch noch 1695 geboren sein, aber bei diesen Angaben ist jetzt das jeweils genannte Jahr immer dabei. Schwierig ist allerdings der Ehename: bei Wißgrill steht Sonau, aber weder eine Familie Sonau noch Sorau gefunden, und Franz Anton von Saurau auch nicht",
     "color": "",
     "lebensdaten": "",
     "ndb": "",
@@ -18276,10 +18276,10 @@
     "img_name": "",
     "img_fetched": false,
     "img_source": "",
-    "birth_date_written": "",
+    "birth_date_written": "vor 1695",
     "death_date_written": "",
-    "geschlecht": "",
-    "funktionsbezeichnungen": "Hoffräulein",
+    "geschlecht": "f.",
+    "funktionsbezeichnungen": "Hoffräulein der Kaiserin Eleonora Gonzaga-Nevers",
     "unidentifiziert": true,
     "titel": [
       {
@@ -18289,9 +18289,9 @@
       }
     ],
     "geistlich": null,
-    "Hofstaat": null,
-    "Konfession": null,
-    "andere Quellen": "Wissgrill, 290"
+    "Hofstaat": "Kaiserhof",
+    "Konfession": "katholisch",
+    "andere Quellen": "Wissgrill, Schauplatz IV, 290."
   },
   "633": {
     "id": 633,
@@ -19108,21 +19108,21 @@
     "gnd": "",
     "other_url": "https://viecpro.acdh.oeaw.ac.at/persons/250661",
     "emt_id": "emt_person_id__658",
-    "internal_comment": "mit falschem Todesjahr: https://kaiserhof.geschichte.lmu.de/10490",
+    "internal_comment": "mit nochmals anderen Lebensdaten: https://kaiserhof.geschichte.lmu.de/10490\n\nGeburtsjahr laut https://de.wikipedia.org/wiki/Karl_von_Harrach",
     "color": "",
     "lebensdaten": "",
     "ndb": "",
-    "year_of_birth": "1602",
+    "year_of_birth": "1607",
     "year_of_death": "1679",
-    "wikidata_url": "",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q102544779",
     "wikidata_enriched": false,
     "img_name": "",
-    "img_fetched": false,
+    "img_fetched": true,
     "img_source": "",
     "birth_date_written": "",
     "death_date_written": "",
-    "geschlecht": "",
-    "funktionsbezeichnungen": "Obersthofmeisterin EMT",
+    "geschlecht": "f.",
+    "funktionsbezeichnungen": "Obersthofmeisterin von Kaiserin Eleonora Magdalena",
     "unidentifiziert": false,
     "titel": [
       {
@@ -19132,9 +19132,9 @@
       }
     ],
     "geistlich": null,
-    "Hofstaat": null,
-    "Konfession": null,
-    "andere Quellen": ""
+    "Hofstaat": "Kaiserhof",
+    "Konfession": "katholisch",
+    "andere Quellen": "https://kaiserhof.geschichte.lmu.de/10490"
   },
   "659": {
     "id": 659,
@@ -20218,13 +20218,13 @@
     "img_source": "",
     "birth_date_written": "",
     "death_date_written": "",
-    "geschlecht": "",
+    "geschlecht": "m.",
     "funktionsbezeichnungen": "Gesandter der Generalstaaten (Niederlande) in Wien",
     "unidentifiziert": false,
     "titel": [],
     "geistlich": null,
     "Hofstaat": null,
-    "Konfession": null,
+    "Konfession": "evangelisch H.B.?",
     "andere Quellen": "Bittner/Groß, Repertorium I, 354f."
   },
   "699": {
@@ -22080,8 +22080,8 @@
     "img_source": "commonsMedia",
     "birth_date_written": "",
     "death_date_written": "",
-    "geschlecht": "",
-    "funktionsbezeichnungen": "verwitwete Königin von Schweden",
+    "geschlecht": "f.",
+    "funktionsbezeichnungen": "",
     "unidentifiziert": false,
     "titel": [
       {
@@ -22092,7 +22092,7 @@
     ],
     "geistlich": null,
     "Hofstaat": null,
-    "Konfession": null,
+    "Konfession": "evangelisch A.B.",
     "andere Quellen": ""
   },
   "763": {
@@ -22447,7 +22447,7 @@
     "img_source": "",
     "birth_date_written": "",
     "death_date_written": "",
-    "geschlecht": "",
+    "geschlecht": "m.",
     "funktionsbezeichnungen": "",
     "unidentifiziert": true,
     "titel": [],
@@ -23141,7 +23141,7 @@
     "order": "790.00000000000000000000",
     "name": "Herberstein, Maria Barbara von, vereh. Daun",
     "gnd": "",
-    "other_url": "https://de.wikisource.org/wiki/BLK%C3%96:Herberstein,_das_Haus,_Genealogie",
+    "other_url": "https://viecpro.acdh.oeaw.ac.at/persons/256264",
     "emt_id": "emt_person_id__796",
     "internal_comment": "sie ist nachgewiesen bei Wissgrill, 302 (Linie Herberstein-Herberstein) mit Lebensdaten\nJW will für sie nach Köln und Mainz schreiben. Es geht wohl um Kapitelfähigkeit möglicher zukünftiger Söhne aus einer Ehe mit einem Grafen Daun. JW schreibt Thaun. Die Domherren sind wohl Philipp Ernst von Hohenlohe (Hersche, Domkapitel 239) und Hugo Franz von Königsegg (ebd. 245). vgl. https://wiag-vocab.adw-goe.de/domherr/listenelement ; https://de.wikipedia.org/wiki/Liste_der_K%C3%B6lner_Domherren ; https://de.wikipedia.org/wiki/Hugo_Franz_von_K%C3%B6nigsegg-Rothenfels ; https://www.deutsche-biographie.de/sfz130770.html Es geht um zukünftige Söhne aus einer geplanten Ehe und ihre Kapitelfähigkeit.\nEMT schreibt in 44-6: 298 von einer Gräfin Hermenstein; es gibt offenbar auch den Namen Hermanstein, aber da kommt nichts bei VieCpro, während die hier gut passen würde: Gräfin Maria Barbara von Herberstein, Tochter von Johann Ferdinand Graf Herberstein (er steht bei Wurzbach nur mit seinen Söhnen im Text, in den Stammbaumtafeln ist wohl auch Maria Barbara), welche 1696 den Grafen Wirich Philipp Lorenz von Daun, Fürst von Thiano (seit 1710), heiratete, zu ihm und der Eheschließung vgl. NDB https://www.deutsche-biographie.de/gnd137373260.html#ndbcontent   Auf die Spur der Ehe gekommen bin ich durch https://gw.geneanet.org/cvpolier?lang=en&n=von+herberstein&oc=0&p=maria+barbara      Dass sie Hofdame EMTs sei, schreibt JW am 14.10.1694. VieCPro hat tatsächlich Maria Barbara von Herberstein von 1689 bis mind. 1694 als Hoffräulein (nicht Hofdame) EMTs ( keine Lebensdaten). Todesjahr bestätigt bei Wurzbach",
     "color": "",
@@ -23156,7 +23156,7 @@
     "img_source": "",
     "birth_date_written": "",
     "death_date_written": "",
-    "geschlecht": "",
+    "geschlecht": "f.",
     "funktionsbezeichnungen": "Hoffräulein der Kaiserin Eleonora Magdalena",
     "unidentifiziert": false,
     "titel": [
@@ -23167,9 +23167,9 @@
       }
     ],
     "geistlich": null,
-    "Hofstaat": null,
-    "Konfession": null,
-    "andere Quellen": ""
+    "Hofstaat": "Kaiserhof",
+    "Konfession": "katholisch",
+    "andere Quellen": "https://de.wikisource.org/wiki/BLK%C3%96:Herberstein,_das_Haus,_Genealogie\n\nWißgrill, Schauplatz IV, 302."
   },
   "797": {
     "id": 797,
@@ -24076,7 +24076,7 @@
     "img_source": "commonsMedia",
     "birth_date_written": "",
     "death_date_written": "",
-    "geschlecht": "",
+    "geschlecht": "m.",
     "funktionsbezeichnungen": "französischer General und Gesandter, Gouverneur von Luxemburg",
     "unidentifiziert": false,
     "titel": [
@@ -24088,7 +24088,7 @@
     ],
     "geistlich": null,
     "Hofstaat": null,
-    "Konfession": null,
+    "Konfession": "katholisch",
     "andere Quellen": ""
   },
   "828": {
@@ -26429,7 +26429,7 @@
     "order": "901.00000000000000000000",
     "name": "Hessen-Darmstadt, Elisabeth Dorothea von, geb. Sachsen-Gotha",
     "gnd": "https://d-nb.info/gnd/101508298",
-    "other_url": "",
+    "other_url": "https://lagis.hessen.de/de/personen/hessische-biografie/alle-eintraege/1334?suchbegriff=Hessen-Darmstadt%20Elisabeth%20Dorothea&kontext=gsearch&zeiger=1",
     "emt_id": "emt_person_id__969",
     "internal_comment": "",
     "color": "",
@@ -26444,7 +26444,7 @@
     "img_source": "commonsMedia",
     "birth_date_written": "",
     "death_date_written": "",
-    "geschlecht": "",
+    "geschlecht": "f.",
     "funktionsbezeichnungen": "",
     "unidentifiziert": false,
     "titel": [
@@ -26456,7 +26456,7 @@
     ],
     "geistlich": null,
     "Hofstaat": null,
-    "Konfession": null,
+    "Konfession": "evangelisch A.B.",
     "andere Quellen": ""
   },
   "971": {
@@ -26751,7 +26751,7 @@
     "gnd": "https://d-nb.info/gnd/130470988",
     "other_url": "",
     "emt_id": "emt_person_id__981",
-    "internal_comment": "",
+    "internal_comment": "evangelisch A.B.: Ehemann und Vater sind es lt. DB",
     "color": "",
     "lebensdaten": "",
     "ndb": "https://www.deutsche-biographie.de/pnd130470988.html#index",
@@ -26764,7 +26764,7 @@
     "img_source": "commonsMedia",
     "birth_date_written": "",
     "death_date_written": "",
-    "geschlecht": "",
+    "geschlecht": "f.",
     "funktionsbezeichnungen": "",
     "unidentifiziert": false,
     "titel": [
@@ -26776,7 +26776,7 @@
     ],
     "geistlich": null,
     "Hofstaat": null,
-    "Konfession": null,
+    "Konfession": "evangelisch A.B.",
     "andere Quellen": ""
   },
   "982": {
@@ -30760,9 +30760,9 @@
   "1243": {
     "id": 1243,
     "order": "1048.00000000000000000000",
-    "name": "Hamilton, Maria Eleonora, verh. Kokořovec (Kokorschowetz)",
+    "name": "Hamilton, Maria Eleonora, vereh. Kokořovec/Kokorschowetz",
     "gnd": "",
-    "other_url": "",
+    "other_url": "https://viecpro.acdh.oeaw.ac.at/persons/255162",
     "emt_id": "emt_person_id__1243",
     "internal_comment": "Tochter des Hamilton, https://viecpro.acdh.oeaw.ac.at/persons/70471 : mind. 1696-98 Hoffräulein bei EMT. verheiratet seit 1698 mit Graf Peter Franz Joseph Kokorzovec (Kokorschowetz) († 1720) von Kokorzow (lt. Wikipedia-Eintrag des Vaters)",
     "color": "",
@@ -30775,10 +30775,10 @@
     "img_name": "",
     "img_fetched": false,
     "img_source": "",
-    "birth_date_written": "",
+    "birth_date_written": "nach 1680",
     "death_date_written": "vor 1717",
-    "geschlecht": "",
-    "funktionsbezeichnungen": "Hoffräulein",
+    "geschlecht": "f.",
+    "funktionsbezeichnungen": "Hof- und Kammerfräulein bei Kaiserin Eleonora Magdalena",
     "unidentifiziert": false,
     "titel": [
       {
@@ -30788,8 +30788,8 @@
       }
     ],
     "geistlich": null,
-    "Hofstaat": null,
-    "Konfession": null,
+    "Hofstaat": "Kaiserhof",
+    "Konfession": "katholisch",
     "andere Quellen": ""
   },
   "1244": {
@@ -33207,7 +33207,7 @@
     "gnd": "",
     "other_url": "",
     "emt_id": "emt_person_id__1489",
-    "internal_comment": "",
+    "internal_comment": "https://archive.org/details/bub_gb_S28qAAAAYAAJ/page/n101/mode/2up",
     "color": "",
     "lebensdaten": "",
     "ndb": "",
@@ -33220,14 +33220,14 @@
     "img_source": "",
     "birth_date_written": "",
     "death_date_written": "",
-    "geschlecht": "",
-    "funktionsbezeichnungen": "Obrist Pfalz-Neuburg",
+    "geschlecht": "m.",
+    "funktionsbezeichnungen": "pfalz-neuburgischer Obrist",
     "unidentifiziert": true,
     "titel": [],
     "geistlich": null,
     "Hofstaat": null,
     "Konfession": null,
-    "andere Quellen": "Hansen, Emil, Die Belagerungen von Landau in den Jahren 1702 und 1703, Landau 1894, S.51"
+    "andere Quellen": "Hansen, Emil: Die Belagerungen von Landau in den Jahren 1702 und 1703 (Landau 1894) 51."
   },
   "1490": {
     "id": 1490,
@@ -33900,7 +33900,7 @@
     "gnd": "",
     "other_url": "",
     "emt_id": "emt_person_id__1511",
-    "internal_comment": "Schmidt-Brentano S.41, https://austria-forum.org/af/AustriaWiki/Ludwig_von_Herbeville",
+    "internal_comment": "Schmidt-Brentano S.41, https://austria-forum.org/af/AustriaWiki/Ludwig_von_Herbeville  lt. dort in Münchner Frauenkirche begraben, deshalb habe ich ihn als kath. angesetzt",
     "color": "",
     "lebensdaten": "",
     "ndb": "",
@@ -33913,7 +33913,7 @@
     "img_source": "commonsMedia",
     "birth_date_written": "",
     "death_date_written": "",
-    "geschlecht": "",
+    "geschlecht": "m.",
     "funktionsbezeichnungen": "kaiserlicher General",
     "unidentifiziert": false,
     "titel": [
@@ -33925,8 +33925,8 @@
     ],
     "geistlich": null,
     "Hofstaat": null,
-    "Konfession": null,
-    "andere Quellen": ""
+    "Konfession": "katholisch",
+    "andere Quellen": "Schmidt-Brentano, Generale, 41."
   },
   "1512": {
     "id": 1512,
@@ -35711,24 +35711,24 @@
   "1572": {
     "id": 1572,
     "order": "1217.00000000000000000000",
-    "name": "Hessen-Darmstadt, Dorothea Sophie von",
-    "gnd": "",
-    "other_url": "",
+    "name": "Hessen-Darmstadt, Dorothea Sophie von, vereh. Hohenlohe-Öhringen",
+    "gnd": "https://d-nb.info/gnd/1097401162",
+    "other_url": "https://lagis.hessen.de/de/personen/hessische-biografie/alle-eintraege/16222",
     "emt_id": "emt_person_id__1572",
     "internal_comment": "Heiratskandidatin für Karl VI. lt. Leibnizedition GWL I,25 (2017) 37",
     "color": "",
     "lebensdaten": "",
-    "ndb": "",
+    "ndb": "https://www.deutsche-biographie.de/pnd1097401162.html#indexcontent",
     "year_of_birth": "1689",
     "year_of_death": "1723",
-    "wikidata_url": "https://www.wikidata.org/wiki/Q3714353",
-    "wikidata_enriched": false,
+    "wikidata_url": "http://www.wikidata.org/entity/Q3714353",
+    "wikidata_enriched": true,
     "img_name": "",
     "img_fetched": true,
     "img_source": "",
     "birth_date_written": "",
     "death_date_written": "",
-    "geschlecht": "",
+    "geschlecht": "f.",
     "funktionsbezeichnungen": "",
     "unidentifiziert": false,
     "titel": [
@@ -35740,7 +35740,7 @@
     ],
     "geistlich": null,
     "Hofstaat": null,
-    "Konfession": null,
+    "Konfession": "evangelisch A.B.",
     "andere Quellen": ""
   },
   "1605": {
@@ -35963,9 +35963,9 @@
     "order": "1224.00000000000000000000",
     "name": "Harrach, Franz Anton von",
     "gnd": "https://d-nb.info/gnd/10406286X",
-    "other_url": "",
+    "other_url": "https://catholic-hierarchy.org/bishop/bhzrf.html",
     "emt_id": "emt_person_id__1611",
-    "internal_comment": "",
+    "internal_comment": "Fürstbischof von Wien 1702-1705, Fürsterzbischof von Salzburg 1709-1727",
     "color": "",
     "lebensdaten": "",
     "ndb": "https://www.deutsche-biographie.de/pnd10406286X.html#indexcontent",
@@ -35979,7 +35979,7 @@
     "birth_date_written": "",
     "death_date_written": "",
     "geschlecht": "m.",
-    "funktionsbezeichnungen": "Fürstbischof von Wien 1702-1705, Fürsterzbischof von Salzburg 1709-1727",
+    "funktionsbezeichnungen": "Fürstbischof von Wien, dann Salzburg",
     "unidentifiziert": false,
     "titel": [
       {
@@ -39159,13 +39159,13 @@
     "img_source": "",
     "birth_date_written": "",
     "death_date_written": "",
-    "geschlecht": "",
+    "geschlecht": "m.",
     "funktionsbezeichnungen": "",
     "unidentifiziert": true,
     "titel": [],
     "geistlich": null,
-    "Hofstaat": null,
-    "Konfession": null,
+    "Hofstaat": "Pfalz-Neuburg",
+    "Konfession": "katholisch?",
     "andere Quellen": ""
   },
   "1744": {
@@ -39855,7 +39855,7 @@
     "gnd": "https://d-nb.info/gnd/101102240",
     "other_url": "https://de.wikipedia.org/wiki/Heister_(Adelsgeschlecht)",
     "emt_id": "emt_person_id__1766",
-    "internal_comment": "Schmidt-Brentano, Generale 41 - dort gibt es auch andere Heisters als Generale, aber dieser hat am 4. August 1708 die Schlacht bei Trentschin gewonnen https://de.wikipedia.org/wiki/Spanischer_Erbfolgekrieg   unklar, ob Verwandtschaft, mit dem Johann Rudolf von Heister, um dessen Erben es 1692 ging",
+    "internal_comment": "Schmidt-Brentano, Generale 41 - dort gibt es auch andere Heisters als Generale, aber dieser hat am 4. August 1708 die Schlacht bei Trentschin gewonnen https://de.wikipedia.org/wiki/Spanischer_Erbfolgekrieg   unklar, ob Verwandtschaft, mit dem Johann Rudolf von Heister, um dessen Erben es 1692 ging.\nKonfession: nachdem sein Vater Gottfried von Heister (kaiserl. Hofkriegsratsvizepräsident) katholisch war, ist es für ihn auch zu vermuten.",
     "color": "",
     "lebensdaten": "",
     "ndb": "https://www.deutsche-biographie.de/sfz29425.html#adbcontent",
@@ -39868,7 +39868,7 @@
     "img_source": "commonsMedia",
     "birth_date_written": "",
     "death_date_written": "",
-    "geschlecht": "",
+    "geschlecht": "m.",
     "funktionsbezeichnungen": "kaiserlicher General",
     "unidentifiziert": false,
     "titel": [
@@ -39880,8 +39880,8 @@
     ],
     "geistlich": null,
     "Hofstaat": null,
-    "Konfession": null,
-    "andere Quellen": ""
+    "Konfession": "katholisch",
+    "andere Quellen": "Schmidt-Brentano, Generale, 41."
   },
   "1767": {
     "id": 1767,
@@ -40427,7 +40427,7 @@
   "1820": {
     "id": 1820,
     "order": "1369.00000000000000000000",
-    "name": "Hartmann von Klarstein (Clarstein), Franz Maximilian von",
+    "name": "Hartmann von Klarstein/Clarstein, Franz Maximilian von (František Maxmilián Hartmann z Klarsteinu)",
     "gnd": "",
     "other_url": "https://de.wikisource.org/wiki/BLK%C3%96:Hartmann-Klarstein,_das_Grafengeschlecht",
     "emt_id": "emt_person_id__1820",
@@ -40437,14 +40437,14 @@
     "ndb": "",
     "year_of_birth": "1662",
     "year_of_death": "1725",
-    "wikidata_url": "",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q115978833",
     "wikidata_enriched": false,
     "img_name": "",
-    "img_fetched": false,
+    "img_fetched": true,
     "img_source": "",
     "birth_date_written": "",
     "death_date_written": "",
-    "geschlecht": "",
+    "geschlecht": "m.",
     "funktionsbezeichnungen": "Appellations-Vizepräsident in Böhmen, kaiserlicher Geheimrat",
     "unidentifiziert": false,
     "titel": [
@@ -40456,8 +40456,8 @@
     ],
     "geistlich": null,
     "Hofstaat": null,
-    "Konfession": null,
-    "andere Quellen": ""
+    "Konfession": "katholisch",
+    "andere Quellen": "https://viecpro.acdh.oeaw.ac.at/persons/155868"
   },
   "1821": {
     "id": 1821,
@@ -40482,11 +40482,17 @@
     "geschlecht": "m.",
     "funktionsbezeichnungen": "",
     "unidentifiziert": false,
-    "titel": [],
+    "titel": [
+      {
+        "id": 19694,
+        "value": "Pater",
+        "color": "yellow"
+      }
+    ],
     "geistlich": "geistlich",
     "Hofstaat": null,
     "Konfession": "katholisch",
-    "andere Quellen": ""
+    "andere Quellen": "Fejér, Defuncti II, 284."
   },
   "1822": {
     "id": 1822,
@@ -42143,7 +42149,7 @@
     "birth_date_written": "",
     "death_date_written": "",
     "geschlecht": "m.",
-    "funktionsbezeichnungen": "",
+    "funktionsbezeichnungen": "kaiserlicher Offizier",
     "unidentifiziert": false,
     "titel": [
       {
@@ -42241,13 +42247,13 @@
     "img_source": "commonsMedia",
     "birth_date_written": "",
     "death_date_written": "",
-    "geschlecht": "",
+    "geschlecht": "m.",
     "funktionsbezeichnungen": "Ratspensionär der Republik Holland",
     "unidentifiziert": false,
     "titel": [],
     "geistlich": null,
     "Hofstaat": null,
-    "Konfession": null,
+    "Konfession": "evangelisch H.B.?",
     "andere Quellen": ""
   },
   "1953": {
@@ -42299,13 +42305,13 @@
     "img_source": "",
     "birth_date_written": "",
     "death_date_written": "",
-    "geschlecht": "",
+    "geschlecht": "m.",
     "funktionsbezeichnungen": "Gesandter der Generalstaaten (Niederlande) in Wien",
     "unidentifiziert": false,
     "titel": [],
     "geistlich": null,
     "Hofstaat": null,
-    "Konfession": null,
+    "Konfession": "evangelisch H.B.?",
     "andere Quellen": ""
   },
   "1988": {
@@ -42414,15 +42420,15 @@
     "ndb": "https://www.deutsche-biographie.de/pnd132626748.html#indexcontent",
     "year_of_birth": "1669",
     "year_of_death": "1742",
-    "wikidata_url": "",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q24211",
     "wikidata_enriched": false,
-    "img_name": "",
-    "img_fetched": false,
-    "img_source": "",
+    "img_name": "Alois Thomas Raimund Harrach.jpg",
+    "img_fetched": true,
+    "img_source": "commonsMedia",
     "birth_date_written": "",
     "death_date_written": "",
-    "geschlecht": "",
-    "funktionsbezeichnungen": "Diplomat",
+    "geschlecht": "m.",
+    "funktionsbezeichnungen": "Diplomat, kaiserlicher Kämmerer, Reichshofrat",
     "unidentifiziert": false,
     "titel": [
       {
@@ -42432,9 +42438,9 @@
       }
     ],
     "geistlich": null,
-    "Hofstaat": null,
-    "Konfession": null,
-    "andere Quellen": ""
+    "Hofstaat": "Kaiserhof",
+    "Konfession": "katholisch",
+    "andere Quellen": "Bittner, Repertorium I, 160.\n\nGschließer, Reichshofrat, 323f."
   },
   "2025": {
     "id": 2025,
@@ -43092,28 +43098,28 @@
     "order": "1470.00000000000000000000",
     "name": "Hercolani, Filippo",
     "gnd": "",
-    "other_url": "https://it.wikipedia.org/wiki/Filippo_Hercolani,_I_principe_Hercolani",
+    "other_url": "https://www.treccani.it/enciclopedia/filippo-hercolani_(Dizionario-Biografico)/",
     "emt_id": "emt_person_id__2116",
-    "internal_comment": "",
+    "internal_comment": "https://it.wikipedia.org/wiki/Filippo_Hercolani,_I_principe_Hercolani",
     "color": "",
     "lebensdaten": "",
     "ndb": "",
     "year_of_birth": "1663",
     "year_of_death": "1722",
-    "wikidata_url": "",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q47468548",
     "wikidata_enriched": false,
     "img_name": "",
-    "img_fetched": false,
+    "img_fetched": true,
     "img_source": "",
     "birth_date_written": "",
     "death_date_written": "",
-    "geschlecht": "",
+    "geschlecht": "m.",
     "funktionsbezeichnungen": "Geheimer Rat, kaiserlicher Botschafter in Venedig",
     "unidentifiziert": false,
     "titel": [],
     "geistlich": null,
     "Hofstaat": null,
-    "Konfession": null,
+    "Konfession": "katholisch",
     "andere Quellen": ""
   },
   "2149": {
@@ -44315,7 +44321,7 @@
     "img_source": "",
     "birth_date_written": "",
     "death_date_written": "",
-    "geschlecht": "",
+    "geschlecht": "m.",
     "funktionsbezeichnungen": "toskanischer Gesandter in Wien",
     "unidentifiziert": false,
     "titel": [
@@ -44800,5 +44806,40 @@
     "Hofstaat": "",
     "Konfession": "",
     "andere Quellen": ""
+  },
+  "2339": {
+    "id": 2339,
+    "order": "1532.00000000000000000000",
+    "name": "Heister, Hannibal von",
+    "gnd": "https://d-nb.info/gnd/1269816284",
+    "other_url": "https://viecpro.acdh.oeaw.ac.at/persons/160313",
+    "emt_id": "emt_person_id__2339",
+    "internal_comment": "wird 1686 von PW über EMT dem Kaiser empfohlen. Sie sagt, soweit es dessen Dienst verträgt, wird er ihn bestimmt berücksichtigen. Da das nach Hofamt klingt, ist es wohl eher nicht einer der zu dieser Zeit lebenden Heister-Militärs, ich habe aber das cert low dringelassen (bisher war offenbar fälschlich der ca. 1681 gestorbene Johann Rudolf verlinkt). Er ist ein Sohn des 1679 gestorbenen Hofkriegsratsvizepräsidenten Gottfried von Heister.",
+    "color": "",
+    "lebensdaten": "",
+    "ndb": "https://www.deutsche-biographie.de/pnd1269816284.html#indexcontent",
+    "year_of_birth": "1650",
+    "year_of_death": "1719",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q27968966",
+    "wikidata_enriched": false,
+    "img_name": "",
+    "img_fetched": true,
+    "img_source": "",
+    "birth_date_written": "",
+    "death_date_written": "",
+    "geschlecht": "m.",
+    "funktionsbezeichnungen": "kaiserlicher Kämmerer",
+    "unidentifiziert": false,
+    "titel": [
+      {
+        "id": 19689,
+        "value": "Graf",
+        "color": "purple"
+      }
+    ],
+    "geistlich": "",
+    "Hofstaat": "Kaiserhof",
+    "Konfession": "katholisch",
+    "andere Quellen": "kaiserhof.geschichte.lmu.de/19846"
   }
 }
