@@ -802,7 +802,7 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                   </figure>
                </person>
                <person xml:id="emt_person_id__43">
-                  <persName type="name">Heußlein von Eußenheim, Marsilius</persName>
+                  <persName type="name">Heußlein von Eußenheim/Häusler von Eisenheim, Marsilius</persName>
                   <persName type="function">
                      <roleName>Komtur des Deutschen Ordens</roleName>
                   </persName>
@@ -1253,7 +1253,7 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                <person xml:id="emt_person_id__74">
                   <persName type="name">Hocher, Johann Paul</persName>
                   <persName type="function">
-                     <roleName>Hofkanzler</roleName>
+                     <roleName>kaiserlicher Hofkanzler</roleName>
                   </persName>
                   <birth>
                      <date notBefore="1616-01-01" notAfter="1616-12-31">1616</date>
@@ -1264,6 +1264,7 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                   <idno type="GND">https://d-nb.info/gnd/119265648</idno>
                   <idno type="NDB">https://www.deutsche-biographie.de/sfz32711.html#indexcontent</idno>
                   <idno type="WIKIDATA">http://www.wikidata.org/entity/Q89445</idno>
+                  <idno type="URL">https://viecpro.acdh.oeaw.ac.at/persons/303682</idno>
                   <figure>
                      <graphic url="emt_person_id__74.jpg"/>
                      <caption>Arolsen Klebeband 02 255.jpg</caption>
@@ -5465,7 +5466,7 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                <person xml:id="emt_person_id__406">
                   <persName type="name">Heymann (Heiman) von Rosenthal, Johann Heinrich</persName>
                   <persName type="function">
-                     <roleName>Regierungspräsident und Domherr zu Breslau</roleName>
+                     <roleName>Regierungspräsident und Domherr in Breslau</roleName>
                   </persName>
                   <idno type="URL">https://de.m.wikisource.org/wiki/Zedler:Haymann_oder_Heymann_von_Rosenthal</idno>
                </person>
@@ -7713,7 +7714,7 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                   <idno type="WIKIDATA">http://www.wikidata.org/entity/Q55901942</idno>
                </person>
                <person xml:id="emt_person_id__616">
-                  <persName type="name">Vogt von Elspe, NN (im Umkreis von Pfalzgraf Karl Philipp</persName>
+                  <persName type="name">Vogt von Elspe, NN</persName>
                   <persName type="function">
                      <roleName>Hofmeister Karl Philipps von Pfalz-Neuburg</roleName>
                   </persName>
@@ -8330,9 +8331,6 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                   <birth>
                      <date notBefore="1629-01-01" notAfter="1629-12-31">1629</date>
                   </birth>
-               </person>
-               <person xml:id="emt_person_id__662">
-                  <persName type="name">NN, soll Hofmeister von Bruder Philipp werden 1686</persName>
                </person>
                <person xml:id="emt_person_id__663">
                   <persName type="name">Waldstein, Maria Theresia von, geb. Losenstein</persName>
@@ -10788,7 +10786,7 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                <person xml:id="emt_person_id__860">
                   <persName type="name">Hoffmann, Johann Philipp</persName>
                   <persName type="function">
-                     <roleName>kaiserlicher Botschaftssekretär in England 1687 bis 1691, 1693</roleName>
+                     <roleName>kaiserlicher Botschaftssekretär in England</roleName>
                   </persName>
                </person>
                <person xml:id="emt_person_id__861">
@@ -10875,7 +10873,7 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                      <roleName>Graf</roleName>
                   </persName>
                   <persName type="function">
-                     <roleName>kaiserlicher General</roleName>
+                     <roleName>sächsischer und kaiserlicher General, kaiserlicher Kämmerer</roleName>
                   </persName>
                   <birth>
                      <date notBefore="1649-01-01" notAfter="1649-12-31">1649</date>
@@ -10886,6 +10884,7 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                   <idno type="GND">https://d-nb.info/gnd/13759996X</idno>
                   <idno type="NDB">https://www.deutsche-biographie.de/sfz33200.html#index</idno>
                   <idno type="WIKIDATA">http://www.wikidata.org/entity/Q94863633</idno>
+                  <idno type="URL">https://viecpro.acdh.oeaw.ac.at/persons/161004</idno>
                </person>
                <person xml:id="emt_person_id__866">
                   <persName type="name">Kastner, Albert SJ</persName>
@@ -10917,7 +10916,7 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                   <idno type="URL">https://en.wikipedia.org/wiki/Micha%C5%82_Franciszek_Sapieha</idno>
                </person>
                <person xml:id="emt_person_id__868">
-                  <persName type="name">Wangen, Leopold Friedrich Wilhelm von der Gracht zu</persName>
+                  <persName type="name">Gracht zu Wangen, Leopold Friedrich Wilhelm von der</persName>
                   <persName type="function">
                      <roleName>Geheimer Rat, 1693 Hofmarschall in Düsseldorf</roleName>
                   </persName>
@@ -11698,9 +11697,10 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                   <idno type="GND">https://d-nb.info/gnd/121134431</idno>
                   <idno type="NDB">https://www.deutsche-biographie.de/pnd121134431.html#indexcontent</idno>
                   <idno type="WIKIDATA">http://www.wikidata.org/entity/Q110422600</idno>
+                  <idno type="URL">https://lagis.hessen.de/de/personen/hessische-biografie/alle-eintraege/15953?suchbegriff=Hessen-Wanfried%20Sophie&amp;kontext=gsearch&amp;zeiger=1</idno>
                </person>
                <person xml:id="emt_person_id__1064">
-                  <persName type="name">Hessen-Wanfried, Maria Anna Johanna Ludovica von</persName>
+                  <persName type="name">Hessen-Wanfried, Maria Anna Johanna Ludovica von, vereh. Ingenheim</persName>
                   <persName type="title">
                      <roleName>Landgräfin</roleName>
                   </persName>
@@ -11712,6 +11712,7 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                   </death>
                   <idno type="GND">https://d-nb.info/gnd/1403308349</idno>
                   <idno type="WIKIDATA">http://www.wikidata.org/entity/Q110490662</idno>
+                  <idno type="URL">https://lagis.hessen.de/de/personen/hessische-biografie/alle-eintraege/15954</idno>
                </person>
                <person xml:id="emt_person_id__1065">
                   <persName type="name">Hessen-Rotenburg, Ernestina Aloysia von, vereh. Cerda de Villa Longa</persName>
@@ -11921,9 +11922,14 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                   <persName type="title">
                      <roleName>Landgräfin</roleName>
                   </persName>
+                  <birth>
+                     <date notBefore="1649-01-01" notAfter="1649-12-31">1649</date>
+                  </birth>
                   <death>
                      <date notBefore="1675-01-01" notAfter="1675-12-31">1675</date>
                   </death>
+                  <idno type="WIKIDATA">http://www.wikidata.org/entity/Q2684557</idno>
+                  <idno type="URL">https://lagis.hessen.de/de/personen/hessische-biografie/alle-eintraege/15941?suchbegriff=Magdalena%20Hessen-Wanfried&amp;kontext=gsearch&amp;zeiger=3</idno>
                </person>
                <person xml:id="emt_person_id__1084">
                   <persName type="name">Palm, Johann David von</persName>
@@ -12570,7 +12576,7 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                   </figure>
                </person>
                <person xml:id="emt_person_id__1161">
-                  <persName type="name">Gräz/Graz, NN, berichtet 1697 der Kaiserin über das Befinden Kurfüst Johann Wilhelms</persName>
+                  <persName type="name">Gräz/Graz, NN, SJ, berichtet 1697 der Kaiserin über das Befinden Kurfüst Johann Wilhelms</persName>
                   <persName type="title">
                      <roleName>Pater</roleName>
                   </persName>
@@ -14790,7 +14796,7 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                   </figure>
                </person>
                <person xml:id="emt_person_id__1540">
-                  <persName type="name">Heüel, Heinrich von</persName>
+                  <persName type="name">Heüel/Heuwel, Heinrich von</persName>
                   <persName type="function">
                      <roleName>Reichshofrat</roleName>
                   </persName>
@@ -17426,11 +17432,8 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                <person xml:id="emt_person_id__1871">
                   <persName type="name">Hettermann, Johann Heinrich von</persName>
                   <persName type="function">
-                     <roleName>kurpfälzischer Gesandter in Den Haag 1703-1711</roleName>
+                     <roleName>kurpfälzischer Gesandter in Den Haag</roleName>
                   </persName>
-                  <death>
-                     <date notBefore="1721-01-01" notAfter="1721-12-31">1721</date>
-                  </death>
                   <idno type="URL">https://www.deutsche-digitale-bibliothek.de/item/XU5VO436NVCMF5LZGBPDTSKFLI6DBLP4</idno>
                </person>
                <person xml:id="emt_person_id__1872">

@@ -1409,11 +1409,11 @@
   "43": {
     "id": 43,
     "order": "43.00000000000000000000",
-    "name": "Heußlein von Eußenheim, Marsilius",
+    "name": "Heußlein von Eußenheim/Häusler von Eisenheim, Marsilius",
     "gnd": "",
     "other_url": "",
     "emt_id": "emt_person_id__43",
-    "internal_comment": "auch Häußler von Eisenheim/ Heusler von Eysenheym; Deutschordensritter, 1695 Komtur des Deutschen Ordens, siehe Johannes Voigt, Geschichte des deutschen Ritterordens in seinen 12 Balleien in Deutschland, Bd. 2, Berlin 1859, S. 456, 463. Auch mit einigen Angaben (nicht Lebensdaten) erwähnt bei Winfried Irgang, Freudenthal als Herrschaft des Deutschen Ordens 1621-1725, Mainz 1971, S.229. leider auch kein brauchbarer Familieneintrag bei DB, GND",
+    "internal_comment": "auch Häußler von Eisenheim/ Heusler von Eysenheym; Deutschordensritter, 1695 Komtur des Deutschen Ordens, siehe  Auch mit einigen Angaben (nicht Lebensdaten) erwähnt bei Winfried Irgang, Freudenthal als Herrschaft des Deutschen Ordens 1621-1725, Mainz 1971, S.229. leider auch kein brauchbarer Familieneintrag bei DB, GND",
     "color": null,
     "lebensdaten": null,
     "ndb": "",
@@ -1433,7 +1433,7 @@
     "geistlich": "geistlich",
     "Hofstaat": null,
     "Konfession": "katholisch",
-    "andere Quellen": ""
+    "andere Quellen": "Johannes Voigt: Geschichte des deutschen Ritterordens in seinen 12 Balleien in Deutschland, Bd. 2 (Berlin 1859) 456, 463.\n\nWinfried Irgang: Freudenthal als Herrschaft des Deutschen Ordens 1621-1725 (Mainz 1971) 229."
   },
   "45": {
     "id": 45,
@@ -2362,7 +2362,7 @@
     "order": "74.00000000000000000000",
     "name": "Hocher, Johann Paul",
     "gnd": "https://d-nb.info/gnd/119265648",
-    "other_url": "",
+    "other_url": "https://viecpro.acdh.oeaw.ac.at/persons/303682",
     "emt_id": "emt_person_id__74",
     "internal_comment": "Hofkanzler",
     "color": "",
@@ -2377,13 +2377,13 @@
     "img_source": "commonsMedia",
     "birth_date_written": null,
     "death_date_written": null,
-    "geschlecht": null,
-    "funktionsbezeichnungen": "Hofkanzler",
+    "geschlecht": "m.",
+    "funktionsbezeichnungen": "kaiserlicher Hofkanzler",
     "unidentifiziert": false,
     "titel": [],
     "geistlich": null,
-    "Hofstaat": null,
-    "Konfession": null,
+    "Hofstaat": "Kaiserhof",
+    "Konfession": "katholisch",
     "andere Quellen": ""
   },
   "75": {
@@ -12087,13 +12087,13 @@
     "img_source": "",
     "birth_date_written": "",
     "death_date_written": "",
-    "geschlecht": "",
-    "funktionsbezeichnungen": "Regierungspräsident und Domherr zu Breslau",
+    "geschlecht": "m.",
+    "funktionsbezeichnungen": "Regierungspräsident und Domherr in Breslau",
     "unidentifiziert": false,
     "titel": [],
-    "geistlich": null,
+    "geistlich": "geistlich",
     "Hofstaat": null,
-    "Konfession": null,
+    "Konfession": "katholisch",
     "andere Quellen": ""
   },
   "408": {
@@ -17774,7 +17774,7 @@
   "616": {
     "id": 616,
     "order": "611.00000000000000000000",
-    "name": "Vogt von Elspe, NN (im Umkreis von Pfalzgraf Karl Philipp",
+    "name": "Vogt von Elspe, NN",
     "gnd": "",
     "other_url": "",
     "emt_id": "emt_person_id__616",
@@ -17798,7 +17798,7 @@
     "geistlich": "",
     "Hofstaat": null,
     "Konfession": "katholisch",
-    "andere Quellen": ""
+    "andere Quellen": "Schmidt, Hans, Kurfürst Karl Philipp von der Pfalz als Reichsfürst, Mannheim 1963, S. 26, 40"
   },
   "617": {
     "id": 617,
@@ -19228,35 +19228,6 @@
     "Hofstaat": null,
     "Konfession": null,
     "andere Quellen": "Siebmacher Niederösterreich, Bd. 2, S. 52"
-  },
-  "662": {
-    "id": 662,
-    "order": "657.00000000000000000000",
-    "name": "NN, soll Hofmeister von Bruder Philipp werden 1686",
-    "gnd": "",
-    "other_url": "",
-    "emt_id": "emt_person_id__662",
-    "internal_comment": "Kandidat für dieses Amt (ob ers bekommt, weiß man nicht), hat Prinz Louis (wahrscheinlich Ludwig von Baden) auf seiner Kavalierstour begleitet, diesen aber ziemlich frei erzogen",
-    "color": "",
-    "lebensdaten": "",
-    "ndb": "",
-    "year_of_birth": null,
-    "year_of_death": null,
-    "wikidata_url": "",
-    "wikidata_enriched": false,
-    "img_name": "",
-    "img_fetched": false,
-    "img_source": "",
-    "birth_date_written": "",
-    "death_date_written": "",
-    "geschlecht": "",
-    "funktionsbezeichnungen": "",
-    "unidentifiziert": true,
-    "titel": [],
-    "geistlich": null,
-    "Hofstaat": null,
-    "Konfession": null,
-    "andere Quellen": ""
   },
   "663": {
     "id": 663,
@@ -23424,7 +23395,7 @@
     "img_source": "",
     "birth_date_written": "",
     "death_date_written": "",
-    "geschlecht": "",
+    "geschlecht": "m.",
     "funktionsbezeichnungen": "",
     "unidentifiziert": true,
     "titel": [],
@@ -24686,7 +24657,7 @@
     "gnd": "",
     "other_url": "https://neuburgarchiv.wordpress.com/wp-content/uploads/2013/02/waberer-bis-wellenstein-w-596-01-bis-637-03.pdf",
     "emt_id": "emt_person_id__846",
-    "internal_comment": "erwähnt bei Schmidt, Geschichte der Erziehung, CXXXVII als Marci, Hofmeister; Kühn-Steinhausen, Korrespondenz,26",
+    "internal_comment": "erwähnt bei Schmidt, Geschichte der Erziehung, CXXXVII als Marci, Hofmeister; Kühn-Steinhausen, Korrespondenz,26\nbegleitet wurde Louis von Baden von Marzi und von Johann Reinhard Vloßdorf als Lehrer - siehe https://d-nb.info/1252280270/34 und https://regionalia.blb-karlsruhe.de/frontdoor/deliver/index/docId/27404/file/BLB_Greiner_Fuerstenerziehung_im_Barock.pdf",
     "color": "",
     "lebensdaten": "",
     "ndb": "",
@@ -24706,7 +24677,7 @@
     "geistlich": null,
     "Hofstaat": null,
     "Konfession": null,
-    "andere Quellen": ""
+    "andere Quellen": "Schmidt, Geschichte der Erziehung, S. CXXXVII; Kühn-Steinhausen, Korrespondenz, S. 26"
   },
   "847": {
     "id": 847,
@@ -25099,7 +25070,7 @@
     "gnd": "",
     "other_url": "",
     "emt_id": "emt_person_id__860",
-    "internal_comment": "Bittner/Groß 139",
+    "internal_comment": "Bittner/Groß 139   kaiserlicher Botschaftssekretär in England 1687 bis 1691, 1693",
     "color": "",
     "lebensdaten": "",
     "ndb": "",
@@ -25112,14 +25083,14 @@
     "img_source": "",
     "birth_date_written": "",
     "death_date_written": "",
-    "geschlecht": "",
-    "funktionsbezeichnungen": "kaiserlicher Botschaftssekretär in England 1687 bis 1691, 1693",
+    "geschlecht": "m.",
+    "funktionsbezeichnungen": "kaiserlicher Botschaftssekretär in England",
     "unidentifiziert": false,
     "titel": [],
     "geistlich": null,
     "Hofstaat": null,
     "Konfession": null,
-    "andere Quellen": ""
+    "andere Quellen": "Bittner/Groß, Repertorium I, 139."
   },
   "861": {
     "id": 861,
@@ -25266,9 +25237,9 @@
     "order": "859.00000000000000000000",
     "name": "Hofkirchen, Georg Lorenz von",
     "gnd": "https://d-nb.info/gnd/13759996X",
-    "other_url": "",
+    "other_url": "https://viecpro.acdh.oeaw.ac.at/persons/161004",
     "emt_id": "emt_person_id__865",
-    "internal_comment": "",
+    "internal_comment": "Zur Konfession: Sein Vater war laut Wikipedia wg. Prot. aus NÖ ausgewandert, aber seine Söhne sind offenbar katholisch, demnach vermutlich schon der Vater konvertiert (siehe VieCPro und die Angaben zur Erhebung in den Grafenstand im ÖStA - ein Bruder ist im Hofkriegsrat und mehr, anderer Bruder Domkapitular in Salzburg)",
     "color": "",
     "lebensdaten": "",
     "ndb": "https://www.deutsche-biographie.de/sfz33200.html#index",
@@ -25281,8 +25252,8 @@
     "img_source": "",
     "birth_date_written": "",
     "death_date_written": "",
-    "geschlecht": "",
-    "funktionsbezeichnungen": "kaiserlicher General",
+    "geschlecht": "m.",
+    "funktionsbezeichnungen": "sächsischer und kaiserlicher General, kaiserlicher Kämmerer",
     "unidentifiziert": false,
     "titel": [
       {
@@ -25292,9 +25263,9 @@
       }
     ],
     "geistlich": null,
-    "Hofstaat": null,
-    "Konfession": null,
-    "andere Quellen": ""
+    "Hofstaat": "Kaiserhof",
+    "Konfession": "katholisch",
+    "andere Quellen": "Schmidt-Brentano, Generale, 44.\n\nhttps://www.archivinformationssystem.at/detail.aspx?ID=2379749"
   },
   "866": {
     "id": 866,
@@ -25363,7 +25334,7 @@
   "868": {
     "id": 868,
     "order": "862.00000000000000000000",
-    "name": "Wangen, Leopold Friedrich Wilhelm von der Gracht zu",
+    "name": "Gracht zu Wangen, Leopold Friedrich Wilhelm von der",
     "gnd": "",
     "other_url": "http://www.ht-frings.de/Genealogie%20Philippengracht.pdf",
     "emt_id": "emt_person_id__868",
@@ -25915,7 +25886,7 @@
     "img_source": "",
     "birth_date_written": "",
     "death_date_written": "",
-    "geschlecht": "",
+    "geschlecht": "f.",
     "funktionsbezeichnungen": "",
     "unidentifiziert": false,
     "titel": [],
@@ -26876,7 +26847,7 @@
     "geistlich": null,
     "Hofstaat": null,
     "Konfession": "katholisch",
-    "andere Quellen": "Sinapius, Johannes: Schlesische Curiositäten (Verlag des Autoris 1720) Bd. II, 92. http://archive.org/details/bub_gb_mq9BAAAAcAAJ_2.\n\nGothaisches genealogisches Taschenbuch der gräflichen Häuser 42 (1869) 1078."
+    "andere Quellen": "Sinapius, Johannes: Schlesische Curiositäten (Verlag des Autoris 1720) Bd. II, 92. http://archive.org/details/bub_gb_mq9BAAAAcAAJ_2.\nsiehe auch https://www.archivinformationssystem.at/detail.aspx?ID=2264633\nGothaisches genealogisches Taschenbuch der gräflichen Häuser 42 (1869) 1078."
   },
   "1016": {
     "id": 1016,
@@ -27261,7 +27232,7 @@
     "order": "931.00000000000000000000",
     "name": "Hessen-Wanfried, Sophie Leopoldine von",
     "gnd": "https://d-nb.info/gnd/121134431",
-    "other_url": "",
+    "other_url": "https://lagis.hessen.de/de/personen/hessische-biografie/alle-eintraege/15953?suchbegriff=Hessen-Wanfried%20Sophie&kontext=gsearch&zeiger=1",
     "emt_id": "emt_person_id__1063",
     "internal_comment": "https://de.wikipedia.org/wiki/Sophia_Leopoldina_von_Hessen-Wanfried",
     "color": "",
@@ -27276,7 +27247,7 @@
     "img_source": "",
     "birth_date_written": "",
     "death_date_written": "",
-    "geschlecht": "",
+    "geschlecht": "f.",
     "funktionsbezeichnungen": "",
     "unidentifiziert": false,
     "titel": [
@@ -27293,15 +27264,15 @@
     ],
     "geistlich": null,
     "Hofstaat": null,
-    "Konfession": null,
+    "Konfession": "katholisch",
     "andere Quellen": ""
   },
   "1064": {
     "id": 1064,
     "order": "932.00000000000000000000",
-    "name": "Hessen-Wanfried, Maria Anna Johanna Ludovica von",
+    "name": "Hessen-Wanfried, Maria Anna Johanna Ludovica von, vereh. Ingenheim",
     "gnd": "https://d-nb.info/gnd/1403308349",
-    "other_url": "",
+    "other_url": "https://lagis.hessen.de/de/personen/hessische-biografie/alle-eintraege/15954",
     "emt_id": "emt_person_id__1064",
     "internal_comment": "https://de.wikipedia.org/wiki/Maria_Anna_von_Hessen-Wanfried",
     "color": "",
@@ -27316,7 +27287,7 @@
     "img_source": "",
     "birth_date_written": "",
     "death_date_written": "",
-    "geschlecht": "",
+    "geschlecht": "f.",
     "funktionsbezeichnungen": "",
     "unidentifiziert": false,
     "titel": [
@@ -27328,7 +27299,7 @@
     ],
     "geistlich": null,
     "Hofstaat": null,
-    "Konfession": null,
+    "Konfession": "katholisch",
     "andere Quellen": ""
   },
   "1065": {
@@ -27842,22 +27813,22 @@
     "order": "951.00000000000000000000",
     "name": "Hessen-Wanfried, Sophie Magdalene von, geb. Salm-Reifferscheidt",
     "gnd": "",
-    "other_url": "",
+    "other_url": "https://lagis.hessen.de/de/personen/hessische-biografie/alle-eintraege/15941?suchbegriff=Magdalena%20Hessen-Wanfried&kontext=gsearch&zeiger=3",
     "emt_id": "emt_person_id__1083",
     "internal_comment": "",
     "color": "",
     "lebensdaten": "",
     "ndb": "",
-    "year_of_birth": null,
+    "year_of_birth": "1649",
     "year_of_death": "1675",
-    "wikidata_url": "",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q2684557",
     "wikidata_enriched": false,
     "img_name": "",
-    "img_fetched": false,
+    "img_fetched": true,
     "img_source": "",
     "birth_date_written": "",
     "death_date_written": "",
-    "geschlecht": "",
+    "geschlecht": "f.",
     "funktionsbezeichnungen": "",
     "unidentifiziert": false,
     "titel": [
@@ -27869,7 +27840,7 @@
     ],
     "geistlich": null,
     "Hofstaat": null,
-    "Konfession": null,
+    "Konfession": "katholisch",
     "andere Quellen": ""
   },
   "1084": {
@@ -28584,7 +28555,7 @@
     "img_source": "",
     "birth_date_written": "",
     "death_date_written": "",
-    "geschlecht": "",
+    "geschlecht": "m.",
     "funktionsbezeichnungen": "",
     "unidentifiziert": true,
     "titel": [],
@@ -29225,11 +29196,11 @@
   "1161": {
     "id": 1161,
     "order": "998.00000000000000000000",
-    "name": "Gräz/Graz, NN, berichtet 1697 der Kaiserin über das Befinden Kurfüst Johann Wilhelms",
+    "name": "Gräz/Graz, NN, SJ, berichtet 1697 der Kaiserin über das Befinden Kurfüst Johann Wilhelms",
     "gnd": "",
     "other_url": "",
     "emt_id": "emt_person_id__1161",
-    "internal_comment": "wird Dez. 1702 als gerade nicht mehr Beichtvater JWs erwähnt, obwohl es laut Lau bis 1702 Pottier war; Duhr inconclusive bisher, aber er muss ja nicht Jesuit gewesen sein. Womöglich nur kurz zwischen Pottier und Orban anzusetzen",
+    "internal_comment": "1695 bittet Karl Philipp darum, ihn zu seinem (?) Beichtvater zu ernennen (Schmidt, Karl Philipp, 270f.), ist auch als Alchemist bekannt und kommt aus dem Breslauer Kolleg, wird auch noch 1697 im Umfeld Karl Philipps erwähnt - 1696 drängt JW darauf, dass Gratz bald nach Düsseldorf kommen solle, der Pater soll 76 Jhre alt sein  (Schmidt, 274f.)\n\nwird Dez. 1702 als gerade nicht mehr Beichtvater JWs erwähnt, obwohl es laut Lau bis 1702 Pottier war; Duhr inconclusive bisher, aber er muss ja nicht Jesuit gewesen sein. Womöglich nur kurz zwischen Pottier und Orban anzusetzen",
     "color": "",
     "lebensdaten": "",
     "ndb": "",
@@ -34728,7 +34699,7 @@
   "1540": {
     "id": 1540,
     "order": "1185.00000000000000000000",
-    "name": "Heüel, Heinrich von",
+    "name": "Heüel/Heuwel, Heinrich von",
     "gnd": "https://d-nb.info/gnd/115666818",
     "other_url": "https://de.wikipedia.org/wiki/Heinrich_von_Heuel",
     "emt_id": "emt_person_id__1540",
@@ -34751,8 +34722,8 @@
     "titel": [],
     "geistlich": null,
     "Hofstaat": null,
-    "Konfession": null,
-    "andere Quellen": ""
+    "Konfession": "katholisch",
+    "andere Quellen": "Gschließer, Reichshofrat, 327f."
   },
   "1541": {
     "id": 1541,
@@ -41007,12 +40978,12 @@
     "gnd": "",
     "other_url": "https://www.deutsche-digitale-bibliothek.de/item/XU5VO436NVCMF5LZGBPDTSKFLI6DBLP4",
     "emt_id": "emt_person_id__1871",
-    "internal_comment": "Bittner, Repertorium 402; https://adelsquellen.de/adelsforschung1/dbar03.htm\n\nGooglebooksuche zeigt, dass er auch Baden Baden und Würtemberg vertrat. Todesdatum von hier http://www.adelskartei.de/148.htm (mit Fragezeichen, weil keine Normdaten gefunden)",
+    "internal_comment": "kurpfälzischer Gesandter in Den Haag 1703-1711\n\nBittner, Repertorium 402; https://adelsquellen.de/adelsforschung1/dbar03.htm\n\nGooglebooksuche zeigt, dass er auch Baden Baden und Würtemberg vertrat. Todesdatum von hier http://www.adelskartei.de/148.htm (mit Fragezeichen, weil keine Normdaten gefunden)",
     "color": "",
     "lebensdaten": "",
     "ndb": "",
     "year_of_birth": null,
-    "year_of_death": "1721",
+    "year_of_death": null,
     "wikidata_url": "",
     "wikidata_enriched": false,
     "img_name": "",
@@ -41020,14 +40991,14 @@
     "img_source": "",
     "birth_date_written": "",
     "death_date_written": "",
-    "geschlecht": "",
-    "funktionsbezeichnungen": "kurpfälzischer Gesandter in Den Haag 1703-1711",
+    "geschlecht": "m.",
+    "funktionsbezeichnungen": "kurpfälzischer Gesandter in Den Haag",
     "unidentifiziert": false,
     "titel": [],
     "geistlich": null,
     "Hofstaat": null,
     "Konfession": null,
-    "andere Quellen": ""
+    "andere Quellen": "Bittner/Groß, Repertorium I, 402."
   },
   "1872": {
     "id": 1872,
