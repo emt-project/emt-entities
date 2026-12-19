@@ -2651,12 +2651,12 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                   <persName type="name">Krenski, überbringt Briefe 1678</persName>
                </person>
                <person xml:id="emt_person_id__172">
-                  <persName type="name">Hofmann von Grünbühel, Maria Elisabeth, vereh. Dietrichstein</persName>
+                  <persName type="name">Hofmann/Hoffmann von Grünbühel, Maria Elisabeth, vereh. Dietrichstein</persName>
                   <persName type="title">
                      <roleName>Gräfin</roleName>
                   </persName>
                   <persName type="function">
-                     <roleName>Hoffräulein</roleName>
+                     <roleName>Hoffräulein der Kaiserin Eleonora Magdalena</roleName>
                   </persName>
                   <birth>
                      <date notBefore="1658-01-01" notAfter="1658-12-31">1658</date>

@@ -5525,11 +5525,11 @@
   "172": {
     "id": 172,
     "order": "172.00000000000000000000",
-    "name": "Hofmann von Grünbühel, Maria Elisabeth, vereh. Dietrichstein",
+    "name": "Hofmann/Hoffmann von Grünbühel, Maria Elisabeth, vereh. Dietrichstein",
     "gnd": "",
     "other_url": "https://kaiserhof.geschichte.lmu.de/31262",
     "emt_id": "emt_person_id__172",
-    "internal_comment": "Hoffräulein EMT, heiratet 1678 Dietrichstein",
+    "internal_comment": "Hoffräulein EMT, heiratet 1678 Dietrichstein\nIn Hausenblasová, Jaroslava. „Hoffman von Grünbühel und Strechau“. Mitteilungen des Instituts für Österreichische Geschichtsforschung 128, Nr. 2 (27. November 2020): 253–83. https://doi.org/10.7767/miog.2020.128.2.253. nichts zu ihr, aber, dass Familie bis Mitte 17.Jh. entgegen allem Druck lutherisch, bis auf das letzte männliche Mitglied Wolfgang Friedrich, der 1655 in Rom konvertierte und 1664 starb. Aufsatz sehr interessant über Werdegng so einer Familie",
     "color": "",
     "lebensdaten": "",
     "ndb": "",
@@ -5543,7 +5543,7 @@
     "birth_date_written": "",
     "death_date_written": "",
     "geschlecht": null,
-    "funktionsbezeichnungen": "Hoffräulein",
+    "funktionsbezeichnungen": "Hoffräulein der Kaiserin Eleonora Magdalena",
     "unidentifiziert": false,
     "titel": [
       {
@@ -5555,7 +5555,7 @@
     "geistlich": null,
     "Hofstaat": null,
     "Konfession": null,
-    "andere Quellen": ""
+    "andere Quellen": "https://viecpro.acdh.oeaw.ac.at/persons/161030"
   },
   "173": {
     "id": 173,
@@ -29200,7 +29200,7 @@
     "gnd": "",
     "other_url": "",
     "emt_id": "emt_person_id__1161",
-    "internal_comment": "1695 bittet Karl Philipp darum, ihn zu seinem (?) Beichtvater zu ernennen (Schmidt, Karl Philipp, 270f.), ist auch als Alchemist bekannt und kommt aus dem Breslauer Kolleg, wird auch noch 1697 im Umfeld Karl Philipps erwähnt - 1696 drängt JW darauf, dass Gratz bald nach Düsseldorf kommen solle, der Pater soll 76 Jhre alt sein  (Schmidt, 274f.)\n\nwird Dez. 1702 als gerade nicht mehr Beichtvater JWs erwähnt, obwohl es laut Lau bis 1702 Pottier war; Duhr inconclusive bisher, aber er muss ja nicht Jesuit gewesen sein. Womöglich nur kurz zwischen Pottier und Orban anzusetzen",
+    "internal_comment": "1695 bittet Karl Philipp darum, ihn zu seinem (?) Beichtvater zu ernennen (Schmidt, Karl Philipp, 270f.), ist auch als Alchemist bekannt und kommt aus dem Breslauer Kolleg (->also Jesuit), wird auch noch 1697 im Umfeld Karl Philipps erwähnt - 1696 drängt JW darauf, dass Gratz bal38.d nach Düsseldorf kommen solle, der Pater soll 76 Jhre alt sein  (Schmidt, 274f.)\n\nwird Dez. 1702 als gerade nicht mehr Beichtvater JWs erwähnt, obwohl es laut Lau bis 1702 Pottier war. Duhr III: nichts, auch nicht mit K. Duhr IV: zwei Kratz im Register, aber zu spät; ein Nik[olaus] Gräß war 1706-1709 Rektor in Bonn: Duhr IV/1 S.",
     "color": "",
     "lebensdaten": "",
     "ndb": "",
@@ -29211,7 +29211,7 @@
     "img_name": "",
     "img_fetched": false,
     "img_source": "",
-    "birth_date_written": "",
+    "birth_date_written": "1620?",
     "death_date_written": "",
     "geschlecht": "m.",
     "funktionsbezeichnungen": "",
