@@ -583,14 +583,14 @@
     "order": "19.00000000000000000000",
     "name": "Hoheneck, Johann Adam von",
     "gnd": "https://d-nb.info/gnd/116953470",
-    "other_url": "",
+    "other_url": "https://personendatenbank.germania-sacra.de/index/gsn/054-01389-001",
     "emt_id": "emt_person_id__19",
-    "internal_comment": null,
+    "internal_comment": "nicht zu verwechseln mit dem Historiker Johann Adam Georg von Hoheneck (1669-1754), der auf Grund des Kontexts nicht der Urheber der Beilage zur Trierer Koadjutorwahl sein dürfte.",
     "color": null,
     "lebensdaten": "1669-1754",
-    "ndb": "https://www.deutsche-biographie.de/sfz069_01034_1.html#indexcontent",
-    "year_of_birth": "1669",
-    "year_of_death": "1754",
+    "ndb": "",
+    "year_of_birth": "1668",
+    "year_of_death": "1731",
     "wikidata_url": "http://www.wikidata.org/entity/Q19506614",
     "wikidata_enriched": true,
     "img_name": null,
@@ -598,14 +598,14 @@
     "img_source": null,
     "birth_date_written": null,
     "death_date_written": null,
-    "geschlecht": null,
-    "funktionsbezeichnungen": null,
+    "geschlecht": "m.",
+    "funktionsbezeichnungen": "Domherr in Worms und Würzburg",
     "unidentifiziert": false,
     "titel": [],
-    "geistlich": null,
+    "geistlich": "geistlich",
     "Hofstaat": null,
-    "Konfession": null,
-    "andere Quellen": ""
+    "Konfession": "katholisch",
+    "andere Quellen": "Hersche, Domkapitel I, 238."
   },
   "20": {
     "id": 20,
@@ -912,7 +912,7 @@
     "geistlich": "geistlich",
     "Hofstaat": null,
     "Konfession": "katholisch",
-    "andere Quellen": ""
+    "andere Quellen": "https://cardinals.fiu.edu/bios1697.htm#Grimani"
   },
   "29": {
     "id": 29,
@@ -1544,8 +1544,8 @@
     "id": 49,
     "order": "49.00000000000000000000",
     "name": "Hohenfeld, Otto Ferdinand von",
-    "gnd": "https://d-nb.info/gnd/123697056X",
-    "other_url": "",
+    "gnd": "https://d-nb.info/gnd/1045066613",
+    "other_url": "https://viecpro.acdh.oeaw.ac.at/persons/161086",
     "emt_id": "emt_person_id__49",
     "internal_comment": null,
     "color": null,
@@ -1560,14 +1560,14 @@
     "img_source": null,
     "birth_date_written": null,
     "death_date_written": null,
-    "geschlecht": null,
-    "funktionsbezeichnungen": "Hartschierenhauptmann der verwitweten Kaiserin Eleonora Magdalena",
+    "geschlecht": "m.",
+    "funktionsbezeichnungen": "kaiserlicher Kämmerer, Hartschierenhauptmann der Kaiserin Eleonora Magdalena",
     "unidentifiziert": false,
     "titel": [],
     "geistlich": null,
-    "Hofstaat": null,
-    "Konfession": null,
-    "andere Quellen": "Wissgrill, Bd. 4, S. 418"
+    "Hofstaat": "Kaiserhof",
+    "Konfession": "katholisch",
+    "andere Quellen": "Wissgrill, Schauplatz IV, 418.\n\nhttps://kaiserhof.geschichte.lmu.de/17605"
   },
   "50": {
     "id": 50,
@@ -1677,7 +1677,7 @@
     "geistlich": "geistlich",
     "Hofstaat": "Pfalz-Neuburg",
     "Konfession": "katholisch",
-    "andere Quellen": "Duhr, Geschichte III, 872.\n\nKrieger, Albert: Eine kaiserliche Brautwerbung in Kopenhagen 1697. Neue heidelberger Jahrbücher 9 (1899) 164-181."
+    "andere Quellen": "Duhr, Geschichte III, 872.\n\nKrieger, Albert: Eine kaiserliche Brautwerbung in Kopenhagen 1697. Neue heidelberger Jahrbücher 9 (1899) 164-181.\n\nFejér, Defuncti IV, 164."
   },
   "53": {
     "id": 53,
@@ -5526,7 +5526,7 @@
     "id": 172,
     "order": "172.00000000000000000000",
     "name": "Hofmann/Hoffmann von Grünbühel, Maria Elisabeth, vereh. Dietrichstein",
-    "gnd": "",
+    "gnd": "https://explore.gnd.network/gnd/1075612098",
     "other_url": "https://kaiserhof.geschichte.lmu.de/31262",
     "emt_id": "emt_person_id__172",
     "internal_comment": "Hoffräulein EMT, heiratet 1678 Dietrichstein\nIn Hausenblasová, Jaroslava. „Hoffman von Grünbühel und Strechau“. Mitteilungen des Instituts für Österreichische Geschichtsforschung 128, Nr. 2 (27. November 2020): 253–83. https://doi.org/10.7767/miog.2020.128.2.253. nichts zu ihr, aber, dass Familie bis Mitte 17.Jh. entgegen allem Druck lutherisch, bis auf das letzte männliche Mitglied Wolfgang Friedrich, der 1655 in Rom konvertierte und 1664 starb. Aufsatz sehr interessant über Werdegng so einer Familie",
@@ -5542,7 +5542,7 @@
     "img_source": "",
     "birth_date_written": "",
     "death_date_written": "",
-    "geschlecht": null,
+    "geschlecht": "f.",
     "funktionsbezeichnungen": "Hoffräulein der Kaiserin Eleonora Magdalena",
     "unidentifiziert": false,
     "titel": [
@@ -5554,7 +5554,7 @@
     ],
     "geistlich": null,
     "Hofstaat": null,
-    "Konfession": null,
+    "Konfession": "katholisch",
     "andere Quellen": "https://viecpro.acdh.oeaw.ac.at/persons/161030"
   },
   "173": {
@@ -20852,7 +20852,7 @@
     "gnd": "https://d-nb.info/gnd/140011919",
     "other_url": "https://personendatenbank.germania-sacra.de/index/gsn/042-00975-001",
     "emt_id": "emt_person_id__719",
-    "internal_comment": "„Hermann Friedrich von Hohenzollern-Hechingen“ (GSN: 042-00975-001), in: Germania Sacra, https://personendatenbank.germania-sacra.de/index/gsn/042-00975-001 (Abgerufen: 08.07.2026).",
+    "internal_comment": "",
     "color": "",
     "lebensdaten": "",
     "ndb": "https://www.deutsche-biographie.de/sfz49333.html#indexcontent",
@@ -20866,7 +20866,7 @@
     "birth_date_written": "",
     "death_date_written": "",
     "geschlecht": "m.",
-    "funktionsbezeichnungen": "Domherr in Köln",
+    "funktionsbezeichnungen": "Domherr in Köln und Straßburg (Rückkehr in den weltlichen Stand 1704)",
     "unidentifiziert": false,
     "titel": [
       {
@@ -20878,7 +20878,7 @@
     "geistlich": "geistlich",
     "Hofstaat": null,
     "Konfession": "katholisch",
-    "andere Quellen": ""
+    "andere Quellen": "Hersche, Domkapitel I, 239.\n\nSchmidt-Brentano, Generale, 45."
   },
   "720": {
     "id": 720,
@@ -21207,7 +21207,7 @@
     "gnd": "https://d-nb.info/gnd/1224552695",
     "other_url": "",
     "emt_id": "emt_person_id__732",
-    "internal_comment": "EMT will eine Bitte in Bezug auf ihn von PW bei Leopold vortragen 1687",
+    "internal_comment": "EMT will eine Bitte in Bezug auf ihn von PW bei Leopold vortragen 1687. Anm. IP: in dem verlinkten DB-Eintrag gäbe es auch Lebensdaten, demnach könnte das unidentifiziert raus, wenn er mit cert low verlinkt wird? Mir ist aber nicht klar, warum es der ist? (eventuell auch identisch mit vorigem Eintrag?)",
     "color": "",
     "lebensdaten": "",
     "ndb": "https://www.deutsche-biographie.de/pnd1224552695.html#indexcontent",
@@ -21220,7 +21220,7 @@
     "img_source": "",
     "birth_date_written": "",
     "death_date_written": "",
-    "geschlecht": "",
+    "geschlecht": "m.",
     "funktionsbezeichnungen": "",
     "unidentifiziert": true,
     "titel": [],
@@ -23275,9 +23275,9 @@
     "order": "795.00000000000000000000",
     "name": "Hohenlohe-Schillingsfürst, Philipp Ernst von",
     "gnd": "https://d-nb.info/gnd/116956046",
-    "other_url": "",
+    "other_url": "https://kaiserhof.geschichte.lmu.de/14389",
     "emt_id": "emt_person_id__801",
-    "internal_comment": "Hersche 239: Philipp Ernst von Hohenlohe-Schillingsfst, Eintritt Mainz 1671, Resignation und Wiedereintritt in den weltlichen Stand 1701. offenbar auch kaiserlicher Gesandter. Ich habe ihn in EMT 20.10.1696 getaggt, wo ihm Rhr-Stelle versprochen wird, wenn er geistlichen Stand verlässt - 1699 Rhr geworden ist zwar Philipp Karl von Hohenlohe-Bartenstein (Gschließer 341), aber der war seit 1693 verheiratet, demnach 1696 nicht geistlich. Da JW einmal die Augusta als Schwester des Domherrn H. bezeichnet, ist die Augusta wohl tatsächlich Anna Augusta (1675-1711) und nicht die ursprünglich vermutete Augusta Dorothea (1678-1740). Ich habe deshalb sie und die Eltern entsprechend geändert, Vater von Anna Augusta und Philipp Ernst ist der Diplomat Ludwig Gustav (1634-1697)",
+    "internal_comment": "Hersche 239: Philipp Ernst von Hohenlohe-Schillingsfst, Eintritt Mainz 1671, Resignation und Wiedereintritt in den weltlichen Stand 1701. offenbar auch kaiserlicher Gesandter. Ich habe ihn in EMT 20.10.1696 getaggt, wo ihm Rhr-Stelle versprochen wird, wenn er geistlichen Stand verlässt - 1699 Rhr geworden ist zwar nur Philipp Karl von Hohenlohe-Bartenstein (Gschließer 341 - wenngleich Philipp Ernst bei VieCPro doch als Reichshofrat bezeichnet wird), aber der war seit 1693 verheiratet, demnach 1696 nicht geistlich. Da JW einmal die Augusta als Schwester des Domherrn H. bezeichnet, ist die Augusta wohl tatsächlich Anna Augusta (1675-1711) und nicht die ursprünglich vermutete Augusta Dorothea (1678-1740). Ich habe deshalb sie und die Eltern entsprechend geändert, Vater von Anna Augusta und Philipp Ernst ist der Diplomat Ludwig Gustav (1634-1697)",
     "color": "",
     "lebensdaten": "",
     "ndb": "https://www.deutsche-biographie.de/pnd116956046.html#indexcontent",
@@ -23291,7 +23291,7 @@
     "birth_date_written": "",
     "death_date_written": "",
     "geschlecht": "m.",
-    "funktionsbezeichnungen": "Domherr in Mainz (Resignation 1701)",
+    "funktionsbezeichnungen": "Domherr in Mainz (Resignation 1701), kaiserlicher Kämmerer",
     "unidentifiziert": false,
     "titel": [
       {
@@ -23301,9 +23301,9 @@
       }
     ],
     "geistlich": "geistlich",
-    "Hofstaat": null,
+    "Hofstaat": "Kaiserhof",
     "Konfession": "katholisch",
-    "andere Quellen": ""
+    "andere Quellen": "Hersche, Domkapitel I, 239."
   },
   "802": {
     "id": 802,
@@ -24948,7 +24948,7 @@
     "gnd": "https://d-nb.info/gnd/120092875",
     "other_url": "",
     "emt_id": "emt_person_id__855",
-    "internal_comment": "überbringt 1689 die Siegesmeldung von der Eroberung von Nis nach Augsburg",
+    "internal_comment": "überbringt 1689 die Siegesmeldung von der Eroberung von Nis nach Augsburg. Konfession: lt. Wikipedia hätte schon der Vater Domherr werden sollen und auch sonst scheint die ganze Familie katholisch.",
     "color": "",
     "lebensdaten": "",
     "ndb": "https://www.deutsche-biographie.de/pnd120092875.html#index",
@@ -24961,8 +24961,8 @@
     "img_source": "commonsMedia",
     "birth_date_written": "",
     "death_date_written": "",
-    "geschlecht": "",
-    "funktionsbezeichnungen": "kaiserlicher Militär",
+    "geschlecht": "m.",
+    "funktionsbezeichnungen": "kaiserlicher Offizier",
     "unidentifiziert": false,
     "titel": [
       {
@@ -24973,8 +24973,8 @@
     ],
     "geistlich": null,
     "Hofstaat": null,
-    "Konfession": null,
-    "andere Quellen": ""
+    "Konfession": "katholisch",
+    "andere Quellen": "Schmidt-Brentano, Generale, 45."
   },
   "856": {
     "id": 856,
@@ -26464,7 +26464,7 @@
     "order": "904.00000000000000000000",
     "name": "Hohenlohe-Waldenburg-Schillingsfürst, Anna Augusta von, vereh. Thurn und Taxis",
     "gnd": "https://d-nb.info/gnd/1207243477",
-    "other_url": "",
+    "other_url": "https://kaiserhof.geschichte.lmu.de/17225",
     "emt_id": "emt_person_id__972",
     "internal_comment": "Identifizierung, weil sie lt. JW Schwester des Domherrn ist, außerdem Schraut, Ehen. Leitgeb 39 erwähnt einen Brief Obergs zu dieser Verlobung.",
     "color": "",
@@ -26479,7 +26479,7 @@
     "img_source": "",
     "birth_date_written": "",
     "death_date_written": "",
-    "geschlecht": "",
+    "geschlecht": "f.",
     "funktionsbezeichnungen": "",
     "unidentifiziert": false,
     "titel": [
@@ -26491,31 +26491,31 @@
     ],
     "geistlich": null,
     "Hofstaat": null,
-    "Konfession": null,
-    "andere Quellen": ""
+    "Konfession": "katholisch",
+    "andere Quellen": "Schraut, Sylvia: „Die Ehen werden in dem Himmel gemacht\" Ehe- und Liebeskonzepte der katholischen Reichsritterschaft im 17. und 18. Jahrhundert. In: Tugend, Vernunft und Gefühl: Geschlechterdiskurse der Aufklärung und weibliche Lebenswelten, hg. von Claudia Opitz-Belakhal  (Münster/München/Berlin 2000) 15–32, hier 25f.\n\nLeitgeb, Hildegard: Kaiserin Amalie Wilhelmine, geb. Prinzessin von Braunschweig-Lüneburg-Hannover (1673-1742), Gemahlin Kaiser Josephs I. Eine biographische Studie. Ungedr. Dissertation, Universität Wien 1984, 39."
   },
   "973": {
     "id": 973,
     "order": "905.00000000000000000000",
     "name": "Hohenlohe-Waldenburg-Schillingsfürst, Ludwig Gustav von",
     "gnd": "https://d-nb.info/gnd/119523159",
-    "other_url": "",
+    "other_url": "https://kaiserhof.geschichte.lmu.de/11966",
     "emt_id": "emt_person_id__973",
-    "internal_comment": "als Vater von Anna Augusta getaggt, kann m.M.n. wohl auch für den Diplomaten in den 1680ern ID 477 getaggt werden, der vorerst noch extra ist.",
+    "internal_comment": "als Vater von Anna Augusta getaggt, kann m.M.n. wohl auch für den Diplomaten in den 1680ern ID 477 getaggt werden, der vorerst noch extra ist.  Konvertiert 1667 laut https://de.wikipedia.org/wiki/Ludwig_Gustav_(Hohenlohe-Waldenburg-Schillingsf%C3%BCrst)",
     "color": "",
     "lebensdaten": "",
-    "ndb": "https://www.deutsche-biographie.de/pnd119523159.html#indexcontent",
+    "ndb": "https://www.deutsche-biographie.de/sfz34865.html#indexcontent",
     "year_of_birth": "1634",
     "year_of_death": "1697",
-    "wikidata_url": "http://www.wikidata.org/entity/Q69927",
+    "wikidata_url": "http://www.wikidata.org/entity/Q55238231",
     "wikidata_enriched": true,
-    "img_name": "Graf Heinrich Friedrich zu Hohenlohe-Langenburg.jpg",
+    "img_name": "",
     "img_fetched": true,
-    "img_source": "commonsMedia",
+    "img_source": "",
     "birth_date_written": "",
     "death_date_written": "",
-    "geschlecht": "",
-    "funktionsbezeichnungen": "Diplomat, kaiserlicher Geheimrat",
+    "geschlecht": "m.",
+    "funktionsbezeichnungen": "Diplomat, kaiserlicher Kämmerer",
     "unidentifiziert": false,
     "titel": [
       {
@@ -26525,31 +26525,31 @@
       }
     ],
     "geistlich": null,
-    "Hofstaat": null,
-    "Konfession": null,
-    "andere Quellen": ""
+    "Hofstaat": "Kaiserhof",
+    "Konfession": "konvertiert (evangelisch A.B. zu katholisch)",
+    "andere Quellen": "https://viecpro.acdh.oeaw.ac.at/persons/303910"
   },
   "974": {
     "id": 974,
     "order": "906.00000000000000000000",
-    "name": "Hohenlohe-Schillingsfürst, Anna Barbara von, geb. von Schönborn",
+    "name": "Hohenlohe-Schillingsfürst, Anna Barbara von, geb. Schönborn",
     "gnd": "",
     "other_url": "https://kaiserhof.geschichte.lmu.de/16037",
     "emt_id": "emt_person_id__974",
-    "internal_comment": "",
+    "internal_comment": "nicht in VieCPro und kaiser und Höfe gibt auch kein Hofamt an",
     "color": "",
     "lebensdaten": "",
     "ndb": "",
     "year_of_birth": "1648",
     "year_of_death": "1721",
-    "wikidata_url": "http://www.wikidata.org/entity/Q11929422",
+    "wikidata_url": "",
     "wikidata_enriched": true,
     "img_name": "",
     "img_fetched": true,
     "img_source": "",
     "birth_date_written": "",
     "death_date_written": "",
-    "geschlecht": "",
+    "geschlecht": "f.",
     "funktionsbezeichnungen": "",
     "unidentifiziert": false,
     "titel": [
@@ -26561,7 +26561,7 @@
     ],
     "geistlich": null,
     "Hofstaat": null,
-    "Konfession": null,
+    "Konfession": "katholisch",
     "andere Quellen": ""
   },
   "976": {
@@ -29196,26 +29196,26 @@
   "1161": {
     "id": 1161,
     "order": "998.00000000000000000000",
-    "name": "Gräz/Graz, NN, SJ, berichtet 1697 der Kaiserin über das Befinden Kurfüst Johann Wilhelms",
+    "name": "Gräß/Gräz/Gratz, Nikolaus SJ",
     "gnd": "",
     "other_url": "",
     "emt_id": "emt_person_id__1161",
-    "internal_comment": "1695 bittet Karl Philipp darum, ihn zu seinem (?) Beichtvater zu ernennen (Schmidt, Karl Philipp, 270f.), ist auch als Alchemist bekannt und kommt aus dem Breslauer Kolleg (->also Jesuit), wird auch noch 1697 im Umfeld Karl Philipps erwähnt - 1696 drängt JW darauf, dass Gratz bal38.d nach Düsseldorf kommen solle, der Pater soll 76 Jhre alt sein  (Schmidt, 274f.)\n\nwird Dez. 1702 als gerade nicht mehr Beichtvater JWs erwähnt, obwohl es laut Lau bis 1702 Pottier war. Duhr III: nichts, auch nicht mit K. Duhr IV: zwei Kratz im Register, aber zu spät; ein Nik[olaus] Gräß war 1706-1709 Rektor in Bonn: Duhr IV/1 S.",
+    "internal_comment": "1695 bittet Karl Philipp darum, ihn zu seinem (?) Beichtvater zu ernennen (Schmidt, Karl Philipp, 270f.), ist auch als Alchemist bekannt und kommt aus dem Breslauer Kolleg (->also Jesuit), wird auch noch 1697 im Umfeld Karl Philipps erwähnt - 1696 drängt JW darauf, dass Gratz bald nach Düsseldorf kommen solle, der Pater soll 76 Jhre alt sein  (Schmidt, 274f.)\n\nwird von EMT in Zusammenhang mit JWs Seelsorge (wohl Absage an Mätresse) erwähnt, 1702 auch im Kontext mit entlassenenem Beichtvater, was aber Pottier sein muss (laut Lau bis 1702 Pottier Beichtvater JWs). Duhr III: nichts, auch nicht Krätz etc. Duhr IV: zwei Kratz im Register, aber zu spät; ein Nik[olaus] Gräß war 1706-1709 Rektor in Bonn: Duhr IV/1 S.  38, den nehme ich jetzt mit cert low. Laut Fréjer, Defuncti II,239 ist Nicolaus Grass 1716 in Trier gestorben - wenn das mit der Geburt ca. 1620 stimmt, wäre er 96 und damit steinalt geworden, aber wohl gerade noch möglich, wenn auch defnitiv unsicher.",
     "color": "",
     "lebensdaten": "",
     "ndb": "",
     "year_of_birth": null,
-    "year_of_death": null,
+    "year_of_death": "1716",
     "wikidata_url": "",
     "wikidata_enriched": false,
     "img_name": "",
     "img_fetched": false,
     "img_source": "",
-    "birth_date_written": "1620?",
+    "birth_date_written": "ca. 1620",
     "death_date_written": "",
     "geschlecht": "m.",
-    "funktionsbezeichnungen": "",
-    "unidentifiziert": true,
+    "funktionsbezeichnungen": "Beichtvater von Pfalzgraf Karl Philipp?",
+    "unidentifiziert": false,
     "titel": [
       {
         "id": 19694,
@@ -29224,9 +29224,9 @@
       }
     ],
     "geistlich": "geistlich",
-    "Hofstaat": "Pfalz-Neuburg",
+    "Hofstaat": "",
     "Konfession": "katholisch",
-    "andere Quellen": ""
+    "andere Quellen": "Schmidt, Hans: Kurfürst Karl Philipp von der Pfalz als Reichsfürst (Mannheim 1963) 270f., 274f.\n\nDuhr, Jesuiten IV/1, 38.\n\nFréjer, Defuncti II, 239."
   },
   "1162": {
     "id": 1162,
@@ -36750,14 +36750,20 @@
     "img_source": "",
     "birth_date_written": "",
     "death_date_written": "",
-    "geschlecht": "",
-    "funktionsbezeichnungen": "",
+    "geschlecht": "m.",
+    "funktionsbezeichnungen": "kaiserlicher Offizier und Kämmerer",
     "unidentifiziert": false,
-    "titel": [],
+    "titel": [
+      {
+        "id": 19689,
+        "value": "Graf",
+        "color": "purple"
+      }
+    ],
     "geistlich": null,
-    "Hofstaat": null,
-    "Konfession": null,
-    "andere Quellen": "Wissgrill, Bd. 4, S. 419"
+    "Hofstaat": "Kaiserhof",
+    "Konfession": "katholisch",
+    "andere Quellen": "Wissgrill, Schauplatz IV, 419.\n\nSchmidt-Brentano, Generale, 44."
   },
   "1635": {
     "id": 1635,
@@ -42038,7 +42044,7 @@
   "1947": {
     "id": 1947,
     "order": "1430.00000000000000000000",
-    "name": "Cattolica, Costanza Teresa del Bosco e Sadoval, geb. Tursi, Principessa della",
+    "name": "Cattolica, Costanza Teresa del Bosco e Sadoval, geb. Tursi",
     "gnd": "",
     "other_url": "http://www.genmarenostrum.com/pagine-lettere/letterad/doria/DORIA%20DEL%20CARRETTO.htm",
     "emt_id": "emt_person_id__1947",
@@ -42055,7 +42061,7 @@
     "img_source": "",
     "birth_date_written": "",
     "death_date_written": "",
-    "geschlecht": "",
+    "geschlecht": "f.",
     "funktionsbezeichnungen": "",
     "unidentifiziert": false,
     "titel": [
@@ -42067,7 +42073,7 @@
     ],
     "geistlich": null,
     "Hofstaat": null,
-    "Konfession": null,
+    "Konfession": "katholisch",
     "andere Quellen": ""
   },
   "1948": {
@@ -43405,7 +43411,7 @@
     "geistlich": null,
     "Hofstaat": null,
     "Konfession": null,
-    "andere Quellen": ""
+    "andere Quellen": "Wissgrill, Schauplatz II, 330."
   },
   "2160": {
     "id": 2160,

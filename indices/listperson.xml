@@ -379,15 +379,18 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                </person>
                <person xml:id="emt_person_id__19">
                   <persName type="name">Hoheneck, Johann Adam von</persName>
+                  <persName type="function">
+                     <roleName>Domherr in Worms und Würzburg</roleName>
+                  </persName>
                   <birth>
-                     <date notBefore="1669-01-01" notAfter="1669-12-31">1669</date>
+                     <date notBefore="1668-01-01" notAfter="1668-12-31">1668</date>
                   </birth>
                   <death>
-                     <date notBefore="1754-01-01" notAfter="1754-12-31">1754</date>
+                     <date notBefore="1731-01-01" notAfter="1731-12-31">1731</date>
                   </death>
                   <idno type="GND">https://d-nb.info/gnd/116953470</idno>
-                  <idno type="NDB">https://www.deutsche-biographie.de/sfz069_01034_1.html#indexcontent</idno>
                   <idno type="WIKIDATA">http://www.wikidata.org/entity/Q19506614</idno>
+                  <idno type="URL">https://personendatenbank.germania-sacra.de/index/gsn/054-01389-001</idno>
                </person>
                <person xml:id="emt_person_id__20">
                   <persName type="name">Hertodt, Johann Ferdinand von</persName>
@@ -870,7 +873,7 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                <person xml:id="emt_person_id__49">
                   <persName type="name">Hohenfeld, Otto Ferdinand von</persName>
                   <persName type="function">
-                     <roleName>Hartschierenhauptmann der verwitweten Kaiserin Eleonora Magdalena</roleName>
+                     <roleName>kaiserlicher Kämmerer, Hartschierenhauptmann der Kaiserin Eleonora Magdalena</roleName>
                   </persName>
                   <birth>
                      <date notBefore="1648-01-01" notAfter="1648-12-31">1648</date>
@@ -878,8 +881,9 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                   <death>
                      <date notBefore="1713-01-01" notAfter="1713-12-31">1713</date>
                   </death>
-                  <idno type="GND">https://d-nb.info/gnd/123697056X</idno>
+                  <idno type="GND">https://d-nb.info/gnd/1045066613</idno>
                   <idno type="NDB">https://www.deutsche-biographie.de/pnd1045066613.html#indexcontent</idno>
+                  <idno type="URL">https://viecpro.acdh.oeaw.ac.at/persons/161086</idno>
                </person>
                <person xml:id="emt_person_id__50">
                   <persName type="name">Pfalz-Neuburg, Philipp Wilhelm von</persName>
@@ -2664,6 +2668,7 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                   <death>
                      <date notBefore="1705-01-01" notAfter="1705-12-31">1705</date>
                   </death>
+                  <idno type="GND">https://d-nb.info/gnd/1075612098</idno>
                   <idno type="URL">https://kaiserhof.geschichte.lmu.de/31262</idno>
                </person>
                <person xml:id="emt_person_id__173">
@@ -8957,7 +8962,7 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                      <roleName>Graf</roleName>
                   </persName>
                   <persName type="function">
-                     <roleName>Domherr in Köln</roleName>
+                     <roleName>Domherr in Köln und Straßburg (Rückkehr in den weltlichen Stand 1704)</roleName>
                   </persName>
                   <birth>
                      <date notBefore="1665-01-01" notAfter="1665-12-31">1665</date>
@@ -9994,7 +9999,7 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                      <roleName>Graf</roleName>
                   </persName>
                   <persName type="function">
-                     <roleName>Domherr in Mainz (Resignation 1701)</roleName>
+                     <roleName>Domherr in Mainz (Resignation 1701), kaiserlicher Kämmerer</roleName>
                   </persName>
                   <birth>
                      <date notBefore="1663-01-01" notAfter="1663-12-31">1663</date>
@@ -10005,6 +10010,7 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                   <idno type="GND">https://d-nb.info/gnd/116956046</idno>
                   <idno type="NDB">https://www.deutsche-biographie.de/pnd116956046.html#indexcontent</idno>
                   <idno type="WIKIDATA">http://www.wikidata.org/entity/Q31191717</idno>
+                  <idno type="URL">https://kaiserhof.geschichte.lmu.de/14389</idno>
                </person>
                <person xml:id="emt_person_id__802">
                   <persName type="name">Königsegg-Rothenfels, Albert Eusebius von</persName>
@@ -10716,7 +10722,7 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                      <roleName>Fürst</roleName>
                   </persName>
                   <persName type="function">
-                     <roleName>kaiserlicher Militär</roleName>
+                     <roleName>kaiserlicher Offizier</roleName>
                   </persName>
                   <birth>
                      <date notBefore="1663-01-01" notAfter="1663-12-31">1663</date>
@@ -11367,6 +11373,7 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                   <idno type="GND">https://d-nb.info/gnd/1207243477</idno>
                   <idno type="NDB">www.deutsche-biographie.de/1207243477.html#indexcontent</idno>
                   <idno type="WIKIDATA">http://www.wikidata.org/entity/Q60838334</idno>
+                  <idno type="URL">https://kaiserhof.geschichte.lmu.de/17225</idno>
                </person>
                <person xml:id="emt_person_id__973">
                   <persName type="name">Hohenlohe-Waldenburg-Schillingsfürst, Ludwig Gustav von</persName>
@@ -11374,7 +11381,7 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                      <roleName>Graf</roleName>
                   </persName>
                   <persName type="function">
-                     <roleName>Diplomat, kaiserlicher Geheimrat</roleName>
+                     <roleName>Diplomat, kaiserlicher Kämmerer</roleName>
                   </persName>
                   <birth>
                      <date notBefore="1634-01-01" notAfter="1634-12-31">1634</date>
@@ -11383,15 +11390,12 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                      <date notBefore="1697-01-01" notAfter="1697-12-31">1697</date>
                   </death>
                   <idno type="GND">https://d-nb.info/gnd/119523159</idno>
-                  <idno type="NDB">https://www.deutsche-biographie.de/pnd119523159.html#indexcontent</idno>
-                  <idno type="WIKIDATA">http://www.wikidata.org/entity/Q69927</idno>
-                  <figure>
-                     <graphic url="emt_person_id__973.jpg"/>
-                     <caption>Graf Heinrich Friedrich zu Hohenlohe-Langenburg.jpg</caption>
-                  </figure>
+                  <idno type="NDB">https://www.deutsche-biographie.de/sfz34865.html#indexcontent</idno>
+                  <idno type="WIKIDATA">http://www.wikidata.org/entity/Q55238231</idno>
+                  <idno type="URL">https://kaiserhof.geschichte.lmu.de/11966</idno>
                </person>
                <person xml:id="emt_person_id__974">
-                  <persName type="name">Hohenlohe-Schillingsfürst, Anna Barbara von, geb. von Schönborn</persName>
+                  <persName type="name">Hohenlohe-Schillingsfürst, Anna Barbara von, geb. Schönborn</persName>
                   <persName type="title">
                      <roleName>Gräfin</roleName>
                   </persName>
@@ -11401,7 +11405,6 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                   <death>
                      <date notBefore="1721-01-01" notAfter="1721-12-31">1721</date>
                   </death>
-                  <idno type="WIKIDATA">http://www.wikidata.org/entity/Q11929422</idno>
                   <idno type="URL">https://kaiserhof.geschichte.lmu.de/16037</idno>
                </person>
                <person xml:id="emt_person_id__976">
@@ -12576,10 +12579,16 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                   </figure>
                </person>
                <person xml:id="emt_person_id__1161">
-                  <persName type="name">Gräz/Graz, NN, SJ, berichtet 1697 der Kaiserin über das Befinden Kurfüst Johann Wilhelms</persName>
+                  <persName type="name">Gräß/Gräz/Gratz, Nikolaus SJ</persName>
                   <persName type="title">
                      <roleName>Pater</roleName>
                   </persName>
+                  <persName type="function">
+                     <roleName>Beichtvater von Pfalzgraf Karl Philipp?</roleName>
+                  </persName>
+                  <death>
+                     <date notBefore="1716-01-01" notAfter="1716-12-31">1716</date>
+                  </death>
                </person>
                <person xml:id="emt_person_id__1162">
                   <persName type="name">Althann, Maria Anna von, vereh. NN</persName>
@@ -15682,6 +15691,12 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                </person>
                <person xml:id="emt_person_id__1634">
                   <persName type="name">Hohenfeld, Otto Ignaz Adam von</persName>
+                  <persName type="title">
+                     <roleName>Graf</roleName>
+                  </persName>
+                  <persName type="function">
+                     <roleName>kaiserlicher Offizier und Kämmerer</roleName>
+                  </persName>
                   <birth>
                      <date notBefore="1682-01-01" notAfter="1682-12-31">1682</date>
                   </birth>
@@ -17839,7 +17854,7 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                   <idno type="URL">http://www.genmarenostrum.com/pagine-lettere/letterad/doria/DORIA%20DEL%20CARRETTO.htm</idno>
                </person>
                <person xml:id="emt_person_id__1947">
-                  <persName type="name">Cattolica, Costanza Teresa del Bosco e Sadoval, geb. Tursi, Principessa della</persName>
+                  <persName type="name">Cattolica, Costanza Teresa del Bosco e Sadoval, geb. Tursi</persName>
                   <persName type="title">
                      <roleName>Fürstin</roleName>
                   </persName>
