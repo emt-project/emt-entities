@@ -1679,6 +1679,7 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                   <death>
                      <date notBefore="1682-01-01" notAfter="1682-12-31">1682</date>
                   </death>
+                  <idno type="URL">https://viecpro.acdh.oeaw.ac.at/persons/288254</idno>
                </person>
                <person xml:id="emt_person_id__99">
                   <persName type="name">Gonzaga di Guastalla, Vincenzo</persName>
@@ -3796,6 +3797,7 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                   <death>
                      <date notBefore="1683-01-01" notAfter="1683-12-31">1683</date>
                   </death>
+                  <idno type="WIKIDATA">http://www.wikidata.org/entity/Q1626422</idno>
                   <idno type="URL">https://de.wikipedia.org/wiki/Hompesch_(Adelsgeschlecht)</idno>
                </person>
                <person xml:id="emt_person_id__264">
@@ -4469,6 +4471,9 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                   <persName type="title">
                      <roleName>Herzog</roleName>
                   </persName>
+                  <persName type="function">
+                     <roleName>kaiserlicher General</roleName>
+                  </persName>
                   <birth>
                      <date notBefore="1651-01-01" notAfter="1651-12-31">1651</date>
                   </birth>
@@ -4669,6 +4674,9 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                   <persName type="title">
                      <roleName>Doktor</roleName>
                   </persName>
+                  <persName type="function">
+                     <roleName>Leibarzt von Pfalzgraf Ludwig Anton?</roleName>
+                  </persName>
                   <idno type="URL">https://neuburgarchiv.wordpress.com/wp-content/uploads/2013/02/hofmeister-bis-hc3bctting-h-552-01-bis-585-14.pdf</idno>
                </person>
                <person xml:id="emt_person_id__340">
@@ -4800,8 +4808,9 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                      <date notBefore="1651-01-01" notAfter="1651-12-31">1651</date>
                   </birth>
                   <death>
-                     <date notBefore="1627-01-01" notAfter="1627-12-31">1627</date>
+                     <date notBefore="1727-01-01" notAfter="1727-12-31">1727</date>
                   </death>
+                  <idno type="WIKIDATA">http://www.wikidata.org/entity/Q75243810</idno>
                   <idno type="URL">https://da.wikipedia.org/wiki/Alexander_Rudolf_af_Slesvig-Holsten-Sønderborg</idno>
                </person>
                <person xml:id="emt_person_id__352">
@@ -4809,13 +4818,21 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                   <persName type="title">
                      <roleName>Herzog</roleName>
                   </persName>
+                  <persName type="function">
+                     <roleName>kaiserlicher General</roleName>
+                  </persName>
                   <birth>
                      <date notBefore="1653-01-01" notAfter="1653-12-31">1653</date>
                   </birth>
                   <death>
                      <date notBefore="1691-01-01" notAfter="1691-12-31">1691</date>
                   </death>
+                  <idno type="WIKIDATA">http://www.wikidata.org/entity/Q12313675</idno>
                   <idno type="URL">https://da.wikipedia.org/wiki/Georg_Christian_af_Slesvig-Holsten-Sønderborg</idno>
+                  <figure>
+                     <graphic url="emt_person_id__352.jpg"/>
+                     <caption>Epitaph von Georg Christian (1653-1691) Herzog von Schleswig-Holstein-Sondeburg - Deutsche Digitale Bibliothek.jpg</caption>
+                  </figure>
                </person>
                <person xml:id="emt_person_id__354">
                   <persName type="name">Waldstein, Johann Friedrich von</persName>
@@ -7340,7 +7357,7 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                      <roleName>Graf</roleName>
                   </persName>
                   <persName type="function">
-                     <roleName>Hofkanzler der Kurpfalz</roleName>
+                     <roleName>Hofkanzler der Kurpfalz, Reichshofrat (ernannt, aber nicht eingeführt)</roleName>
                   </persName>
                   <birth>
                      <date notBefore="1651-01-01" notAfter="1651-12-31">1651</date>
@@ -7515,7 +7532,7 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                   <idno type="URL">https://de.wikipedia.org/wiki/Liste_der_Adelsgeschlechter_%C3%96sterreichs_unter_der_Enns/A%E2%80%93H#E</idno>
                </person>
                <person xml:id="emt_person_id__601">
-                  <persName type="name">Eck/Egg von Hungersbach, Christian von</persName>
+                  <persName type="name">Eck von Hungersbach, Christian von</persName>
                   <persName type="title">
                      <roleName>Graf</roleName>
                   </persName>
@@ -7621,6 +7638,9 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                   <persName type="title">
                      <roleName>Herzog</roleName>
                   </persName>
+                  <persName type="function">
+                     <roleName>kaiserlicher General</roleName>
+                  </persName>
                   <birth>
                      <date notBefore="1620-01-01" notAfter="1620-12-31">1620</date>
                   </birth>
@@ -7629,7 +7649,12 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                   </death>
                   <idno type="GND">https://d-nb.info/gnd/138777497</idno>
                   <idno type="NDB">https://www.deutsche-biographie.de/sfz68841.html#indexcontent</idno>
+                  <idno type="WIKIDATA">http://www.wikidata.org/entity/Q108992</idno>
                   <idno type="URL">https://kalliope-verbund.info/de/eac?eac.id=138777497</idno>
+                  <figure>
+                     <graphic url="emt_person_id__609.jpg"/>
+                     <caption>Herzog-philipp-ludwig-von-holstein-sonderburg-wiesenburg.jpg</caption>
+                  </figure>
                </person>
                <person xml:id="emt_person_id__610">
                   <persName type="name">Holstein-Sonderburg-Wiesenburg, Charlotte von, geb. Liegnitz-Brieg-Wohlau</persName>
@@ -8097,7 +8122,6 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                   </birth>
                   <idno type="GND">https://d-nb.info/gnd/129836893</idno>
                   <idno type="WIKIDATA">http://www.wikidata.org/entity/Q131693248</idno>
-                  <idno type="URL">https://reichshofratsakten.de/wp-content/uploads/2016/11/Reichshofr%C3%A4tePdf_%C3%9Cberschriften.pdf</idno>
                </person>
                <person xml:id="emt_person_id__644">
                   <persName type="name">Braunschweig-Lüneburg-Celle, Georg Wilhelm von</persName>
@@ -10148,7 +10172,7 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                      <roleName>Graf</roleName>
                   </persName>
                   <persName type="function">
-                     <roleName>außerordentlicher schwedischer Gesandter am Kaiserhof, auch Regierungspräsident und Präsident des Geheimrats von Mecklenburg-Schwerin</roleName>
+                     <roleName>außerordentlicher schwedischer Gesandter am Kaiserhof, Regierungspräsident und Geheimratspräsident von Mecklenburg-Schwerin, Reichshofrat (ernannt, aber nicht eingeführt), kaiserlicher Kämmerer</roleName>
                   </persName>
                   <birth>
                      <date notBefore="1651-01-01" notAfter="1651-12-31">1651</date>
@@ -10159,6 +10183,7 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                   <idno type="GND">https://d-nb.info/gnd/137633815</idno>
                   <idno type="NDB">https://www.deutsche-biographie.de/pnd137633815.html?language=en</idno>
                   <idno type="WIKIDATA">http://www.wikidata.org/entity/Q1463306</idno>
+                  <idno type="URL">https://viecpro.acdh.oeaw.ac.at/persons/161288</idno>
                </person>
                <person xml:id="emt_person_id__813">
                   <persName type="name">Melchiori, Joseph</persName>
@@ -10924,7 +10949,7 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                <person xml:id="emt_person_id__868">
                   <persName type="name">Gracht zu Wangen, Leopold Friedrich Wilhelm von der</persName>
                   <persName type="function">
-                     <roleName>Geheimer Rat, 1693 Hofmarschall in Düsseldorf</roleName>
+                     <roleName>pfalz-neuburgischer Geheimer Rat und Hofmarschall</roleName>
                   </persName>
                   <birth>
                      <date notBefore="1658-01-01" notAfter="1658-12-31">1658</date>
@@ -13357,7 +13382,14 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                   <death>
                      <date notBefore="1725-01-01" notAfter="1725-12-31">1725</date>
                   </death>
+                  <idno type="GND">https://d-nb.info/gnd/128931116</idno>
+                  <idno type="NDB">https://www.deutsche-biographie.de/pnd128931116.html#indexcontent</idno>
+                  <idno type="WIKIDATA">http://www.wikidata.org/entity/Q2273339</idno>
                   <idno type="URL">https://nl.wikipedia.org/wiki/Jacob_Hop</idno>
+                  <figure>
+                     <graphic url="emt_person_id__1253.jpg"/>
+                     <caption>Mr. Jacob Hop, PA01201.jpg</caption>
+                  </figure>
                </person>
                <person xml:id="emt_person_id__1254">
                   <persName type="name">Geizkofler, Anna Elisabeth</persName>
@@ -18332,7 +18364,8 @@ Familiensache. Dynastische Handlungsspielräume in der Korrespondenz von Kaiseri
                   <persName type="name">Wollendorf (1706 im Zusammenhang mit einem Vertrag erwähnt)</persName>
                </person>
                <person xml:id="emt_person_id__2159">
-                  <persName type="name">Eck von Hungersbach, Eva Christina, geb. Speidl</persName>
+                  <persName type="name">Eck von Hungersbach, Eva Christina/Christiana, geb. Speidl</persName>
+                  <idno type="URL">https://de.wikipedia.org/wiki/Leopold_Friedrich_von_Egkh_und_Hungersbach</idno>
                </person>
                <person xml:id="emt_person_id__2160">
                   <persName type="name">Abgesandter des Kurfürsten von Bayern beim Kaiser 1701</persName>
